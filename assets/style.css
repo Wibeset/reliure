@@ -368,6 +368,7 @@ h1 { isolation: isolate; }
 
 @media (max-width: 960px) {
   .page-split { display: block; }
+  .page-split > .ad { position: static; max-width: 420px; margin: 56px 0 120px; }
   .page-words { padding-bottom: 0; }
   .shot { display: block; width: min(68vw, 300px); margin-top: 36px; }
 }
@@ -584,6 +585,27 @@ html:not(.js) .step button { color: var(--white); cursor: default; }
 .home .last-call h2 { position: relative; max-width: 760px; margin: 12px 0 0; font-size: clamp(40px, 5vw, 72px); }
 .last-call p { position: relative; font-size: 17px; color: var(--muted); }
 .last-call .pill { position: relative; }
+
+/* The SEO pages (reading orders, tropes, the challenge): on the right, a card like an ad for the app (common.advert()),
+   on the halo's colours, with the top of one screen fading out. */
+.page-split > .ad { position: sticky; top: 108px; flex: 0 0 360px; margin-top: 40px; }
+.ad-card { position: relative; overflow: hidden; padding: 28px 28px 24px; border: 1px solid rgb(255 255 255 / 0.07); border-radius: 28px; background: var(--surface); }
+.ad-card > :not(.ad-glow) { position: relative; }
+.ad-glow { position: absolute; inset: -30% -30% auto; height: 80%; filter: blur(60px); opacity: 0.55; pointer-events: none; }
+.ad-glow span { position: absolute; border-radius: 50%; }
+.ad-glow span:nth-child(1) { left: 10%; top: 20%; width: 55%; height: 60%; background: #4a6a8c; }
+.ad-glow span:nth-child(2) { right: 8%; top: 35%; width: 45%; height: 50%; background: #c8913a; opacity: 0.6; }
+.ad-glow span:nth-child(3) { left: 35%; top: 55%; width: 40%; height: 40%; background: #7c5cc4; opacity: 0.7; }
+.ad-brand { display: flex; align-items: center; gap: 12px; margin: 0; line-height: 1.3; }
+.ad-brand img { border-radius: 10px; }
+.ad-brand strong { display: block; font-family: var(--serif); font-size: 18px; font-weight: 400; color: var(--white); }
+.ad-brand span span { display: block; font-size: 14px; color: var(--muted); }
+.ad-title { margin-top: 26px; font-family: var(--serif); font-size: 26px; line-height: 1.2; color: var(--white); text-wrap: balance; }
+.ad-text { margin-top: 10px; font-size: 16px; line-height: 1.5; color: var(--muted); }
+.ad-screen { width: 76%; height: 260px; margin: 26px auto 0; overflow: hidden; border: 6px solid #232327; border-bottom: 0; border-radius: 30px 30px 0 0; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+.ad-screen img { display: block; width: 100%; height: auto; }
+.ad .pill { width: 100%; justify-content: center; gap: 10px; margin-top: 6px; padding: 0 16px; font-size: 16px; white-space: nowrap; }
+.ad-small { margin-top: 12px; font-size: 13px; text-align: center; color: var(--faint); }
 
 /* The footer in columns (Arpente's), on every page (scripts/common.py). */
 .site-footer { margin-top: 120px; padding: 0 0 48px; }

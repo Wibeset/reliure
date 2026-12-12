@@ -224,6 +224,53 @@ def preview(lang, here, screens):
     return phone(lang, e(T[lang]["preview"]), imgs)
 
 
+# The SEO pages (reading orders, tropes, the reading challenge) don't show the app's screens one by one beside the
+# words, as the pages about the app do: a card on the right, like an ad, says what Reliure does for that reader.
+AD = {
+    "en": {"tag": "Free app for iPhone", "small": "Free · No account · No ads",
+           "series": ("Keep every series in order",
+                      "Reliure keeps the books of a series together, in reading order, and shows you which one comes next."),
+           "tropes": ("Tag your books with their tropes",
+                      "Give each book its tropes and a spice level, then find your favourite tropes of the year."),
+           "challenge": ("Set your reading goal",
+                         "Choose how many books to read this year: Reliure follows your pace, your streak and your milestones.")},
+    "fr": {"tag": "App gratuite pour iPhone", "small": "Gratuit · Sans compte · Sans pub",
+           "series": ("Gardez chaque série dans l’ordre",
+                      "Reliure regroupe les tomes d’une série dans l’ordre de lecture et vous montre lequel lire ensuite."),
+           "tropes": ("Notez les tropes de vos livres",
+                      "Donnez à chaque livre ses tropes et un niveau de spice, puis retrouvez vos tropes préférés de l’année."),
+           "challenge": ("Fixez votre objectif de lecture",
+                         "Choisissez combien de livres lire cette année : Reliure suit votre rythme, vos séries de jours et vos jalons.")},
+    "es": {"tag": "App gratuita para iPhone", "small": "Gratis · Sin cuenta · Sin anuncios",
+           "series": ("Cada saga, en orden",
+                      "Reliure agrupa los libros de una saga en orden de lectura y te muestra cuál sigue."),
+           "tropes": ("Etiqueta tus libros con sus tropos",
+                      "Dale a cada libro sus tropos y un nivel de spice, y descubre tus tropos favoritos del año."),
+           "challenge": ("Fija tu meta de lectura",
+                         "Elige cuántos libros leer este año: Reliure sigue tu ritmo, tus rachas y tus logros.")},
+}
+AD_SCREEN = {"series": "series", "tropes": "tropes", "challenge": "statistics"}
+
+
+def advert(lang, here, kind):
+    """The card on the right of an SEO page: the app, one screen, what it does for this reader, the App Store."""
+    a, u = AD[lang], up(here)
+    title, text = a[kind]
+    pic = picture(lang, here, AD_SCREEN[kind], 'loading="lazy" decoding="async"')
+    return f"""  <aside class="ad" aria-label="Reliure">
+    <div class="ad-card">
+      <div class="ad-glow" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="ad-brand"><img src="{u}assets/icon-dark.png" width="40" height="40" alt="">
+        <span><strong>Reliure</strong><span>{e(a["tag"])}</span></span></p>
+      <p class="ad-title">{e(title)}</p>
+      <p class="ad-text">{e(text)}</p>
+      <div class="ad-screen">{pic}</div>
+      <a class="pill" href="{STORE}">{APPLE}{e(T[lang]["store"])}</a>
+      <p class="ad-small">{e(a["small"])}</p>
+    </div>
+  </aside>"""
+
+
 def store_button(lang):
     return (f'<div class="get"><a class="store" href="{STORE}">{APPLE}{e(T[lang]["store"])}</a></div>')
 
@@ -287,11 +334,15 @@ def breadcrumb_ld(lang, crumbs):
     return {"@type": "BreadcrumbList", "itemListElement": items}
 
 
-def page(lang, here, alternates, title, description, crumbs, article, screens, graph):
-    """A whole page: the article on the left, the phone on the right when `screens` is given."""
+def page(lang, here, alternates, title, description, crumbs, article, screens, graph, ad=None):
+    """A whole page: the article on the left; on the right the phone with `screens`, or, on an SEO page, the card
+    `ad` (a key of AD)."""
     assert len(title) <= 60, (here, len(title), title)
     assert len(description) <= 160, (here, len(description), description)
     t = T[lang]
+    side = advert(lang, here, ad) if ad else (
+        "  <!-- Captured from the simulator with sample data (scripts/capture-screens.sh). main.js shows the screen of"
+        " the section being read. -->\n" + preview(lang, here, screens))
     body = f"""<body>
   <a class="skip" href="#main">{e(t["skip"])}</a>
 {topbar(lang, here, alternates)}
@@ -303,8 +354,7 @@ def page(lang, here, alternates, title, description, crumbs, article, screens, g
     </article>
   </main>
 
-  <!-- Captured from the simulator with sample data (scripts/capture-screens.sh). main.js shows the screen of the section being read. -->
-{preview(lang, here, screens)}
+{side}
   </div>
 
 {footer(lang, here, alternates)}

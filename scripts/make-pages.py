@@ -77,7 +77,7 @@ def strip(text):
 def cta(lang, here, screen, h2, text):
     """The section that brings the reader to the app, with the App Store button."""
     return (f'      <section data-screen="{screen}">\n        <h2>{e(h2)}</h2>\n        <p>{text}</p>\n'
-            f'        {s.store_button(lang)}\n        {s.shot(lang, here, screen)}\n      </section>')
+            f'        {s.store_button(lang)}\n      </section>')
 
 
 def book_title(book, lang):
@@ -158,7 +158,6 @@ def series_page(slug, lang):
         <h2>{e(u["series"]["table"].format(name=name))}</h2>
 {table}
 {note}
-        {s.shot(lang, here, "series")}
       </section>
 {others}      <section>
         <h2>{e(u["series"]["about"].format(name=name))}</h2>
@@ -191,7 +190,7 @@ def series_page(slug, lang):
         s.breadcrumb_ld(lang, crumbs), faq_ld,
     ]
     write(here, s.page(lang, here, alternates, t["title"], t["description"], crumbs, article,
-                       ["series", "home"], graph))
+                       ["series", "home"], graph, ad="series"))
     return len(novels)
 
 
@@ -226,7 +225,7 @@ def series_hub(lang):
         {"@type": "ListItem", "position": i, "name": SERIES[x]["text"][lang]["h1"], "url": f"{s.SITE}/{series_path(x, lang)}"}
         for i, x in enumerate(SERIES, start=1)]}
     graph = [webpage(lang, here, u["title"], u["description"], iso, mainEntity=item_list), s.breadcrumb_ld(lang, crumbs)]
-    write(here, s.page(lang, here, alternates, u["title"], u["description"], crumbs, article, ["series", "home"], graph))
+    write(here, s.page(lang, here, alternates, u["title"], u["description"], crumbs, article, ["series", "home"], graph, ad="series"))
 
 
 # ---------------------------------------------------------------------------------------------
@@ -274,7 +273,6 @@ def trope_page(tid, lang):
         <ol>
 {chr(10).join(items)}
         </ol>{note}
-        {s.shot(lang, here, "tropes")}
       </section>
       <section>
         <h2>{e(u["more"].format(name=mid))}</h2>
@@ -298,7 +296,7 @@ def trope_page(tid, lang):
     graph = [webpage(lang, here, t["title"], t["description"], iso, about={"@type": "Thing", "name": name},
                      mainEntity=item_list), s.breadcrumb_ld(lang, crumbs), faq_ld]
     write(here, s.page(lang, here, alternates, t["title"], t["description"], crumbs, article,
-                       ["tropes", "spice"], graph))
+                       ["tropes", "spice"], graph, ad="tropes"))
 
 
 def trope_hub(lang):
@@ -330,7 +328,7 @@ def trope_hub(lang):
         {"@type": "ListItem", "position": i, "name": TROPES[x]["name"][lang], "url": f"{s.SITE}/{trope_path(x, lang)}"}
         for i, x in enumerate(TROPES, start=1)]}
     graph = [webpage(lang, here, u["title"], u["description"], iso, mainEntity=item_list), s.breadcrumb_ld(lang, crumbs)]
-    write(here, s.page(lang, here, HUB["tropes"], u["title"], u["description"], crumbs, article, ["tropes", "spice"], graph))
+    write(here, s.page(lang, here, HUB["tropes"], u["title"], u["description"], crumbs, article, ["tropes", "spice"], graph, ad="tropes"))
 
 
 # ---------------------------------------------------------------------------------------------
@@ -346,7 +344,7 @@ def guide_page(key, lang):
     for i, sec in enumerate(t["sections"]):
         screen = sec.get("screen")
         attr = f' data-screen="{screen}"' if screen else ""
-        pic = f'\n        {s.shot(lang, here, screen)}' if screen and sec.get("shot", True) else ""
+        pic = f'\n        {s.shot(lang, here, screen)}' if screen and sec.get("shot", True) and not g.get("ad") else ""
         sections.append(f'      <section{attr}>\n        <h2>{e(sec["h2"])}</h2>\n        {sec["html"]}{pic}\n      </section>')
     links = "\n".join(f'          <li><a href="{s.up(here)}{GUIDES[k]["paths"][lang]}">{e(GUIDES[k][lang]["h1"])}</a></li>'
                       for k in GUIDES if k != key)
@@ -372,7 +370,7 @@ def guide_page(key, lang):
     if g.get("howto"):
         graph.append({"@type": "HowTo", "name": t["h1"], "inLanguage": lang, "step": [
             {"@type": "HowToStep", "position": i, "text": strip(step)} for i, step in enumerate(t["steps"], start=1)]})
-    write(here, s.page(lang, here, g["paths"], t["title"], t["description"], crumbs, article, g["screens"], graph))
+    write(here, s.page(lang, here, g["paths"], t["title"], t["description"], crumbs, article, g["screens"], graph, g.get("ad")))
 
 
 def main():

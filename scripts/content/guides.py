@@ -250,6 +250,7 @@ GUIDES = {
         "paths": {"en": "reading-challenge-2027/", "fr": "fr/defi-lecture-2027/", "es": "es/reto-de-lectura-2027/"},
         "screens": ["statistics", "milestones", "year"],
         "howto": True,
+        "ad": "challenge",
         "en": {
             "crumb": "Reading challenge 2027",
             "title": "2027 Reading Challenge: 24 Prompts and a Goal That Fits",
