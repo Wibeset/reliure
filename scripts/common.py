@@ -112,7 +112,7 @@ def app_id(lang):
 # The bar at the top and the footer in columns, the same on every page (the home page's design, December 2026).
 CHROME = {
     "en": {
-        "nav": ["The app", "Series", "Questions"], "get": "Get the app", "lang": "Language",
+        "dots": "Screens", "nav": ["The app", "Series", "Questions"], "get": "Get the app", "lang": "Language",
         "brand": "The free reading tracker app for iPhone. No account, no ads and no subscription.",
         "cols": [("Reading", [("reading-order/", "Reading orders"), ("tropes/", "Tropes"),
                               ("reading-challenge-2027/", "Reading challenge 2027"), ("booktok-tracker/", "BookTok tracker")]),
@@ -122,7 +122,7 @@ CHROME = {
                               ("whats-new/", "What’s new"), ("support/", "Support"), ("privacy/", "Privacy")])],
     },
     "fr": {
-        "nav": ["L’app", "Séries", "Questions"], "get": "Obtenir l’app", "lang": "Langue",
+        "dots": "Écrans", "nav": ["L’app", "Séries", "Questions"], "get": "Obtenir l’app", "lang": "Langue",
         "brand": "L’app gratuite pour suivre vos lectures sur iPhone. Sans compte, sans pub et sans abonnement.",
         "cols": [("Lectures", [("fr/ordre-de-lecture/", "Ordres de lecture"), ("fr/tropes/", "Tropes"),
                                ("fr/defi-lecture-2027/", "Défi lecture 2027"), ("fr/suivi-booktok/", "Suivi BookTok")]),
@@ -132,7 +132,7 @@ CHROME = {
                             ("fr/nouveautes/", "Nouveautés"), ("fr/assistance/", "Assistance"), ("fr/confidentialite/", "Confidentialité")])],
     },
     "es": {
-        "nav": ["La app", "Sagas", "Preguntas"], "get": "Obtener la app", "lang": "Idioma",
+        "dots": "Pantallas", "nav": ["La app", "Sagas", "Preguntas"], "get": "Obtener la app", "lang": "Idioma",
         "brand": "La app gratis para seguir tus lecturas en iPhone. Sin cuenta, sin anuncios y sin suscripción.",
         "cols": [("Lecturas", [("es/orden-de-lectura/", "Órdenes de lectura"), ("es/tropos/", "Tropos"),
                                ("es/reto-de-lectura-2027/", "Reto de lectura 2027"), ("es/seguimiento-booktok/", "Seguimiento BookTok")]),
@@ -183,8 +183,7 @@ def footer(lang, here, alternates, root=None):
                     f'<a href="{u}{alternates[l]}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>'
                     for l in LANGS if l == lang or l in alternates)
     made = t["made"].format(heart=HEART.format(love=t["love"]))
-    at_home = here == home and root is None
-    return (f'  <div class="{"wrap" if at_home else "foot-wrap"}">\n    <footer class="site-footer">\n      <div class="foot-top">\n        <div class="foot-brand">\n'
+    return (f'  <div class="wrap">\n    <footer class="site-footer">\n      <div class="foot-top">\n        <div class="foot-brand">\n'
             f'          <a class="foot-logo" href="{logo}"><img src="{u}assets/icon-dark.png" width="36" height="36" alt="" loading="lazy" decoding="async">Reliure</a>\n'
             f'          <p>{e(c["brand"])}</p>\n'
             f'          <a class="store" href="{STORE}">{APPLE}{e(t["store"])}</a>\n'
@@ -209,14 +208,20 @@ def shot(lang, here, screen):
     return f'<figure class="device shot">{picture(lang, here, screen, "loading=\"lazy\" decoding=\"async\"")}</figure>'
 
 
+def phone(lang, label, imgs):
+    """The phone beside the words, as on the home page: on the app's halo, with one dot per screen (main.js)."""
+    return (f'  <aside class="phone" aria-label="{label}" data-dots="{e(CHROME[lang]["dots"])}">\n    <div class="phone-stage">\n'
+            f'      <div class="halo" aria-hidden="true"><span></span><span></span><span></span></div>\n      <div class="device">\n'
+            + "\n".join(f"        {i.strip()}" for i in imgs) + "\n      </div>\n    </div>\n  </aside>")
+
+
 def preview(lang, here, screens):
     """The phone beside the text: main.js shows the screen of the section being read."""
     imgs = []
     for i, s in enumerate(screens):
         load = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
-        imgs.append("      " + picture(lang, here, s, f'data-screen="{s}" {load} decoding="async"'))
-    return (f'  <aside class="preview" aria-label="{e(T[lang]["preview"])}">\n    <div class="device">\n'
-            + "\n".join(imgs) + "\n    </div>\n  </aside>")
+        imgs.append(picture(lang, here, s, f'data-screen="{s}" {load} decoding="async"'))
+    return phone(lang, e(T[lang]["preview"]), imgs)
 
 
 def store_button(lang):
@@ -290,8 +295,8 @@ def page(lang, here, alternates, title, description, crumbs, article, screens, g
     body = f"""<body>
   <a class="skip" href="#main">{e(t["skip"])}</a>
 {topbar(lang, here, alternates)}
-  <div class="split">
-  <main id="main" class="content">
+  <div class="wrap page-split">
+  <main id="main" class="page-words">
     <article class="legal">
 {breadcrumb(lang, here, crumbs)}
 {article}

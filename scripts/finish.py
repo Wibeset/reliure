@@ -49,6 +49,20 @@ def set_hreflang(text, alternates, lang):
     return text
 
 
+def modernize(text, lang):
+    """The hand-written pages in the home page's layout (December 2026), as common.page() writes the generated ones:
+    the words and the phone on the centred grid, the phone on the app's halo; the text pages on the same grid."""
+    text = text.replace('<div class="split">', '<div class="wrap page-split">')
+    text = text.replace('<main id="main" class="content">', '<main id="main" class="page-words">')
+    text = text.replace('<main id="main">', '<main id="main" class="wrap">')
+    text = text.replace('<main id="main" class="legal not-found">', '<main id="main" class="wrap legal not-found">')
+    m = re.search(r'\n  <aside class="preview" aria-label="([^"]*)">\s*<div class="device">\n(.*?)\n\s*</div>\s*</aside>', text, re.S)
+    if m:
+        imgs = [line for line in m.group(2).split("\n") if line.strip()]
+        text = text[:m.start()] + "\n" + s.phone(lang, m.group(1), imgs) + text[m.end():]
+    return text
+
+
 def set_topbar(text, lang, here, alternates, root=None):
     """The bar at the top, right after the skip link (replacing the one already there)."""
     text = re.sub(r'\n *<header class="top[^"]*">.*?</header>', "", text, flags=re.S)
@@ -73,7 +87,8 @@ def main():
         text = f.read_text()
         lang = s.lang_of(here)
         alternates = alternates_of(text, here)
-        new = set_hreflang(text, alternates, lang)
+        new = modernize(text, lang)
+        new = set_hreflang(new, alternates, lang)
         new = set_topbar(new, lang, here, alternates)
         new = set_footer(new, lang, here, alternates)
         new = re.sub(r"\n{3,}", "\n\n", new)
@@ -96,7 +111,7 @@ def main():
 
     page404 = ROOT / "404.html"
     text = page404.read_text()
-    new = set_footer(set_topbar(text, "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/"), "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/")
+    new = set_footer(set_topbar(modernize(text, "en"), "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/"), "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/")
     new = re.sub(r"\n{3,}", "\n\n", new)
     if new != text:
         page404.write_text(new)

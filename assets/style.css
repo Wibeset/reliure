@@ -101,19 +101,12 @@ h2 {
 p { line-height: 1.6; }
 p + p { margin-top: 15px; }
 
-/* Home: the split */
-
-/* The halo may reach past the window's right edge: `clip` cuts it there without a horizontal scroll, and,
-   unlike `hidden`, doesn't make a scroll container, so the sticky phone keeps working. */
-.split {
-  overflow-x: clip;
-  display: grid;
-  /* The words take the larger share; the phone is sized by the window's height and needs less. */
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-}
-
-/* Above the phone's halo, which may drift in behind the words. */
-.content { position: relative; z-index: 1; padding: 40px clamp(24px, 4vw, 64px) 64px clamp(24px, 7vw, 140px); }
+/* The pages with a phone (common.page()): the words on the home page's centred grid, the phone beside them as on
+   the home page (.phone, below). */
+.page-split { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 clamp(24px, 3vw, 56px); }
+.page-words { flex: 1 1 440px; min-width: 0; position: relative; z-index: 1; padding: 40px 0 120px; }
+/* The phone runs a little past the grid towards the window's edge: clip it there, without a horizontal scroll. */
+body { overflow-x: clip; }
 
 .screen p { max-width: 794px; }
 /* In the screen sections, the words sit right under their heading. */
@@ -281,96 +274,6 @@ h1 { isolation: isolate; }
   border-radius: 12.6% / 5.8%;
 }
 
-/* On wide screens the right half stays put while the left scrolls; its screens cross-fade into one another. */
-.preview {
-  position: sticky;
-  top: 68px;
-  align-self: start;
-  display: grid;
-  justify-items: center;
-  align-items: start;
-  height: calc(100vh - 68px);
-  padding-top: 4vh;
-  /* The phone runs off the bottom of the window. Only the top and bottom are clipped, so the halo can spread
-     sideways (.split's overflow-x: clip keeps it from adding a horizontal scroll). */
-  clip-path: inset(0 -100vw);
-}
-/* About 120vh tall, so roughly a fifth runs below the window; narrower columns cap it, leaving room for the dots. */
-.preview .device { z-index: 1; width: min(56vh, calc(100% - 112px)); }
-
-/* One dot per screen, beside the phone: the current one stretches; a click scrolls to its section (main.js). */
-.screens {
-  position: absolute;
-  z-index: 2;
-  top: 50%;
-  right: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  translate: 0 -50%;
-}
-.screens button {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-}
-.screens button::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.3);
-  transition: height 0.3s ease, background-color 0.3s ease;
-}
-.screens button:hover::before { background: rgba(255, 255, 255, 0.6); }
-.screens button[aria-current="true"]::before { height: 22px; background: var(--white); }
-
-/* A soft halo behind the phone, in Reliure's navy, a warm page-gold and a touch of violet, slowly drifting. */
-.preview::before {
-  content: "";
-  position: absolute;
-  top: 4vh;
-  left: 50%;
-  width: min(84vh, 130%);
-  aspect-ratio: 3 / 4;
-  translate: -50% 0;
-  background:
-    radial-gradient(closest-side at 28% 32%, rgb(74 106 140 / 0.75), transparent),
-    radial-gradient(closest-side at 74% 52%, rgb(200 145 58 / 0.45), transparent),
-    radial-gradient(closest-side at 42% 78%, rgb(124 92 196 / 0.5), transparent);
-  filter: blur(70px);
-  animation: halo 16s ease-in-out infinite alternate;
-  pointer-events: none;
-}
-
-@keyframes halo {
-  0% { rotate: 0deg; scale: 1; }
-  50% { rotate: 35deg; scale: 1.12; }
-  100% { rotate: -30deg; scale: 0.94; }
-}
-.preview .device img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  /* Margins in % follow the width, like the frame's padding, so the screen sits evenly inside the bezel. */
-  margin: 1.9%;
-  width: 96.2%;
-  height: auto;
-  aspect-ratio: 750 / 1630;
-  opacity: 0;
-  scale: 1.02;
-  transition: opacity 0.6s ease, scale 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.preview .device img.is-active { opacity: 1; scale: 1; }
-
-/* Without JavaScript, the first screen shows. */
-html:not(.js) .preview .device > :first-child img, html:not(.js) .preview .device > img:first-child { opacity: 1; scale: 1; }
-
 /* Each screen also travels with its words, for narrow windows. */
 .shot { display: none; }
 
@@ -384,21 +287,19 @@ html:not(.js) .preview .device > :first-child img, html:not(.js) .preview .devic
 .hero > * { animation: rise 0.6s ease-out both; }
 .hero > :nth-child(2) { animation-delay: 0.15s; }
 .hero > :nth-child(3) { animation-delay: 0.3s; }
-.preview .device { animation: rise 0.8s ease-out 0.2s both; }
+.page-split .phone .device { animation: rise 0.8s ease-out 0.2s both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero > *, .preview .device, .preview::before, .swash::after { animation: none; }
-  .preview .device img { transition: none; }
+  .hero > *, .page-split .phone .device, .swash::after { animation: none; }
 }
 
 /* Support, privacy and the Goodreads page: one reading column, same voice. */
 
-/* Support, privacy and the other pages: the same left edge as the home page's words. */
-.legal { max-width: calc(794px + 2 * clamp(24px, 7vw, 140px)); padding: 40px clamp(24px, 7vw, 140px) 0; }
-/* A page set like the home page (the BookTok one): its article sits in the left column, beside the phone. */
-.content .legal { max-width: none; padding: 0; }
-.content .legal section h2 { margin-top: 0; }
-.content .legal section > p { max-width: 794px; }
+/* Support, privacy and the other text pages: one column on the home page's centred grid (main.wrap). */
+.wrap > .legal { max-width: 860px; padding-top: 40px; }
+/* A page with a phone (the BookTok one): its article sits in the column of words. */
+.page-words .legal section h2 { margin-top: 0; }
+.page-words .legal section > p { max-width: 794px; }
 
 /* Every page but the home page starts with where it sits: Reliure › this page. */
 .breadcrumb { margin-bottom: 40px; font-size: 16px; }
@@ -460,23 +361,19 @@ html:not(.js) .preview .device > :first-child img, html:not(.js) .preview .devic
 .faq-list details p { margin-top: 0; padding-bottom: 13px; line-height: 1.5; max-width: 794px; }
 .faq-list details ol { margin: 0 0 16px; }
 
-.not-found { padding-top: 96px; padding-bottom: 120px; }
+.wrap.not-found { padding-top: 96px; padding-bottom: 0; }
 .not-found h1 span { color: var(--muted); }
 
 /* Narrow windows: one column, each screen under its words. */
 
 @media (max-width: 960px) {
-  .split { grid-template-columns: 1fr; }
-  .preview { display: none; }
-  /* Above the phone's halo, which may drift in behind the words. */
-.content { position: relative; z-index: 1; padding: 48px 32px; }
+  .page-split { display: block; }
+  .page-words { padding-bottom: 0; }
   .shot { display: block; width: min(68vw, 300px); margin-top: 36px; }
 }
 
 @media (max-width: 600px) {
   body { font-size: 17px; }
-  /* Above the phone's halo, which may drift in behind the words. */
-.content { position: relative; z-index: 1; padding: 40px 24px; }
   .label { font-size: 13px; letter-spacing: 0.18em; }
   h2 { font-size: 24px; }
   .rows li { grid-template-columns: 1fr; }
@@ -690,10 +587,7 @@ html:not(.js) .step button { color: var(--white); cursor: default; }
 
 /* The footer in columns (Arpente's), on every page (scripts/common.py). */
 .site-footer { margin-top: 120px; padding: 0 0 48px; }
-.home ~ .wrap > .site-footer { margin-top: 0; }
-/* On the other pages the bar and the footer share the words' left edge, not the home page's centred grid. */
-.top:not(.over) .top-in { max-width: none; padding: 0 clamp(24px, 7vw, 140px); }
-.foot-wrap { padding: 0 clamp(24px, 7vw, 140px); }
+.home ~ .wrap > .site-footer, .page-split ~ .wrap > .site-footer { margin-top: 0; }
 .site-footer .foot-bottom a { text-decoration: none; }
 .site-footer .foot-bottom p a:hover { text-decoration: underline; }
 .foot-top { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 2.4fr); gap: 40px 56px; }
