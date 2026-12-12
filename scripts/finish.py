@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bring every page of reliure.me in step, hand-written and generated alike:
 
-- the footer: the same links on every page, then the page in the other languages
+- the bar at the top and the footer in columns, the same on every page (404.html included)
 - the hreflang links and og:locale:alternate of the pages in site.PAGES (en, fr, es)
 - sitemap.xml, from each page's canonical URL, hreflang links and dateModified
 - a check: titles of 60 characters or less, descriptions of 160 or less, one canonical each
@@ -49,11 +49,22 @@ def set_hreflang(text, alternates, lang):
     return text
 
 
-def set_footer(text, lang, here, alternates):
-    m = re.search(r"\n( *)<footer>.*?</footer>", text, re.S)
+def set_topbar(text, lang, here, alternates, root=None):
+    """The bar at the top, right after the skip link (replacing the one already there)."""
+    text = re.sub(r'\n *<header class="top[^"]*">.*?</header>', "", text, flags=re.S)
+    m = re.search(r'\n *<a class="skip" href="#main">[^<]*</a>', text)
     if not m:
         return text
-    return text[:m.start()] + "\n" + s.footer(lang, here, alternates, indent=m.group(1)) + text[m.end():]
+    return text[:m.end()] + "\n" + s.topbar(lang, here, alternates, root) + text[m.end():]
+
+
+def set_footer(text, lang, here, alternates, root=None):
+    """The footer in columns at the bottom of the page, before the script: wherever the old one stood (inside the
+    column of words on the pages with a phone), it now spans the page."""
+    text = re.sub(r'\n *<div class="(?:wrap|foot-wrap)">\s*<footer class="site-footer">.*?</footer>\s*</div>', "", text, flags=re.S)
+    text = re.sub(r"\n *<footer>.*?</footer>", "", text, flags=re.S)
+    m = re.search(r'\n *<script src="[^"]*assets/main\.js"', text) or re.search(r"\n</body>", text)
+    return text[:m.start()] + "\n\n" + s.footer(lang, here, alternates, root) + "\n" + text[m.start():]
 
 
 def main():
@@ -63,7 +74,9 @@ def main():
         lang = s.lang_of(here)
         alternates = alternates_of(text, here)
         new = set_hreflang(text, alternates, lang)
+        new = set_topbar(new, lang, here, alternates)
         new = set_footer(new, lang, here, alternates)
+        new = re.sub(r"\n{3,}", "\n\n", new)
         if new != text:
             f.write_text(new)
         title = re.search(r"<title>(.*?)</title>", new, re.S).group(1)
@@ -80,6 +93,13 @@ def main():
             continue
         dates = re.findall(r'"dateModified": "(\d{4}-\d\d-\d\d)"', new)
         entries.append((here, max(dates) if dates else None, alternates))
+
+    page404 = ROOT / "404.html"
+    text = page404.read_text()
+    new = set_footer(set_topbar(text, "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/"), "en", "", {"en": "", "fr": "fr/", "es": "es/"}, "/")
+    new = re.sub(r"\n{3,}", "\n\n", new)
+    if new != text:
+        page404.write_text(new)
 
     order = {p: i for i, p in enumerate(v for g in s.PAGES for v in g.values())}
     entries.sort(key=lambda e: (order.get(e[0], len(order)), e[0]))

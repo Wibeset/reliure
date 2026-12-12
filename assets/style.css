@@ -95,8 +95,7 @@ h2 {
   font-size: 28px;
   font-weight: 400;
   line-height: 1.3;
-  /* Quiet signposts, the same tone as the label above the title. */
-  color: var(--muted);
+  color: var(--white);
 }
 
 p { line-height: 1.6; }
@@ -114,7 +113,7 @@ p + p { margin-top: 15px; }
 }
 
 /* Above the phone's halo, which may drift in behind the words. */
-.content { position: relative; z-index: 1; padding: 72px clamp(24px, 4vw, 64px) 64px clamp(24px, 7vw, 140px); }
+.content { position: relative; z-index: 1; padding: 40px clamp(24px, 4vw, 64px) 64px clamp(24px, 7vw, 140px); }
 
 .screen p { max-width: 794px; }
 /* In the screen sections, the words sit right under their heading. */
@@ -195,13 +194,16 @@ h1 { isolation: isolate; }
   align-items: center;
   gap: 10px;
   padding: 12px 22px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
+  background: var(--white);
+  color: var(--bg);
   font-size: 17px;
+  font-weight: 600;
   text-decoration: none;
-  transition: border-color 0.25s ease, background-color 0.25s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
-.store:hover { border-color: var(--white); background: rgba(255, 255, 255, 0.04); }
+/* The white pill of the home page, a little smaller. */
+.store:hover { transform: translateY(-2px); background: rgb(255 255 255 / 0.9); }
 .store svg { width: 18px; height: 18px; fill: currentColor; }
 
 .soon { color: var(--faint); white-space: nowrap; }
@@ -282,13 +284,13 @@ h1 { isolation: isolate; }
 /* On wide screens the right half stays put while the left scrolls; its screens cross-fade into one another. */
 .preview {
   position: sticky;
-  top: 0;
+  top: 68px;
   align-self: start;
   display: grid;
   justify-items: center;
   align-items: start;
-  height: 100vh;
-  padding-top: 7vh;
+  height: calc(100vh - 68px);
+  padding-top: 4vh;
   /* The phone runs off the bottom of the window. Only the top and bottom are clipped, so the halo can spread
      sideways (.split's overflow-x: clip keeps it from adding a horizontal scroll). */
   clip-path: inset(0 -100vw);
@@ -372,22 +374,7 @@ html:not(.js) .preview .device > :first-child img, html:not(.js) .preview .devic
 /* Each screen also travels with its words, for narrow windows. */
 .shot { display: none; }
 
-/* Footer */
-
-/* The links, then “Made with ♥ by Wibeset.”, left-aligned like everything else. */
-footer {
-  margin-top: 40px;
-  padding: 0 clamp(24px, 7vw, 140px) 56px;
-}
-footer p { font-size: 16px; color: var(--muted); }
-footer p a { color: var(--white); text-decoration: none; }
-footer p a:hover { text-decoration: underline; }
 .heart { display: inline-block; width: 15px; height: 14px; margin: 0 2px; vertical-align: -1px; fill: #e5383b; }
-footer nav { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
-footer p { margin-top: 10px; }
-footer nav a { color: var(--faint); text-decoration: none; }
-.content footer { padding: 40px 0 0; }
-footer nav a:hover, footer nav a[aria-current] { color: var(--white); }
 
 /* Entrance: the hero rises in, as on Wibeset. */
 @keyframes rise {
@@ -407,8 +394,7 @@ footer nav a:hover, footer nav a[aria-current] { color: var(--white); }
 /* Support, privacy and the Goodreads page: one reading column, same voice. */
 
 /* Support, privacy and the other pages: the same left edge as the home page's words. */
-.legal { max-width: calc(794px + 2 * clamp(24px, 7vw, 140px)); padding: 72px clamp(24px, 7vw, 140px) 0; }
-.legal ~ footer { margin-top: 90px; }
+.legal { max-width: calc(794px + 2 * clamp(24px, 7vw, 140px)); padding: 40px clamp(24px, 7vw, 140px) 0; }
 /* A page set like the home page (the BookTok one): its article sits in the left column, beside the phone. */
 .content .legal { max-width: none; padding: 0; }
 .content .legal section h2 { margin-top: 0; }
@@ -496,18 +482,17 @@ footer nav a:hover, footer nav a[aria-current] { color: var(--white); }
   .rows li { grid-template-columns: 1fr; }
 }
 
-/* Touch screens: links in the footer and the breadcrumb get a 44px tap target. */
+/* Touch screens: links in the breadcrumb get a 44px tap target. */
 @media (pointer: coarse) {
-  footer nav a, .breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; }
-  footer nav { gap: 0 22px; }
+  .breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 /* ————————————————————————————————————————————————————————————————————————————————————————————
    Home (December 2026): the iOS app's look on the web (../reliure-ios, Encre.swift and CoverGlow.swift), laid out
    like Arpente's home (../arpente). A see-through bar at the top, the hero on the glow of a book's cover, the six
    screens beside one phone that follows the one being read (main.js), then two books as the app's cards, the
-   features, four series on a shelf, the open questions, the other apps and a last call. Scoped to .home, .top and
-   .site-footer: the other pages keep the styles above.
+   features, four series on a shelf, the open questions, the other apps and a last call. The bar and the footer
+   (.top, .site-footer) are on every page; the rest is scoped to .home.
    ———————————————————————————————————————————————————————————————————————————————————————————— */
 
 :root {
@@ -532,8 +517,10 @@ footer nav a:hover, footer nav a[aria-current] { color: var(--white); }
 .home h2 { margin: 0 0 40px; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.15; color: var(--white); text-wrap: balance; }
 .home h3 { font-family: var(--serif); font-weight: 400; color: var(--white); }
 
-/* The bar: see-through, over the hero, so the cover's glow runs up under it; blurred, for what scrolls beneath. */
-.top { position: sticky; top: 0; z-index: 50; margin-bottom: -68px; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+/* The bar, on every page (scripts/common.py): see-through and blurred, for what scrolls beneath; on the home page it
+   lies over the hero (.over), so the cover's glow runs up under it. */
+.top { position: sticky; top: 0; z-index: 50; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.top.over { margin-bottom: -68px; }
 .top-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; max-width: 1320px; min-height: 68px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); }
 .top-logo { display: flex; align-items: center; gap: 12px; font-family: var(--serif); font-size: 20px; color: var(--white); text-decoration: none; }
 .top-logo img { width: 32px; height: 32px; border-radius: 8px; }
@@ -701,8 +688,14 @@ html:not(.js) .step button { color: var(--white); cursor: default; }
 .last-call p { position: relative; font-size: 17px; color: var(--muted); }
 .last-call .pill { position: relative; }
 
-/* The footer in columns (Arpente's), overriding the plain footer of the other pages. */
-.site-footer { margin-top: 0; padding: 0 0 48px; }
+/* The footer in columns (Arpente's), on every page (scripts/common.py). */
+.site-footer { margin-top: 120px; padding: 0 0 48px; }
+.home ~ .wrap > .site-footer { margin-top: 0; }
+/* On the other pages the bar and the footer share the words' left edge, not the home page's centred grid. */
+.top:not(.over) .top-in { max-width: none; padding: 0 clamp(24px, 7vw, 140px); }
+.foot-wrap { padding: 0 clamp(24px, 7vw, 140px); }
+.site-footer .foot-bottom a { text-decoration: none; }
+.site-footer .foot-bottom p a:hover { text-decoration: underline; }
 .foot-top { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 2.4fr); gap: 40px 56px; }
 .foot-logo { display: inline-flex; align-items: center; gap: 12px; font-family: var(--serif); font-size: 22px; color: var(--white); text-decoration: none; }
 .foot-logo img { width: 36px; height: 36px; border-radius: 9px; }

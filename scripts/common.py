@@ -76,31 +76,16 @@ T = {
         "skip": "Skip to content", "crumbs": "Breadcrumb", "footer": "Footer", "preview": "Reliure on iPhone",
         "store": "Download on the App Store", "updated": "Last updated: {date}", "questions": "Questions",
         "made": 'Made with {heart} by <a href="https://wibeset.ca">Wibeset</a>. Developed in Canada.', "love": "love",
-        "links": [("support/", "Support"), ("privacy/", "Privacy"), ("whats-new/", "What’s new"),
-                  ("alternatives/", "Alternatives"), ("goodreads-alternative/", "Goodreads alternative"),
-                  ("booktok-tracker/", "BookTok tracker"),
-                  ("reading-order/", "Reading order"), ("tropes/", "Tropes"),
-                  ("reading-challenge-2027/", "Reading challenge 2027")],
     },
     "fr": {
         "skip": "Aller au contenu", "crumbs": "Fil d’Ariane", "footer": "Pied de page", "preview": "Reliure sur iPhone",
         "store": "Télécharger dans l’App Store", "updated": "Dernière mise à jour : {date}", "questions": "Questions",
         "made": 'Fait avec {heart} par <a href="https://wibeset.ca">Wibeset</a>. Développé au Canada.', "love": "amour",
-        "links": [("fr/assistance/", "Assistance"), ("fr/confidentialite/", "Confidentialité"),
-                  ("fr/nouveautes/", "Nouveautés"), ("fr/alternatives/", "Alternatives"),
-                  ("fr/alternative-goodreads/", "Alternative à Goodreads"),
-                  ("fr/suivi-booktok/", "Suivi BookTok"), ("fr/ordre-de-lecture/", "Ordre de lecture"),
-                  ("fr/tropes/", "Tropes"), ("fr/defi-lecture-2027/", "Défi lecture 2027")],
     },
     "es": {
         "skip": "Saltar al contenido", "crumbs": "Ruta de navegación", "footer": "Pie de página", "preview": "Reliure en iPhone",
         "store": "Descargar en el App Store", "updated": "Última actualización: {date}", "questions": "Preguntas",
         "made": 'Hecho con {heart} por <a href="https://wibeset.ca">Wibeset</a>. Desarrollado en Canadá.', "love": "amor",
-        "links": [("es/soporte/", "Soporte"), ("es/privacidad/", "Privacidad"), ("es/novedades/", "Novedades"),
-                  ("es/alternativas/", "Alternativas"), ("es/alternativa-goodreads/", "Alternativa a Goodreads"),
-                  ("es/seguimiento-booktok/", "Seguimiento BookTok"),
-                  ("es/orden-de-lectura/", "Orden de lectura"), ("es/tropos/", "Tropos"),
-                  ("es/reto-de-lectura-2027/", "Reto de lectura 2027")],
     },
 }
 
@@ -124,20 +109,88 @@ def app_id(lang):
     return f"{SITE}/{'' if lang == 'en' else lang + '/'}#app"
 
 
-def footer(lang, here, alternates, indent="    "):
-    """The footer of the page at `here`: the main links, then the same page in the other languages."""
-    t, u = T[lang], up(here)
-    links = [f'<a href="{STORE}">App Store ↗</a>']
-    for p, label in t["links"]:
-        current = ' aria-current="page"' if p == here else ""
-        links.append(f'<a href="{u}{p}"{current}>{e(label)}</a>')
-    for l in LANGS:
-        if l != lang and l in alternates:
-            links.append(f'<a href="{u}{alternates[l]}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>')
-    nav = "\n".join(f"{indent}    {a}" for a in links)
+# The bar at the top and the footer in columns, the same on every page (the home page's design, December 2026).
+CHROME = {
+    "en": {
+        "nav": ["The app", "Series", "Questions"], "get": "Get the app", "lang": "Language",
+        "brand": "The free reading tracker app for iPhone. No account, no ads and no subscription.",
+        "cols": [("Reading", [("reading-order/", "Reading orders"), ("tropes/", "Tropes"),
+                              ("reading-challenge-2027/", "Reading challenge 2027"), ("booktok-tracker/", "BookTok tracker")]),
+                 ("Compare", [("alternatives/", "Alternatives"), ("goodreads-alternative/", "Goodreads alternative"),
+                              ("storygraph-alternative/", "StoryGraph alternative"), ("goodreads-export/", "Goodreads export")]),
+                 ("The app", [("reading-journal-app/", "Reading journal"), ("reading-timer/", "Reading timer"),
+                              ("whats-new/", "What’s new"), ("support/", "Support"), ("privacy/", "Privacy")])],
+    },
+    "fr": {
+        "nav": ["L’app", "Séries", "Questions"], "get": "Obtenir l’app", "lang": "Langue",
+        "brand": "L’app gratuite pour suivre vos lectures sur iPhone. Sans compte, sans pub et sans abonnement.",
+        "cols": [("Lectures", [("fr/ordre-de-lecture/", "Ordres de lecture"), ("fr/tropes/", "Tropes"),
+                               ("fr/defi-lecture-2027/", "Défi lecture 2027"), ("fr/suivi-booktok/", "Suivi BookTok")]),
+                 ("Comparer", [("fr/alternatives/", "Alternatives"), ("fr/alternative-goodreads/", "Alternative à Goodreads"),
+                               ("fr/alternative-storygraph/", "Alternative à StoryGraph"), ("fr/export-goodreads/", "Export Goodreads")]),
+                 ("L’app", [("fr/journal-de-lecture/", "Journal de lecture"), ("fr/minuteur-de-lecture/", "Minuteur de lecture"),
+                            ("fr/nouveautes/", "Nouveautés"), ("fr/assistance/", "Assistance"), ("fr/confidentialite/", "Confidentialité")])],
+    },
+    "es": {
+        "nav": ["La app", "Sagas", "Preguntas"], "get": "Obtener la app", "lang": "Idioma",
+        "brand": "La app gratis para seguir tus lecturas en iPhone. Sin cuenta, sin anuncios y sin suscripción.",
+        "cols": [("Lecturas", [("es/orden-de-lectura/", "Órdenes de lectura"), ("es/tropos/", "Tropos"),
+                               ("es/reto-de-lectura-2027/", "Reto de lectura 2027"), ("es/seguimiento-booktok/", "Seguimiento BookTok")]),
+                 ("Comparar", [("es/alternativas/", "Alternativas"), ("es/alternativa-goodreads/", "Alternativa a Goodreads"),
+                               ("es/alternativa-storygraph/", "Alternativa a StoryGraph"), ("es/exportar-goodreads/", "Exportar a Goodreads")]),
+                 ("La app", [("es/diario-de-lectura/", "Diario de lectura"), ("es/temporizador-de-lectura/", "Temporizador de lectura"),
+                             ("es/novedades/", "Novedades"), ("es/soporte/", "Soporte"), ("es/privacidad/", "Privacidad")])],
+    },
+}
+SHORT = {"en": "EN", "fr": "FR", "es": "ES"}
+
+
+def home_of(lang):
+    return "" if lang == "en" else lang + "/"
+
+
+def topbar(lang, here, alternates, root=None):
+    """The bar at the top: the logo, the home page's sections, the languages and the App Store. On the home page it
+    lies over the hero (class "over"), so the cover's glow runs up under it. `root`: the way to the site's root,
+    "/" on the 404 page, which is served at any address."""
+    c, u, home = CHROME[lang], up(here) if root is None else root, home_of(lang)
+    at_home = here == home and root is None
+    logo = f"{u}{home}" or "./"
+    to = "" if at_home else f"{u}{home}"
+    nav = "".join(f'<a href="{to}#{a}">{e(label)}</a>' for a, label in zip(["app", "series", "faq"], c["nav"]))
+    langs = " ".join(f'<span aria-current="true">{SHORT[l]}</span>' if l == lang else
+                     f'<a href="{u}{alternates[l]}" hreflang="{l}" lang="{l}">{SHORT[l]}</a>'
+                     for l in LANGS if l == lang or l in alternates)
+    return (f'  <header class="top{" over" if at_home else ""}">\n    <div class="top-in">\n'
+            f'      <a class="top-logo" href="{logo}"><img src="{u}assets/icon-dark.png" width="32" height="32" alt="">Reliure</a>\n'
+            f'      <nav aria-label="Sections">{nav}</nav>\n'
+            f'      <span class="top-lang">{langs}</span>\n'
+            f'      <a class="pill small" href="{STORE}">{e(c["get"])}</a>\n'
+            f'    </div>\n  </header>')
+
+
+def footer(lang, here, alternates, root=None):
+    """The footer in columns: the brand and the App Store, three columns of links, then "Made with ♥ by Wibeset" and
+    the same page in the other languages."""
+    t, c, u, home = T[lang], CHROME[lang], up(here) if root is None else root, home_of(lang)
+    logo = f"{u}{home}" or "./"
+    cols = []
+    for title, links in c["cols"]:
+        items = "\n".join(f'              <li><a href="{u}{p}"{" aria-current=\"page\"" if p == here else ""}>{e(label)}</a></li>'
+                          for p, label in links)
+        cols.append(f'          <div>\n            <p class="foot-title">{e(title)}</p>\n            <ul>\n{items}\n            </ul>\n          </div>')
+    langs = "".join(f'<span aria-current="true">{LANG_NAME[l]}</span>' if l == lang else
+                    f'<a href="{u}{alternates[l]}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>'
+                    for l in LANGS if l == lang or l in alternates)
     made = t["made"].format(heart=HEART.format(love=t["love"]))
-    return (f'{indent}<footer>\n{indent}  <nav aria-label="{e(t["footer"])}">\n{nav}\n{indent}  </nav>\n'
-            f'{indent}  <p>{made}</p>\n{indent}</footer>')
+    at_home = here == home and root is None
+    return (f'  <div class="{"wrap" if at_home else "foot-wrap"}">\n    <footer class="site-footer">\n      <div class="foot-top">\n        <div class="foot-brand">\n'
+            f'          <a class="foot-logo" href="{logo}"><img src="{u}assets/icon-dark.png" width="36" height="36" alt="" loading="lazy" decoding="async">Reliure</a>\n'
+            f'          <p>{e(c["brand"])}</p>\n'
+            f'          <a class="store" href="{STORE}">{APPLE}{e(t["store"])}</a>\n'
+            f'        </div>\n        <nav aria-label="{e(t["footer"])}">\n' + "\n".join(cols) + '\n        </nav>\n      </div>\n'
+            f'      <div class="foot-bottom">\n        <p>{made}</p>\n'
+            f'        <nav class="foot-lang" aria-label="{e(c["lang"])}">{langs}</nav>\n      </div>\n    </footer>\n  </div>')
 
 
 def ld_json(graph):
@@ -236,18 +289,21 @@ def page(lang, here, alternates, title, description, crumbs, article, screens, g
     t = T[lang]
     body = f"""<body>
   <a class="skip" href="#main">{e(t["skip"])}</a>
+{topbar(lang, here, alternates)}
   <div class="split">
   <main id="main" class="content">
     <article class="legal">
 {breadcrumb(lang, here, crumbs)}
 {article}
     </article>
-{footer(lang, here, alternates)}
   </main>
 
   <!-- Captured from the simulator with sample data (scripts/capture-screens.sh). main.js shows the screen of the section being read. -->
 {preview(lang, here, screens)}
   </div>
+
+{footer(lang, here, alternates)}
+
   <script src="{up(here)}assets/main.js" defer></script>
 </body>
 </html>
