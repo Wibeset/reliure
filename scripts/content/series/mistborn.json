@@ -1,0 +1,219 @@
+{
+  "slug": "mistborn",
+  "author": "Brandon Sanderson",
+  "group": "fantasy",
+  "status": "ongoing",
+  "source": {
+    "url": "https://www.brandonsanderson.com/pages/the-mistborn-saga-the-original-trilogy",
+    "label": {
+      "en": "Brandon Sanderson’s website",
+      "fr": "Site de Brandon Sanderson",
+      "es": "Web de Brandon Sanderson"
+    }
+  },
+  "name": {
+    "en": "Mistborn",
+    "fr": "Fils-des-Brumes",
+    "es": "Nacidos de la bruma"
+  },
+  "short": null,
+  "tropes": [
+    "heist",
+    "found-family",
+    "chosen-one"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2006,
+      "kind": "novel",
+      "title": {
+        "en": "The Final Empire",
+        "fr": "L’Empire ultime",
+        "es": "El imperio final"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2007,
+      "kind": "novel",
+      "title": {
+        "en": "The Well of Ascension",
+        "fr": "Le Puits de l’ascension",
+        "es": "El pozo de la ascensión"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2008,
+      "kind": "novel",
+      "title": {
+        "en": "The Hero of Ages",
+        "fr": "Le Héros des siècles",
+        "es": "El héroe de las eras"
+      },
+      "note": {
+        "en": "Ends the first era: the original trilogy is complete here.",
+        "fr": "Clôt la première ère : la trilogie d’origine s’arrête ici.",
+        "es": "Cierra la primera era: aquí termina la trilogía original."
+      }
+    },
+    {
+      "number": "4",
+      "year": 2011,
+      "kind": "novel",
+      "title": {
+        "en": "The Alloy of Law",
+        "fr": "L’Alliage de la justice",
+        "es": "Aleación de ley"
+      },
+      "note": {
+        "en": "Starts Era 2 (Wax and Wayne), 300 years later.",
+        "fr": "Ouvre l’ère 2 (Wax & Wayne), 300 ans plus tard.",
+        "es": "Abre la era 2 (Wax y Wayne), 300 años después."
+      }
+    },
+    {
+      "number": "5",
+      "year": 2015,
+      "kind": "novel",
+      "title": {
+        "en": "Shadows of Self",
+        "fr": "Jeux de masques",
+        "es": "Sombras de identidad"
+      }
+    },
+    {
+      "number": "6",
+      "year": 2016,
+      "kind": "novel",
+      "title": {
+        "en": "The Bands of Mourning",
+        "fr": "Les Bracelets des Larmes",
+        "es": "Brazales de duelo"
+      }
+    },
+    {
+      "number": "3.5",
+      "year": 2016,
+      "kind": "novella",
+      "title": {
+        "en": "Secret History",
+        "fr": "Fils-des-Brumes : l’histoire secrète",
+        "es": "Historia secreta"
+      },
+      "note": {
+        "en": "Read after The Bands of Mourning, which it lightly spoils.",
+        "fr": "À lire après Les Bracelets des Larmes, qu’elle divulgâche un peu.",
+        "es": "Léela después de Brazales de duelo, porque la destripa un poco."
+      }
+    },
+    {
+      "number": "7",
+      "year": 2022,
+      "kind": "novel",
+      "title": {
+        "en": "The Lost Metal",
+        "fr": "Le Métal perdu",
+        "es": "El metal perdido"
+      },
+      "note": {
+        "en": "Ends Era 2.",
+        "fr": "Clôt l’ère 2.",
+        "es": "Cierra la era 2."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Mistborn Reading Order: All 7 Novels + Secret History",
+      "description": "Mistborn reading order: the 7 novels in order, Era 1 from The Final Empire and Era 2 (Wax and Wayne) to The Lost Metal, plus where Secret History fits.",
+      "h1": "Mistborn reading order",
+      "lede": "Mistborn has seven novels in two eras, plus the novella Secret History. Start with The Final Empire, read the original trilogy, then the four Wax and Wayne books, with Secret History after The Bands of Mourning.",
+      "about": "<p>Brandon Sanderson’s <em>Mistborn</em> is adult epic fantasy built around one of the genre’s best-known magic systems, allomancy, in which people burn metals to gain powers. In <em>The Final Empire</em>, ash falls from the sky, mists cover the land at night and an immortal emperor, the Lord Ruler, has reigned for a thousand years. A street thief named Vin is recruited by a crew planning the biggest heist imaginable: bringing the empire down.</p><p>The original trilogy (2006–2008) forms Era 1. Era 2, known as Wax and Wayne (2011–2022), jumps 300 years ahead to an industrial world of railways and revolvers, following a lawman who returns to the city after years on the frontier. Both eras are written for adults but are accessible to older teens.</p>",
+      "advice": "<p>Read in publication order. Era 2 is a new story with new heroes and can technically be read on its own, but it is far more rewarding after the trilogy. Sanderson numbers <em>Secret History</em> as book 3.5 because it revisits Era 1 from another angle, but his own site notes that it spoils parts of the trilogy and lightly touches <em>The Bands of Mourning</em>, so read it after that book. Two short stories, <em>The Eleventh Metal</em> and <em>Allomancer Jak and the Pits of Eltania</em>, are optional extras collected in <em>Arcanum Unbounded</em>.</p><p><em>Mistborn</em> is part of the Cosmere, the shared universe behind most of Sanderson’s fantasy, including <em>The Stormlight Archive</em>. You do not need any other Cosmere book to enjoy it. Both eras are complete; Sanderson has said a third era is planned, with no release date announced.</p>",
+      "faq": [
+        {
+          "q": "How many Mistborn books are there?",
+          "a": "Seven novels: the original trilogy (Era 1) and four Wax and Wayne books (Era 2), plus the novella Secret History."
+        },
+        {
+          "q": "Should I read Wax and Wayne after the original trilogy?",
+          "a": "Yes. Era 2 tells a new story 300 years later, but it builds on the history and characters of the trilogy and spoils its ending."
+        },
+        {
+          "q": "When should I read Mistborn: Secret History?",
+          "a": "After The Bands of Mourning. It spoils the whole original trilogy and lightly touches book 6."
+        },
+        {
+          "q": "Do I need to read other Cosmere books first?",
+          "a": "No. Mistborn is one of the usual starting points for the Cosmere and stands on its own."
+        },
+        {
+          "q": "Is there a Mistborn movie?",
+          "a": "A film is in development. Sanderson announced in July 2026 that he had finished a first draft of the screenplay; there is no release date."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture de Fils-des-Brumes : les 7 romans",
+      "description": "Ordre de lecture de Fils-des-Brumes (Mistborn) : les 7 romans, de L’Empire ultime au Métal perdu, l’ère Wax & Wayne et la place de L’Histoire secrète.",
+      "h1": "Ordre de lecture de Fils-des-Brumes (Mistborn)",
+      "lede": "Fils-des-Brumes compte sept romans répartis en deux ères, plus la novella L’Histoire secrète. Commencez par L’Empire ultime, lisez la trilogie, puis les quatre tomes de Wax & Wayne, avec L’Histoire secrète après Les Bracelets des Larmes.",
+      "about": "<p><em>Fils-des-Brumes</em> (<em>Mistborn</em>) de Brandon Sanderson est une fantasy épique adulte construite autour d’un système de magie très connu, l’allomancie : certains peuvent brûler des métaux pour obtenir des pouvoirs. Dans <em>L’Empire ultime</em>, des cendres tombent du ciel, les brumes envahissent le pays chaque nuit et un empereur immortel règne depuis mille ans. Vin, une jeune voleuse des rues, est recrutée par une bande qui prépare le casse le plus ambitieux qui soit : renverser l’empire.</p><p>La trilogie d’origine (2006-2008 en anglais) forme la première ère. La deuxième, Wax & Wayne (2011-2022), fait un bond de 300 ans vers un monde industriel de trains et de revolvers, et suit un justicier qui revient en ville après des années à la frontière. En France, la série paraît au Livre de Poche, dans une traduction de Mélanie Fazi.</p>",
+      "advice": "<p>Lisez dans l’ordre de parution. L’ère 2 raconte une nouvelle histoire avec de nouveaux héros, mais elle est bien plus riche après la trilogie. Sanderson numérote <em>L’Histoire secrète</em> 3.5, car elle revisite la première ère sous un autre angle, mais son site précise qu’elle dévoile la trilogie et effleure <em>Les Bracelets des Larmes</em> : lisez-la après ce tome. En grand format, elle est d’ailleurs publiée à la suite des <em>Bracelets des Larmes</em>. La nouvelle <em>Le Onzième Métal</em> est un bonus facultatif.</p><p><em>Fils-des-Brumes</em> fait partie du Cosmere, l’univers partagé de la plupart des romans de fantasy de Sanderson, dont <em>Les Archives de Roshar</em>. Aucun autre livre du Cosmere n’est nécessaire pour l’apprécier. Les deux ères sont terminées ; Sanderson a annoncé une troisième ère, sans date de sortie.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de livres dans Fils-des-Brumes ?",
+          "a": "Sept romans : la trilogie d’origine (ère 1) et les quatre tomes de Wax & Wayne (ère 2), plus la novella L’Histoire secrète."
+        },
+        {
+          "q": "Faut-il lire Wax & Wayne après la trilogie ?",
+          "a": "Oui. L’ère 2 raconte une nouvelle histoire 300 ans plus tard, mais elle s’appuie sur la trilogie et en dévoile la fin."
+        },
+        {
+          "q": "Quand lire L’Histoire secrète ?",
+          "a": "Après Les Bracelets des Larmes. Elle dévoile toute la trilogie et effleure le sixième tome."
+        },
+        {
+          "q": "Faut-il lire d’autres livres du Cosmere avant ?",
+          "a": "Non. Fils-des-Brumes est l’une des portes d’entrée habituelles du Cosmere et se lit seul."
+        },
+        {
+          "q": "Y aura-t-il un film Fils-des-Brumes ?",
+          "a": "Un film est en développement. Sanderson a annoncé en juillet 2026 avoir terminé une première version du scénario ; aucune date de sortie n’est fixée."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Nacidos de la bruma: 7 novelas",
+      "description": "Orden de lectura de Nacidos de la bruma (Mistborn): las 7 novelas, de El imperio final a El metal perdido, Wax y Wayne y dónde va Historia secreta.",
+      "h1": "Orden de lectura de Nacidos de la bruma (Mistborn)",
+      "lede": "Nacidos de la bruma tiene siete novelas en dos eras, más la novela corta Historia secreta. Empieza por El imperio final, lee la trilogía original y luego los cuatro libros de Wax y Wayne, con Historia secreta después de Brazales de duelo.",
+      "about": "<p><em>Nacidos de la bruma</em> (<em>Mistborn</em>), de Brandon Sanderson, es fantasía épica adulta construida alrededor de uno de los sistemas de magia más conocidos del género, la alomancia: algunas personas queman metales para obtener poderes. En <em>El imperio final</em> cae ceniza del cielo, la bruma cubre la tierra cada noche y un emperador inmortal gobierna desde hace mil años. Vin, una ladrona callejera, entra en una banda que prepara el golpe más ambicioso posible: derribar el imperio.</p><p>La trilogía original (2006-2008 en inglés) forma la primera era. La segunda, Wax y Wayne (2011-2022), salta 300 años hacia un mundo industrial de trenes y revólveres, y sigue a un agente de la ley que vuelve a la ciudad tras años en la frontera. En español la publica Nova, que numera las siete novelas del 1 al 7.</p>",
+      "advice": "<p>Lee en orden de publicación. La segunda era cuenta una historia nueva con otros protagonistas, pero gana mucho si antes has leído la trilogía. Sanderson numera <em>Historia secreta</em> como libro 3.5 porque revisita la primera era desde otro ángulo, pero su web advierte que destripa la trilogía y roza <em>Brazales de duelo</em>, así que léela después de ese libro. Dos relatos, <em>The Eleventh Metal</em> y <em>Allomancer Jak and the Pits of Eltania</em>, son extras opcionales recogidos en la antología <em>Arcanum Unbounded</em>.</p><p><em>Nacidos de la bruma</em> forma parte del Cosmere, el universo compartido de casi toda la fantasía de Sanderson, incluido <em>El archivo de las tormentas</em>. No necesitas ningún otro libro del Cosmere para disfrutarla. Las dos eras están terminadas; Sanderson ha anunciado una tercera era, sin fecha de salida.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Nacidos de la bruma?",
+          "a": "Siete novelas: la trilogía original (era 1) y los cuatro libros de Wax y Wayne (era 2), más la novela corta Historia secreta."
+        },
+        {
+          "q": "¿Hay que leer Wax y Wayne después de la trilogía?",
+          "a": "Sí. La segunda era cuenta una historia nueva 300 años después, pero se apoya en la trilogía y destripa su final."
+        },
+        {
+          "q": "¿Cuándo leer Historia secreta?",
+          "a": "Después de Brazales de duelo. Destripa toda la trilogía original y roza el sexto libro."
+        },
+        {
+          "q": "¿Tengo que leer otros libros del Cosmere antes?",
+          "a": "No. Nacidos de la bruma es una de las puertas de entrada habituales al Cosmere y se entiende por sí sola."
+        },
+        {
+          "q": "¿Habrá película de Nacidos de la bruma?",
+          "a": "Hay una película en desarrollo. Sanderson anunció en julio de 2026 que había terminado un primer borrador del guion; no hay fecha de estreno."
+        }
+      ]
+    }
+  }
+}

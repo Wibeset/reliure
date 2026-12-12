@@ -1,0 +1,179 @@
+{
+  "slug": "a-song-of-ice-and-fire",
+  "author": "George R. R. Martin",
+  "group": "fantasy",
+  "status": "ongoing",
+  "source": {
+    "url": "https://www.penguinrandomhouse.com/series/SOO/a-song-of-ice-and-fire/",
+    "label": {
+      "en": "Penguin Random House series page",
+      "fr": "Page de la série chez Penguin Random House",
+      "es": "Página de la serie en Penguin Random House"
+    }
+  },
+  "name": {
+    "en": "A Song of Ice and Fire",
+    "fr": "Le Trône de fer",
+    "es": "Canción de hielo y fuego"
+  },
+  "short": "ASOIAF",
+  "tropes": [
+    "court-intrigue",
+    "morally-grey",
+    "dragons"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1996,
+      "kind": "novel",
+      "title": {
+        "en": "A Game of Thrones",
+        "fr": "Le Trône de fer, l’intégrale 1",
+        "es": "Juego de tronos"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1998,
+      "kind": "novel",
+      "title": {
+        "en": "A Clash of Kings",
+        "fr": "Le Trône de fer, l’intégrale 2",
+        "es": "Choque de reyes"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2000,
+      "kind": "novel",
+      "title": {
+        "en": "A Storm of Swords",
+        "fr": "Le Trône de fer, l’intégrale 3",
+        "es": "Tormenta de espadas"
+      }
+    },
+    {
+      "number": "4",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "A Feast for Crows",
+        "fr": "Le Trône de fer, l’intégrale 4",
+        "es": "Festín de cuervos"
+      },
+      "note": {
+        "en": "Covers events in the south at the same time as book 5.",
+        "fr": "Couvre les événements du Sud, en même temps que le tome 5.",
+        "es": "Narra lo que ocurre en el sur al mismo tiempo que el libro 5."
+      }
+    },
+    {
+      "number": "5",
+      "year": 2011,
+      "kind": "novel",
+      "title": {
+        "en": "A Dance with Dragons",
+        "fr": "Le Trône de fer, l’intégrale 5",
+        "es": "Danza de dragones"
+      },
+      "note": {
+        "en": "Runs parallel to book 4 for its first half, then moves past it.",
+        "fr": "Se déroule en parallèle du tome 4 dans sa première moitié, puis va plus loin.",
+        "es": "Su primera mitad transcurre en paralelo al libro 4; después lo supera."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "A Song of Ice and Fire Reading Order: All 5 Books",
+      "description": "A Song of Ice and Fire reading order: all 5 novels in order, from A Game of Thrones (1996) to A Dance with Dragons (2011), plus where Dunk & Egg fit.",
+      "h1": "A Song of Ice and Fire reading order",
+      "lede": "A Song of Ice and Fire has five published novels, read in publication order: start with A Game of Thrones (1996) and finish with A Dance with Dragons (2011). Two more books are planned, but neither has a release date.",
+      "about": "<p>George R. R. Martin’s <em>A Song of Ice and Fire</em> is an adult epic fantasy series set in Westeros, a continent where summers and winters can last for years. <em>A Game of Thrones</em> opens with Lord Eddard Stark called south to serve as the king’s Hand, while across the sea the exiled heirs of a fallen dynasty plot their return. The story is told through many point-of-view characters, chapter by chapter, and leans on politics, war and shifting loyalties more than on magic.</p><p>The first novel came out in 1996. The fourth and fifth books grew so long that Martin split the story by geography: <em>A Feast for Crows</em> (2005) follows one set of characters and <em>A Dance with Dragons</em> (2011) follows the others before catching up. HBO adapted the series as <em>Game of Thrones</em> (2011–2019).</p>",
+      "advice": "<p>Read the five novels in publication order. Books 4 and 5 overlap in time, and some fan-made “combined” orders interleave their chapters, but on a first read the published order works best: each book was written to be read whole.</p><p>Two companion works are optional. <em>A Knight of the Seven Kingdoms</em> collects the Dunk &amp; Egg novellas, set about 90 years before the main story; it is light, self-contained and can be read any time. <em>Fire &amp; Blood</em> (2018) is a mock history of House Targaryen set some 300 years earlier. The series is not finished: <em>The Winds of Winter</em> and <em>A Dream of Spring</em> are planned, and Martin has given no release date for either.</p>",
+      "faq": [
+        {
+          "q": "How many books are in A Song of Ice and Fire?",
+          "a": "Five novels have been published, from A Game of Thrones (1996) to A Dance with Dragons (2011). Martin plans seven in total."
+        },
+        {
+          "q": "Is A Song of Ice and Fire finished?",
+          "a": "No. The sixth book, The Winds of Winter, has no release date, and a seventh, A Dream of Spring, is planned after it."
+        },
+        {
+          "q": "Should I read A Feast for Crows and A Dance with Dragons together?",
+          "a": "Read them in order, one after the other. They cover the same period with different characters, and A Dance with Dragons tells you at the start how it relates to the previous book."
+        },
+        {
+          "q": "Where do Dunk & Egg and Fire & Blood fit?",
+          "a": "Both are optional prequels. The Dunk & Egg novellas, collected as A Knight of the Seven Kingdoms, can be read at any point; Fire & Blood is best saved for after the main novels."
+        },
+        {
+          "q": "Is A Song of Ice and Fire for adults?",
+          "a": "Yes. It is adult fantasy with graphic violence, sexual content and sexual violence."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture du Trône de fer : les 5 livres",
+      "description": "Ordre de lecture du Trône de fer : les 5 romans dans l’ordre, de A Game of Thrones (1996) à A Dance with Dragons (2011), avec les intégrales françaises.",
+      "h1": "Ordre de lecture du Trône de fer",
+      "lede": "Le Trône de fer compte cinq romans publiés, à lire dans l’ordre de parution : commencez par A Game of Thrones, soit l’intégrale 1, et terminez par A Dance with Dragons, l’intégrale 5. Deux autres livres sont prévus, sans date de sortie.",
+      "about": "<p><em>Le Trône de fer</em> (<em>A Song of Ice and Fire</em>) de George R. R. Martin est une saga de fantasy épique pour adultes. Elle se déroule à Westeros, un continent où les étés et les hivers peuvent durer des années. Au début du premier livre, lord Eddard Stark est appelé dans le Sud pour devenir la Main du roi, tandis que de l’autre côté de la mer les derniers héritiers d’une dynastie déchue rêvent de reconquête. Le récit passe d’un personnage à l’autre, chapitre après chapitre, et repose plus sur la politique et la guerre que sur la magie.</p><p>En France, chaque roman a d’abord été découpé en plusieurs tomes (quinze au total, de <em>Le Trône de fer</em> à <em>Une danse avec les dragons</em>). Pygmalion puis J’ai Lu les ont ensuite réunis en cinq intégrales, qui correspondent exactement aux cinq romans originaux. HBO en a tiré la série <em>Game of Thrones</em> (2011-2019).</p>",
+      "advice": "<p>Lisez les cinq intégrales dans l’ordre. Si vous avez l’ancienne édition en quinze tomes, l’intégrale 1 regroupe les tomes 1 et 2, l’intégrale 2 les tomes 3 à 5, l’intégrale 3 les tomes 6 à 9, l’intégrale 4 les tomes 10 à 12 et l’intégrale 5 les tomes 13 à 15. Les livres 4 et 5 se déroulent en partie en même temps, mais l’ordre de parution reste le meilleur pour une première lecture.</p><p>Deux livres annexes sont facultatifs. <em>Chroniques du chevalier errant</em> réunit les nouvelles de Dunk et l’Œuf, situées environ 90 ans avant la saga ; elles se lisent à tout moment. <em>Feu et sang</em> (2018) raconte l’histoire des Targaryen, trois siècles plus tôt. La saga n’est pas terminée : <em>The Winds of Winter</em> et <em>A Dream of Spring</em> sont annoncés, sans aucune date de sortie.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de livres dans Le Trône de fer ?",
+          "a": "Cinq romans sont parus en anglais, publiés en France en cinq intégrales (ou quinze tomes dans l’ancienne édition). Martin en prévoit sept."
+        },
+        {
+          "q": "La saga du Trône de fer est-elle terminée ?",
+          "a": "Non. Le sixième livre, The Winds of Winter, n’a pas de date de sortie, et un septième, A Dream of Spring, doit suivre."
+        },
+        {
+          "q": "Quelle intégrale correspond à quel roman ?",
+          "a": "L’intégrale 1 correspond à A Game of Thrones, la 2 à A Clash of Kings, la 3 à A Storm of Swords, la 4 à A Feast for Crows et la 5 à A Dance with Dragons."
+        },
+        {
+          "q": "Où placer Dunk et l’Œuf et Feu et sang ?",
+          "a": "Ce sont des préquelles facultatives. Les Chroniques du chevalier errant se lisent à tout moment ; Feu et sang se savoure mieux après les romans principaux."
+        },
+        {
+          "q": "Le Trône de fer est-il pour adultes ?",
+          "a": "Oui. C’est de la fantasy adulte, avec une violence crue, des scènes de sexe et des violences sexuelles."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Canción de hielo y fuego: 5 libros",
+      "description": "Orden de lectura de Canción de hielo y fuego: los 5 libros en orden, de Juego de tronos (1996) a Danza de dragones (2011), y dónde encajan Dunk y Egg.",
+      "h1": "Orden de lectura de Canción de hielo y fuego",
+      "lede": "Canción de hielo y fuego tiene cinco novelas publicadas, que se leen en orden de publicación: empieza por Juego de tronos (1996) y termina con Danza de dragones (2011). Hay dos libros más previstos, sin fecha de salida.",
+      "about": "<p><em>Canción de hielo y fuego</em>, de George R. R. Martin, es una saga de fantasía épica para adultos ambientada en Poniente, un continente donde los veranos y los inviernos pueden durar años. <em>Juego de tronos</em> arranca cuando lord Eddard Stark es llamado al sur para servir como Mano del Rey, mientras al otro lado del mar los herederos exiliados de una dinastía caída planean su regreso. La historia se cuenta desde muchos personajes, capítulo a capítulo, y pesa más la política y la guerra que la magia.</p><p>La primera novela salió en 1996. El cuarto y el quinto libro crecieron tanto que Martin dividió la historia por regiones: <em>Festín de cuervos</em> (2005) sigue a unos personajes y <em>Danza de dragones</em> (2011) a los demás, hasta alcanzar al anterior. En español la publica Plaza &amp; Janés. HBO la adaptó como <em>Juego de tronos</em> (2011-2019).</p>",
+      "advice": "<p>Lee las cinco novelas en orden de publicación. Los libros 4 y 5 coinciden en el tiempo y hay órdenes de fans que mezclan sus capítulos, pero en una primera lectura funciona mejor el orden publicado: cada libro está pensado para leerse completo.</p><p>Hay dos obras complementarias opcionales. <em>El caballero de los Siete Reinos</em> reúne las novelas cortas de Dunk y Egg, ambientadas unos 90 años antes; se puede leer en cualquier momento. <em>Fuego y sangre</em> (2018) es una crónica de la casa Targaryen unos 300 años antes. La saga no está terminada: <em>Vientos de invierno</em> (The Winds of Winter) y <em>Sueño de primavera</em> (A Dream of Spring) están previstos, y Martin no ha dado fecha para ninguno.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Canción de hielo y fuego?",
+          "a": "Hay cinco novelas publicadas, de Juego de tronos (1996) a Danza de dragones (2011). Martin planea siete en total."
+        },
+        {
+          "q": "¿Está terminada Canción de hielo y fuego?",
+          "a": "No. El sexto libro, Vientos de invierno, no tiene fecha de salida, y después está previsto un séptimo, Sueño de primavera."
+        },
+        {
+          "q": "¿Hay que leer Festín de cuervos y Danza de dragones juntos?",
+          "a": "Léelos en orden, uno detrás de otro. Cubren el mismo periodo con personajes distintos, y Danza de dragones explica al principio cómo se relaciona con el anterior."
+        },
+        {
+          "q": "¿Dónde encajan Dunk y Egg y Fuego y sangre?",
+          "a": "Son precuelas opcionales. El caballero de los Siete Reinos se puede leer en cualquier momento; Fuego y sangre se disfruta más después de las novelas principales."
+        },
+        {
+          "q": "¿Canción de hielo y fuego es para adultos?",
+          "a": "Sí. Es fantasía adulta, con violencia explícita, sexo y violencia sexual."
+        }
+      ]
+    }
+  }
+}

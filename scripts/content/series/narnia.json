@@ -1,0 +1,216 @@
+{
+  "slug": "narnia",
+  "author": "C.S. Lewis",
+  "group": "classics",
+  "status": "complete",
+  "source": {
+    "url": "https://www.harpercollins.com/pages/cslewis",
+    "label": {
+      "en": "HarperCollins, C.S. Lewis’s publisher",
+      "fr": "HarperCollins, éditeur de C.S. Lewis",
+      "es": "HarperCollins, editorial de C.S. Lewis"
+    }
+  },
+  "name": {
+    "en": "The Chronicles of Narnia",
+    "fr": "Le Monde de Narnia",
+    "es": "Las Crónicas de Narnia"
+  },
+  "short": null,
+  "tropes": [
+    "chosen-one",
+    "found-family"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1950,
+      "kind": "novel",
+      "title": {
+        "en": "The Lion, the Witch and the Wardrobe",
+        "fr": "Le Lion, la Sorcière blanche et l’Armoire magique",
+        "es": "El león, la bruja y el armario"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1951,
+      "kind": "novel",
+      "title": {
+        "en": "Prince Caspian",
+        "fr": "Le Prince Caspian",
+        "es": "El príncipe Caspian"
+      }
+    },
+    {
+      "number": "3",
+      "year": 1952,
+      "kind": "novel",
+      "title": {
+        "en": "The Voyage of the Dawn Treader",
+        "fr": "L’Odyssée du Passeur d’Aurore",
+        "es": "La travesía del Viajero del Alba"
+      }
+    },
+    {
+      "number": "4",
+      "year": 1953,
+      "kind": "novel",
+      "title": {
+        "en": "The Silver Chair",
+        "fr": "Le Fauteuil d’argent",
+        "es": "La silla de plata"
+      }
+    },
+    {
+      "number": "5",
+      "year": 1954,
+      "kind": "novel",
+      "title": {
+        "en": "The Horse and His Boy",
+        "fr": "Le Cheval et son écuyer",
+        "es": "El caballo y el muchacho"
+      },
+      "note": {
+        "en": "Set during the reign at the end of book 1; a standalone adventure.",
+        "fr": "Se déroule pendant le règne évoqué à la fin du tome 1 ; une aventure indépendante.",
+        "es": "Transcurre durante el reinado del final del libro 1; es una aventura independiente."
+      }
+    },
+    {
+      "number": "6",
+      "year": 1955,
+      "kind": "novel",
+      "title": {
+        "en": "The Magician’s Nephew",
+        "fr": "Le Neveu du magicien",
+        "es": "El sobrino del mago"
+      },
+      "note": {
+        "en": "A prequel: it tells how Narnia began.",
+        "fr": "Une préquelle : elle raconte la naissance de Narnia.",
+        "es": "Una precuela: cuenta el origen de Narnia."
+      }
+    },
+    {
+      "number": "7",
+      "year": 1956,
+      "kind": "novel",
+      "title": {
+        "en": "The Last Battle",
+        "fr": "La Dernière Bataille",
+        "es": "La última batalla"
+      }
+    }
+  ],
+  "other_orders": [
+    {
+      "name": {
+        "en": "Chronological order",
+        "fr": "Ordre chronologique",
+        "es": "Orden cronológico"
+      },
+      "titles": [
+        "The Magician’s Nephew",
+        "The Lion, the Witch and the Wardrobe",
+        "The Horse and His Boy",
+        "Prince Caspian",
+        "The Voyage of the Dawn Treader",
+        "The Silver Chair",
+        "The Last Battle"
+      ]
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Narnia Reading Order: All 7 Books in Order",
+      "description": "The 7 Chronicles of Narnia in publication order, starting with The Lion, the Witch and the Wardrobe, plus the chronological order and which one to choose.",
+      "h1": "The Chronicles of Narnia reading order",
+      "lede": "There are 7 Chronicles of Narnia. For a first read, start with The Lion, the Witch and the Wardrobe and follow publication order; modern editions number the books chronologically, starting with The Magician’s Nephew.",
+      "about": "<p><em>The Chronicles of Narnia</em> are seven children’s fantasy novels by C.S. Lewis. In <em>The Lion, the Witch and the Wardrobe</em>, four siblings sent to the countryside during the war step through a wardrobe into Narnia, a land of talking animals held in endless winter by the White Witch. Written for children of about 8 to 12, they are read by every age.</p><p>Lewis published one book a year, from 1950 to 1956, and did not write them in story order: <em>The Magician’s Nephew</em>, published sixth, tells how Narnia was created, and <em>The Horse and His Boy</em>, published fifth, takes place during the events at the end of the first book.</p>",
+      "advice": "<p>Since 1994, HarperCollins has numbered the books in chronological order, so many boxed sets start with <em>The Magician’s Nephew</em>. Lewis himself, in a 1957 letter to a young reader, said he thought chronological order was perhaps best but that it did not matter very much. Many readers still prefer publication order for a first read: <em>The Lion, the Witch and the Wardrobe</em> introduces Narnia through the children’s eyes, and <em>The Magician’s Nephew</em> works best when you already know the places and characters it explains.</p><p>We list publication order first and the chronological order below; either way the story makes sense, and <em>The Last Battle</em> comes last in both. The series is complete. A film of <em>The Magician’s Nephew</em> written and directed by Greta Gerwig is scheduled for theaters on February 12, 2027 (Netflix distributes it in the US).</p>",
+      "faq": [
+        {
+          "q": "What order should I read Narnia in?",
+          "a": "For a first read, publication order: The Lion, the Witch and the Wardrobe, Prince Caspian, The Voyage of the Dawn Treader, The Silver Chair, The Horse and His Boy, The Magician’s Nephew, The Last Battle. Chronological order, starting with The Magician’s Nephew, is the numbering of current editions and works well for a reread."
+        },
+        {
+          "q": "Why do Narnia box sets start with The Magician’s Nephew?",
+          "a": "Since 1994, the publisher has numbered the books in the order of events in Narnia rather than the order they were published. The Magician’s Nephew, published sixth in 1955, tells how Narnia was created."
+        },
+        {
+          "q": "How many Narnia books are there?",
+          "a": "Seven, published from 1950 to 1956. The series is complete."
+        },
+        {
+          "q": "What age are the Narnia books for?",
+          "a": "They were written for children of about 8 to 12, and work as read-alouds for younger children. Adults read them too."
+        },
+        {
+          "q": "Is there a new Narnia movie?",
+          "a": "Yes. Greta Gerwig’s adaptation of The Magician’s Nephew is scheduled for theaters on February 12, 2027. Earlier films adapted The Lion, the Witch and the Wardrobe (2005), Prince Caspian (2008) and The Voyage of the Dawn Treader (2010)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture de Narnia : les 7 tomes dans l’ordre",
+      "description": "Les 7 tomes du Monde de Narnia dans l’ordre de parution, depuis Le Lion, la Sorcière blanche et l’Armoire magique, et l’ordre chronologique.",
+      "h1": "Le Monde de Narnia : ordre de lecture",
+      "lede": "Le Monde de Narnia compte 7 tomes. Pour une première lecture, commencez par Le Lion, la Sorcière blanche et l’Armoire magique et suivez l’ordre de parution ; les éditions actuelles numérotent les tomes dans l’ordre chronologique, en commençant par Le Neveu du magicien.",
+      "about": "<p><em>Le Monde de Narnia</em> (<em>Les Chroniques de Narnia</em>, titre encore employé au Québec) réunit sept romans jeunesse de C.S. Lewis. Dans <em>Le Lion, la Sorcière blanche et l’Armoire magique</em>, quatre enfants envoyés à la campagne pendant la guerre traversent une armoire et découvrent Narnia, un pays d’animaux qui parlent, plongé dans un hiver sans fin par la Sorcière blanche. Écrits pour les 8-12 ans, ils se lisent à tout âge.</p><p>Lewis a publié un tome par an, de 1950 à 1956, sans suivre l’ordre de l’histoire : <em>Le Neveu du magicien</em>, paru en sixième, raconte la création de Narnia, et <em>Le Cheval et son écuyer</em>, paru en cinquième, se déroule pendant les événements de la fin du premier tome.</p>",
+      "advice": "<p>Depuis 1994, l’éditeur anglais numérote les tomes dans l’ordre chronologique, et les éditions françaises actuelles (Gallimard) font de même : le tome 1 y est <em>Le Neveu du magicien</em>. Lewis lui-même, dans une lettre de 1957 à un jeune lecteur, jugeait l’ordre chronologique peut-être préférable, tout en disant que cela importait peu. Beaucoup de lecteurs préfèrent pourtant l’ordre de parution pour une première lecture : <em>Le Lion, la Sorcière blanche et l’Armoire magique</em> fait découvrir Narnia avec les enfants, et <em>Le Neveu du magicien</em> prend tout son sens quand on connaît déjà les lieux et les personnages qu’il explique.</p><p>Nous donnons l’ordre de parution, puis l’ordre chronologique plus bas ; les deux fonctionnent, et <em>La Dernière Bataille</em> se lit en dernier dans les deux cas. La série est terminée. Une adaptation du <em>Neveu du magicien</em> écrite et réalisée par Greta Gerwig est annoncée en salles pour le 12 février 2027.</p>",
+      "faq": [
+        {
+          "q": "Dans quel ordre lire Le Monde de Narnia ?",
+          "a": "Pour une première lecture, l’ordre de parution : Le Lion, la Sorcière blanche et l’Armoire magique, Le Prince Caspian, L’Odyssée du Passeur d’Aurore, Le Fauteuil d’argent, Le Cheval et son écuyer, Le Neveu du magicien, La Dernière Bataille. L’ordre chronologique, qui commence par Le Neveu du magicien, correspond à la numérotation actuelle et convient bien pour une relecture."
+        },
+        {
+          "q": "Pourquoi le tome 1 est-il Le Neveu du magicien ?",
+          "a": "Depuis 1994, les éditions numérotent les tomes dans l’ordre des événements à Narnia, et non dans l’ordre de parution. Le Neveu du magicien, paru en sixième en 1955, raconte la création de Narnia."
+        },
+        {
+          "q": "Combien de tomes compte Le Monde de Narnia ?",
+          "a": "Sept, publiés de 1950 à 1956. La série est terminée."
+        },
+        {
+          "q": "À partir de quel âge lire Narnia ?",
+          "a": "Les romans ont été écrits pour les 8-12 ans et se lisent aussi à voix haute aux plus jeunes. Les adultes les lisent volontiers."
+        },
+        {
+          "q": "Y a-t-il un nouveau film Narnia ?",
+          "a": "Oui. L’adaptation du Neveu du magicien par Greta Gerwig est annoncée en salles pour le 12 février 2027. Les films précédents adaptaient Le Lion, la Sorcière blanche et l’Armoire magique (2005), Le Prince Caspian (2008) et L’Odyssée du Passeur d’Aurore (2010)."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Narnia: los 7 libros en orden",
+      "description": "Los 7 libros de Las Crónicas de Narnia en orden de publicación, desde El león, la bruja y el armario, el orden cronológico y cuál elegir para empezar.",
+      "h1": "Orden de lectura de Las Crónicas de Narnia",
+      "lede": "Las Crónicas de Narnia son 7 libros. Para una primera lectura, empieza por El león, la bruja y el armario y sigue el orden de publicación; las ediciones en inglés los numeran en orden cronológico, empezando por El sobrino del mago.",
+      "about": "<p><em>Las Crónicas de Narnia</em> son siete novelas juveniles de C.S. Lewis. En <em>El león, la bruja y el armario</em>, cuatro hermanos enviados al campo durante la guerra cruzan un armario y llegan a Narnia, una tierra de animales que hablan, atrapada en un invierno eterno por la Bruja Blanca. Se escribieron para lectores de 8 a 12 años, pero se leen a cualquier edad.</p><p>Lewis publicó un libro al año, de 1950 a 1956, sin seguir el orden de la historia: <em>El sobrino del mago</em>, publicado en sexto lugar, cuenta la creación de Narnia, y <em>El caballo y el muchacho</em>, publicado en quinto lugar, transcurre durante los hechos del final del primer libro.</p>",
+      "advice": "<p>Desde 1994, la editorial inglesa numera los libros en orden cronológico, así que muchas colecciones en inglés empiezan por <em>El sobrino del mago</em>; la edición española de Destino conserva el orden de publicación. El propio Lewis, en una carta de 1957 a un joven lector, dijo que quizá el orden cronológico era el mejor, pero que no importaba mucho. Aun así, muchos lectores prefieren el orden de publicación para la primera lectura: <em>El león, la bruja y el armario</em> presenta Narnia a través de los niños, y <em>El sobrino del mago</em> se disfruta más cuando ya conoces los lugares y personajes que explica.</p><p>Te damos el orden de publicación y, más abajo, el cronológico; los dos funcionan, y <em>La última batalla</em> va al final en ambos. La serie está terminada. Una adaptación de <em>El sobrino del mago</em> escrita y dirigida por Greta Gerwig está prevista en cines para el 12 de febrero de 2027.</p>",
+      "faq": [
+        {
+          "q": "¿En qué orden leer Las Crónicas de Narnia?",
+          "a": "Para una primera lectura, el orden de publicación: El león, la bruja y el armario, El príncipe Caspian, La travesía del Viajero del Alba, La silla de plata, El caballo y el muchacho, El sobrino del mago y La última batalla. El orden cronológico, que empieza por El sobrino del mago, es el de las ediciones actuales en inglés y funciona bien para releer."
+        },
+        {
+          "q": "¿Por qué algunas colecciones empiezan por El sobrino del mago?",
+          "a": "Desde 1994, la editorial numera los libros según el orden de los hechos en Narnia y no según su publicación. El sobrino del mago, publicado en sexto lugar en 1955, cuenta la creación de Narnia."
+        },
+        {
+          "q": "¿Cuántos libros tiene Las Crónicas de Narnia?",
+          "a": "Siete, publicados entre 1950 y 1956. La serie está terminada."
+        },
+        {
+          "q": "¿Para qué edad son los libros de Narnia?",
+          "a": "Se escribieron para lectores de 8 a 12 años y funcionan bien leídos en voz alta a niños más pequeños. Muchos adultos también los disfrutan."
+        },
+        {
+          "q": "¿Hay una nueva película de Narnia?",
+          "a": "Sí. La adaptación de El sobrino del mago dirigida por Greta Gerwig está prevista en cines para el 12 de febrero de 2027. Antes se adaptaron El león, la bruja y el armario (2005), El príncipe Caspian (2008) y La travesía del Viajero del Alba (2010)."
+        }
+      ]
+    }
+  }
+}

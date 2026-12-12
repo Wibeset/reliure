@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://reliure.me">reliure.me</a> · <a href="https://reliure.me/fr/">Français</a>
+  <a href="https://reliure.me">reliure.me</a> · <a href="https://reliure.me/fr/">Français</a> · <a href="https://reliure.me/es/">Español</a>
 </p>
 
 ![Reliure: Your reading life, bound together.](assets/og-en.png)

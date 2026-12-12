@@ -1,0 +1,214 @@
+{
+  "slug": "bridgerton",
+  "author": "Julia Quinn",
+  "group": "romance",
+  "status": "complete",
+  "source": {
+    "url": "https://juliaquinn.com/series/bridgertons/",
+    "label": {
+      "en": "Julia Quinn’s website",
+      "fr": "Site de Julia Quinn",
+      "es": "Web de Julia Quinn"
+    }
+  },
+  "name": {
+    "en": "Bridgerton",
+    "fr": "La Chronique des Bridgerton",
+    "es": "Los Bridgerton"
+  },
+  "short": null,
+  "tropes": [
+    "fake-dating",
+    "enemies-to-lovers",
+    "friends-to-lovers"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2000,
+      "kind": "novel",
+      "title": {
+        "en": "The Duke and I",
+        "fr": "Daphné et le duc",
+        "es": "El duque y yo"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2000,
+      "kind": "novel",
+      "title": {
+        "en": "The Viscount Who Loved Me",
+        "fr": "Anthony",
+        "es": "El vizconde que me amó"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2001,
+      "kind": "novel",
+      "title": {
+        "en": "An Offer from a Gentleman",
+        "fr": "Benedict",
+        "es": "Te doy mi corazón"
+      }
+    },
+    {
+      "number": "4",
+      "year": 2002,
+      "kind": "novel",
+      "title": {
+        "en": "Romancing Mister Bridgerton",
+        "fr": "Colin",
+        "es": "Seduciendo a Mr. Bridgerton"
+      }
+    },
+    {
+      "number": "5",
+      "year": 2003,
+      "kind": "novel",
+      "title": {
+        "en": "To Sir Phillip, With Love",
+        "fr": "Éloïse",
+        "es": "A Sir Phillip, con amor"
+      }
+    },
+    {
+      "number": "6",
+      "year": 2004,
+      "kind": "novel",
+      "title": {
+        "en": "When He Was Wicked",
+        "fr": "Francesca",
+        "es": "El corazón de una Bridgerton"
+      }
+    },
+    {
+      "number": "7",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "It’s in His Kiss",
+        "fr": "Hyacinthe",
+        "es": "Por un beso"
+      }
+    },
+    {
+      "number": "8",
+      "year": 2006,
+      "kind": "novel",
+      "title": {
+        "en": "On the Way to the Wedding",
+        "fr": "Gregory",
+        "es": "Buscando esposa"
+      }
+    },
+    {
+      "number": "9",
+      "year": 2013,
+      "kind": "short-stories",
+      "title": {
+        "en": "The Bridgertons: Happily Ever After",
+        "fr": "Des années plus tard",
+        "es": "Bridgerton: felices para siempre"
+      },
+      "note": {
+        "en": "Second epilogues to all eight novels, plus a novella about Violet; read last.",
+        "fr": "Les « seconds épilogues » des huit romans et une novella sur Violet : à lire en dernier.",
+        "es": "Los «segundos epílogos» de las ocho novelas y una novela corta sobre Violet: léelo al final."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Bridgerton Books in Order: All 9 Books",
+      "description": "Read the Bridgerton books in order: the 8 novels from The Duke and I to On the Way to the Wedding, then the epilogues. Plus the Rokesby prequels.",
+      "h1": "Bridgerton books in order",
+      "lede": "There are 9 Bridgerton books: 8 novels, one per Bridgerton sibling, starting with The Duke and I, then The Bridgertons: Happily Ever After, a collection of epilogues to read last.",
+      "about": "<p>Julia Quinn’s <em>Bridgerton</em> novels are Regency romances, each following one of the eight Bridgerton siblings, named in alphabetical order from Anthony to Hyacinth. In <em>The Duke and I</em>, Daphne Bridgerton and the Duke of Hastings, who has sworn never to marry, pretend to court so that he can escape ambitious mothers and she can attract better suitors. They are adult romances, with open-door love scenes.</p><p>The eight novels came out between 2000 and 2006. Quinn then wrote “second epilogues” for each couple, first released as e-books and collected in 2013 as <em>The Bridgertons: Happily Ever After</em>, with a novella about the siblings’ mother, Violet.</p>",
+      "advice": "<p>Read the novels in order: each one stands on its own romance, but the family stories overlap, and later books reveal how earlier couples are doing. Keep <em>Happily Ever After</em> for the end: it picks up where every book left off.</p><p>The series is complete. Two companions sit outside the main order. The Rokesby series (four novels, 2016–2020, starting with <em>Because of Miss Bridgerton</em>) is a prequel set in the 1770s, a generation earlier, among the Bridgertons’ neighbors. <em>Queen Charlotte</em> (2023), co-written with Shonda Rhimes, is the novel of the Netflix series of the same name. You can read both before or after the main series.</p>",
+      "faq": [
+        {
+          "q": "What is the first Bridgerton book?",
+          "a": "The Duke and I (2000), the story of Daphne and Simon, Duke of Hastings. The first season of the Netflix series is based on it."
+        },
+        {
+          "q": "How many Bridgerton books are there?",
+          "a": "Eight novels, one per sibling, plus The Bridgertons: Happily Ever After, a collection of epilogues. The Rokesby prequels (four books) and Queen Charlotte are separate."
+        },
+        {
+          "q": "Do the Netflix seasons follow the book order?",
+          "a": "Not exactly. The first two seasons follow books 1 and 2, but season 3 adapted Colin and Penelope’s story, which is book 4, before Benedict’s book 3."
+        },
+        {
+          "q": "Are the Bridgerton books spicy?",
+          "a": "They are adult romances with a few explicit love scenes per book, usually fewer and less graphic than in the Netflix series."
+        },
+        {
+          "q": "Do I need to read the Rokesby books?",
+          "a": "No. They are a prequel series set a generation earlier, with a few Bridgerton ancestors; you can read them before, after or not at all."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture des Bridgerton : les 9 tomes",
+      "description": "La Chronique des Bridgerton dans l’ordre : les 8 romans, de Daphné et le duc à Gregory, puis le tome 9 d’épilogues. Avec la place des Rokesby.",
+      "h1": "La Chronique des Bridgerton : ordre de lecture",
+      "lede": "La Chronique des Bridgerton compte 9 tomes : 8 romans, un par frère ou sœur, à commencer par Daphné et le duc, puis Des années plus tard, un recueil d’épilogues à lire en dernier.",
+      "about": "<p>Les romans de Julia Quinn sont des romances Régence : chacun suit l’un des huit enfants Bridgerton, prénommés par ordre alphabétique d’Anthony à Hyacinthe. Dans <em>Daphné et le duc</em>, Daphné Bridgerton et le duc de Hastings, qui a juré de ne jamais se marier, font semblant de se fréquenter : lui échappe aux mères ambitieuses, elle attire de meilleurs prétendants. Ce sont des romances pour adultes, avec des scènes d’amour explicites.</p><p>Les huit romans sont parus en anglais de 2000 à 2006, chez J’ai lu en français. Julia Quinn a ensuite écrit un « second épilogue » pour chaque couple, réunis en 2013 avec une novella sur Violet, la mère de la fratrie : c’est le tome 9, <em>Des années plus tard</em>.</p>",
+      "advice": "<p>Lisez les romans dans l’ordre : chaque romance se suffit à elle-même, mais les histoires de famille se croisent et les tomes suivants donnent des nouvelles des couples précédents. Gardez <em>Des années plus tard</em> pour la fin : il reprend chaque histoire là où elle s’arrêtait.</p><p>La série est terminée. Deux à-côtés restent hors de l’ordre principal. Les Rokesby (quatre romans, 2016-2020, en commençant par <em>À cause de Mlle Bridgerton</em>) sont une préquelle située une génération plus tôt, chez les voisins des Bridgerton. <em>La Reine Charlotte</em> (2023), coécrit avec Shonda Rhimes, est le roman de la série Netflix du même nom. Les deux se lisent avant ou après la série principale.</p>",
+      "faq": [
+        {
+          "q": "Quel est le premier tome des Bridgerton ?",
+          "a": "Daphné et le duc (2000 en anglais), l’histoire de Daphné et de Simon, duc de Hastings. La première saison de la série Netflix en est tirée."
+        },
+        {
+          "q": "Combien de tomes compte La Chronique des Bridgerton ?",
+          "a": "Neuf : huit romans, un par enfant Bridgerton, et Des années plus tard, le recueil des seconds épilogues. Les Rokesby (quatre tomes) et La Reine Charlotte sont à part."
+        },
+        {
+          "q": "Les saisons Netflix suivent-elles l’ordre des livres ?",
+          "a": "Pas tout à fait. Les deux premières saisons suivent les tomes 1 et 2, mais la saison 3 adapte l’histoire de Colin et Pénélope, le tome 4, avant celle de Benedict, le tome 3."
+        },
+        {
+          "q": "Les Bridgerton sont-ils des romans érotiques ?",
+          "a": "Non, ce sont des romances historiques pour adultes, avec quelques scènes d’amour explicites par tome, en général moins nombreuses et moins crues que dans la série."
+        },
+        {
+          "q": "Faut-il lire Les Rokesby ?",
+          "a": "Non. C’est une préquelle située une génération plus tôt, avec quelques ancêtres Bridgerton ; vous pouvez la lire avant, après ou pas du tout."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Los Bridgerton: los 9 libros",
+      "description": "Los Bridgerton en orden: las 8 novelas, de El duque y yo a Buscando esposa, y después Felices para siempre, con los epílogos. Y dónde van los Rokesby.",
+      "h1": "Orden de lectura de Los Bridgerton",
+      "lede": "Los Bridgerton son 9 libros: 8 novelas, una por cada hermano, empezando por El duque y yo, y después Bridgerton: felices para siempre, una colección de epílogos para leer al final.",
+      "about": "<p>Las novelas de Julia Quinn son romances de la Regencia: cada una sigue a uno de los ocho hermanos Bridgerton, con nombres en orden alfabético de Anthony a Hyacinth. En <em>El duque y yo</em>, Daphne Bridgerton y el duque de Hastings, que ha jurado no casarse nunca, fingen un cortejo: él se libra de las madres casamenteras y ella atrae mejores pretendientes. Son novelas románticas para adultos, con escenas de sexo explícitas.</p><p>Las ocho novelas se publicaron en inglés entre 2000 y 2006; en español las publica Titania. Después, Quinn escribió un «segundo epílogo» para cada pareja, reunidos en 2013 junto con una novela corta sobre Violet, la madre de los hermanos: es el libro 9, <em>Bridgerton: felices para siempre</em>.</p>",
+      "advice": "<p>Lee las novelas en orden: cada romance se sostiene solo, pero las historias familiares se cruzan y los libros siguientes cuentan cómo les va a las parejas anteriores. Deja <em>Felices para siempre</em> para el final: retoma cada historia donde terminó.</p><p>La serie está terminada. Hay dos lecturas aparte del orden principal. Los Rokesby (cuatro novelas, 2016-2020, empezando por <em>Por culpa de Miss Bridgerton</em>) son una precuela ambientada una generación antes, entre los vecinos de los Bridgerton. <em>La reina Carlota</em> (2023), escrita con Shonda Rhimes, es la novela de la serie de Netflix del mismo nombre. Puedes leer ambas antes o después de la serie principal.</p>",
+      "faq": [
+        {
+          "q": "¿Cuál es el primer libro de Los Bridgerton?",
+          "a": "El duque y yo (2000), la historia de Daphne y Simon, duque de Hastings. La primera temporada de la serie de Netflix se basa en él."
+        },
+        {
+          "q": "¿Cuántos libros tiene la saga Bridgerton?",
+          "a": "Ocho novelas, una por cada hermano, más Bridgerton: felices para siempre, con los segundos epílogos. Los Rokesby (cuatro libros) y La reina Carlota van aparte."
+        },
+        {
+          "q": "¿Las temporadas de Netflix siguen el orden de los libros?",
+          "a": "No del todo. Las dos primeras temporadas siguen los libros 1 y 2, pero la tercera adaptó la historia de Colin y Penelope, el libro 4, antes que la de Benedict, el libro 3."
+        },
+        {
+          "q": "¿Los libros de Bridgerton tienen escenas subidas de tono?",
+          "a": "Sí, son novelas románticas para adultos con algunas escenas explícitas por libro, en general menos numerosas y menos gráficas que en la serie."
+        },
+        {
+          "q": "¿Hay que leer Los Rokesby?",
+          "a": "No. Son una precuela ambientada una generación antes, con algunos antepasados de los Bridgerton; puedes leerlos antes, después o no leerlos."
+        }
+      ]
+    }
+  }
+}

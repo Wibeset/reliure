@@ -1,0 +1,530 @@
+{
+ "es/app-de-lectura-gratis/": [
+  "4a230b9545a78577",
+  "2026-12-12"
+ ],
+ "es/diario-de-lectura/": [
+  "3a301af2f4237d28",
+  "2026-12-12"
+ ],
+ "es/exportar-goodreads/": [
+  "786894dfb2cb24c4",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/": [
+  "f2e49cbea30b98b7",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/a-song-of-ice-and-fire/": [
+  "502539d739f6b7b6",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/acotar/": [
+  "f2fffc5f265c6139",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/bridgerton/": [
+  "85e20e72960330e8",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/crescent-city/": [
+  "43d6e946693e9bf1",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/dune/": [
+  "0539dd69482789a9",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/empyrean/": [
+  "30e529be2c724a86",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/from-blood-and-ash/": [
+  "4779e24be9ebcc5d",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/grishaverse/": [
+  "dd2409b84b5e12b8",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/harry-potter/": [
+  "b122438d75794bdb",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/hunger-games/": [
+  "d1c84f13b60a0923",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/inheritance-games/": [
+  "63ad06881adbcf04",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/lord-of-the-rings/": [
+  "d2f21dbf286d9c3d",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/mistborn/": [
+  "b6e4fe302fa6885a",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/narnia/": [
+  "49308ef4b6b45405",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/outlander/": [
+  "07210cbdacb327e0",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/percy-jackson/": [
+  "d64b654889963b7f",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/powerless/": [
+  "63c38817d83e6ecb",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/shadowhunters/": [
+  "d5445d17d752d8b9",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/stormlight-archive/": [
+  "8df456812eb484f7",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/the-folk-of-the-air/": [
+  "536475a31e5a0cb8",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/the-witcher/": [
+  "0e030813e101b044",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/throne-of-glass/": [
+  "0ccbe9f55c7b87ba",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/twilight/": [
+  "08cfd04c84e2254f",
+  "2026-12-12"
+ ],
+ "es/orden-de-lectura/wheel-of-time/": [
+  "164bf3529d95aa2a",
+  "2026-12-12"
+ ],
+ "es/registro-de-lectura-sin-cuenta/": [
+  "5b94e74c8486f1ae",
+  "2026-12-12"
+ ],
+ "es/reto-de-lectura-2027/": [
+  "ab51bbe32bfe026b",
+  "2026-12-12"
+ ],
+ "es/temporizador-de-lectura/": [
+  "32ecb3bce14eb647",
+  "2026-12-12"
+ ],
+ "es/tropos/": [
+  "343ea79dfc726b5b",
+  "2026-12-12"
+ ],
+ "es/tropos/dragons/": [
+  "47631c72e6ca6c08",
+  "2026-12-12"
+ ],
+ "es/tropos/enemies-to-lovers/": [
+  "d75ac996bcc5158c",
+  "2026-12-12"
+ ],
+ "es/tropos/fake-dating/": [
+  "c97aed50079f78d9",
+  "2026-12-12"
+ ],
+ "es/tropos/forced-proximity/": [
+  "bd5922b4e11db8f3",
+  "2026-12-12"
+ ],
+ "es/tropos/found-family/": [
+  "660f67b081e002a6",
+  "2026-12-12"
+ ],
+ "es/tropos/friends-to-lovers/": [
+  "3aca2cf9640dcbc0",
+  "2026-12-12"
+ ],
+ "es/tropos/grumpy-sunshine/": [
+  "a580fdf473e41e85",
+  "2026-12-12"
+ ],
+ "es/tropos/love-triangle/": [
+  "7fb5774f0c0e4b13",
+  "2026-12-12"
+ ],
+ "es/tropos/morally-grey/": [
+  "17e725506d0e6ce1",
+  "2026-12-12"
+ ],
+ "es/tropos/only-one-bed/": [
+  "eb5ae84986c85bf1",
+  "2026-12-12"
+ ],
+ "es/tropos/second-chance/": [
+  "83f4ca6ca923f8b3",
+  "2026-12-12"
+ ],
+ "es/tropos/slow-burn/": [
+  "1d6019480dddbc1b",
+  "2026-12-12"
+ ],
+ "fr/application-lecture-gratuite/": [
+  "379e8070156a159b",
+  "2026-12-12"
+ ],
+ "fr/defi-lecture-2027/": [
+  "2c3e1fdf06f15023",
+  "2026-12-12"
+ ],
+ "fr/export-goodreads/": [
+  "5fe8cba5099083f8",
+  "2026-12-12"
+ ],
+ "fr/journal-de-lecture/": [
+  "cb9f1931a40c1d78",
+  "2026-12-12"
+ ],
+ "fr/minuteur-de-lecture/": [
+  "3124f0606f61176b",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/": [
+  "6bc9d5ac40cba611",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/a-song-of-ice-and-fire/": [
+  "292fdef03c3d2118",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/acotar/": [
+  "31767339898711a0",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/bridgerton/": [
+  "d453d681156a8140",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/crescent-city/": [
+  "63fa92310626660c",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/dune/": [
+  "d33161b0cd847688",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/empyrean/": [
+  "072f58922c10f5e0",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/from-blood-and-ash/": [
+  "e533007fee016685",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/grishaverse/": [
+  "4a36a440f48b5095",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/harry-potter/": [
+  "072950edc67c761f",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/hunger-games/": [
+  "5f173de6682d142f",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/inheritance-games/": [
+  "effe7cafbd0b7cc8",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/lord-of-the-rings/": [
+  "49ca06fa2ca760fe",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/mistborn/": [
+  "7b41957901f14c99",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/narnia/": [
+  "38541bf619cc94a8",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/outlander/": [
+  "8d75fb4e2834ed0c",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/percy-jackson/": [
+  "0812a3a92c521626",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/powerless/": [
+  "5817b023b8d65257",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/shadowhunters/": [
+  "e87b227f63f976ea",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/stormlight-archive/": [
+  "a1292454433bbca1",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/the-folk-of-the-air/": [
+  "898c059c57e67cb0",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/the-witcher/": [
+  "379e9e0e38ee5e2f",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/throne-of-glass/": [
+  "a8a8bf76afa6b97d",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/twilight/": [
+  "7d0a5854b4ce6c2f",
+  "2026-12-12"
+ ],
+ "fr/ordre-de-lecture/wheel-of-time/": [
+  "bdb442c25021695c",
+  "2026-12-12"
+ ],
+ "fr/suivi-lecture-sans-compte/": [
+  "17216e480c8b356a",
+  "2026-12-12"
+ ],
+ "fr/tropes/": [
+  "9175d235231d7ec2",
+  "2026-12-12"
+ ],
+ "fr/tropes/dragons/": [
+  "4394b9e90d1c3faf",
+  "2026-12-12"
+ ],
+ "fr/tropes/enemies-to-lovers/": [
+  "430190f902aac032",
+  "2026-12-12"
+ ],
+ "fr/tropes/fake-dating/": [
+  "ca7f5d6de9e21928",
+  "2026-12-12"
+ ],
+ "fr/tropes/forced-proximity/": [
+  "d5e5ffaff7d30af3",
+  "2026-12-12"
+ ],
+ "fr/tropes/found-family/": [
+  "111fdb8afa1aaf39",
+  "2026-12-12"
+ ],
+ "fr/tropes/friends-to-lovers/": [
+  "2bc23a9d29eefef8",
+  "2026-12-12"
+ ],
+ "fr/tropes/grumpy-sunshine/": [
+  "f9f18898558c60d2",
+  "2026-12-12"
+ ],
+ "fr/tropes/love-triangle/": [
+  "92acd69d3c59ee2b",
+  "2026-12-12"
+ ],
+ "fr/tropes/morally-grey/": [
+  "1658ad133b9bf37d",
+  "2026-12-12"
+ ],
+ "fr/tropes/only-one-bed/": [
+  "e0859f57871310cf",
+  "2026-12-12"
+ ],
+ "fr/tropes/second-chance/": [
+  "bb6f11d07b6e0085",
+  "2026-12-12"
+ ],
+ "fr/tropes/slow-burn/": [
+  "e48dfd970815e64c",
+  "2026-12-12"
+ ],
+ "free-reading-tracker/": [
+  "ffc8284d4e5de3a0",
+  "2026-12-12"
+ ],
+ "goodreads-export/": [
+  "b2c7c7ecb73f0a36",
+  "2026-12-12"
+ ],
+ "reading-challenge-2027/": [
+  "58b613666cced186",
+  "2026-12-12"
+ ],
+ "reading-journal-app/": [
+  "fe1ebb2df478ca01",
+  "2026-12-12"
+ ],
+ "reading-order/": [
+  "74bcdb01fb900405",
+  "2026-12-12"
+ ],
+ "reading-order/a-song-of-ice-and-fire/": [
+  "b16e1331f43e7a63",
+  "2026-12-12"
+ ],
+ "reading-order/acotar/": [
+  "dcc441b8b418935d",
+  "2026-12-12"
+ ],
+ "reading-order/bridgerton/": [
+  "e6ac8dfb2f297c98",
+  "2026-12-12"
+ ],
+ "reading-order/crescent-city/": [
+  "58238770defed70b",
+  "2026-12-12"
+ ],
+ "reading-order/dune/": [
+  "eb9cbc5f446a6fcf",
+  "2026-12-12"
+ ],
+ "reading-order/empyrean/": [
+  "f4bf46c6d2d6335a",
+  "2026-12-12"
+ ],
+ "reading-order/from-blood-and-ash/": [
+  "3ef3e10952349940",
+  "2026-12-12"
+ ],
+ "reading-order/grishaverse/": [
+  "ca9e92c452125ae5",
+  "2026-12-12"
+ ],
+ "reading-order/harry-potter/": [
+  "d711be67f0e91f44",
+  "2026-12-12"
+ ],
+ "reading-order/hunger-games/": [
+  "d803b24d7868fa7f",
+  "2026-12-12"
+ ],
+ "reading-order/inheritance-games/": [
+  "c040fa1b65609e15",
+  "2026-12-12"
+ ],
+ "reading-order/lord-of-the-rings/": [
+  "32ecf6fcee57b49a",
+  "2026-12-12"
+ ],
+ "reading-order/mistborn/": [
+  "5ede660b16413f58",
+  "2026-12-12"
+ ],
+ "reading-order/narnia/": [
+  "8899ae3aabe4195c",
+  "2026-12-12"
+ ],
+ "reading-order/outlander/": [
+  "269c23012a2f0be8",
+  "2026-12-12"
+ ],
+ "reading-order/percy-jackson/": [
+  "81a651de9a92c369",
+  "2026-12-12"
+ ],
+ "reading-order/powerless/": [
+  "e468ba11472d9072",
+  "2026-12-12"
+ ],
+ "reading-order/shadowhunters/": [
+  "2e990246037783fc",
+  "2026-12-12"
+ ],
+ "reading-order/stormlight-archive/": [
+  "ad2ae35a14c78307",
+  "2026-12-12"
+ ],
+ "reading-order/the-folk-of-the-air/": [
+  "fd00aa81f0ad57f1",
+  "2026-12-12"
+ ],
+ "reading-order/the-witcher/": [
+  "1fd1acae6b2403d3",
+  "2026-12-12"
+ ],
+ "reading-order/throne-of-glass/": [
+  "839dfad5f1f004d1",
+  "2026-12-12"
+ ],
+ "reading-order/twilight/": [
+  "f3a194818eddbf69",
+  "2026-12-12"
+ ],
+ "reading-order/wheel-of-time/": [
+  "a6e95486658d5c79",
+  "2026-12-12"
+ ],
+ "reading-timer/": [
+  "ee7410589ff1b18d",
+  "2026-12-12"
+ ],
+ "reading-tracker-without-account/": [
+  "ff16ad98397e4026",
+  "2026-12-12"
+ ],
+ "tropes/": [
+  "b30242fd0e2aa63e",
+  "2026-12-12"
+ ],
+ "tropes/dragons/": [
+  "900ec2e27c9771f2",
+  "2026-12-12"
+ ],
+ "tropes/enemies-to-lovers/": [
+  "f61c686040bd9cbf",
+  "2026-12-12"
+ ],
+ "tropes/fake-dating/": [
+  "8f8d3155ff8df3ab",
+  "2026-12-12"
+ ],
+ "tropes/forced-proximity/": [
+  "db8a51b1fc0f66d4",
+  "2026-12-12"
+ ],
+ "tropes/found-family/": [
+  "87b1b2e78bc8fab8",
+  "2026-12-12"
+ ],
+ "tropes/friends-to-lovers/": [
+  "270f6abbc059a460",
+  "2026-12-12"
+ ],
+ "tropes/grumpy-sunshine/": [
+  "4c46182c2ce34673",
+  "2026-12-12"
+ ],
+ "tropes/love-triangle/": [
+  "8c54b11e700a33df",
+  "2026-12-12"
+ ],
+ "tropes/morally-grey/": [
+  "62caba9b6f65128e",
+  "2026-12-12"
+ ],
+ "tropes/only-one-bed/": [
+  "83bacfd0b0fb9c84",
+  "2026-12-12"
+ ],
+ "tropes/second-chance/": [
+  "e5651fcdc911cc67",
+  "2026-12-12"
+ ],
+ "tropes/slow-burn/": [
+  "c0485966121bcc2c",
+  "2026-12-12"
+ ]
+}

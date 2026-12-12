@@ -1,0 +1,227 @@
+{
+  "slug": "outlander",
+  "author": "Diana Gabaldon",
+  "group": "romance",
+  "status": "ongoing",
+  "source": {
+    "url": "https://dianagabaldon.com/books/chronology-of-the-outlander-series/",
+    "label": {
+      "en": "Diana Gabaldon’s website",
+      "fr": "Site de Diana Gabaldon",
+      "es": "Web de Diana Gabaldon"
+    }
+  },
+  "name": {
+    "en": "Outlander",
+    "fr": "Outlander (Le Chardon et le Tartan)",
+    "es": "Outlander"
+  },
+  "short": null,
+  "tropes": [
+    "forced-proximity",
+    "touch-her-and-die",
+    "slow-burn"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1991,
+      "kind": "novel",
+      "title": {
+        "en": "Outlander",
+        "fr": "Le Chardon et le Tartan",
+        "es": "Forastera"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1992,
+      "kind": "novel",
+      "title": {
+        "en": "Dragonfly in Amber",
+        "fr": "Le Talisman",
+        "es": "Atrapada en el tiempo"
+      }
+    },
+    {
+      "number": "3",
+      "year": 1993,
+      "kind": "novel",
+      "title": {
+        "en": "Voyager",
+        "fr": "Le Voyage",
+        "es": "Viajera"
+      }
+    },
+    {
+      "number": "4",
+      "year": 1996,
+      "kind": "novel",
+      "title": {
+        "en": "Drums of Autumn",
+        "fr": "Les Tambours de l’automne",
+        "es": "Tambores de otoño"
+      }
+    },
+    {
+      "number": "5",
+      "year": 2001,
+      "kind": "novel",
+      "title": {
+        "en": "The Fiery Cross",
+        "fr": "La Croix de feu",
+        "es": "La cruz ardiente"
+      }
+    },
+    {
+      "number": "6",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "A Breath of Snow and Ashes",
+        "fr": "La Neige et la Cendre",
+        "es": "Viento y ceniza"
+      }
+    },
+    {
+      "number": "7",
+      "year": 2009,
+      "kind": "novel",
+      "title": {
+        "en": "An Echo in the Bone",
+        "fr": "L’Écho des cœurs lointains",
+        "es": "Ecos del pasado"
+      }
+    },
+    {
+      "number": "8",
+      "year": 2014,
+      "kind": "novel",
+      "title": {
+        "en": "Written in My Own Heart’s Blood",
+        "fr": "À l’encre de mon cœur",
+        "es": "Escrito con la sangre de mi corazón"
+      }
+    },
+    {
+      "number": "9",
+      "year": 2021,
+      "kind": "novel",
+      "title": {
+        "en": "Go Tell the Bees That I Am Gone",
+        "fr": "L’Adieu aux abeilles",
+        "es": "Cuenta a las abejas que me fui"
+      }
+    },
+    {
+      "number": "",
+      "year": 2017,
+      "kind": "companion",
+      "title": {
+        "en": "Seven Stones to Stand or Fall",
+        "fr": "Seven Stones to Stand or Fall",
+        "es": "Siete piedras para resistir o caer"
+      },
+      "untranslated": [
+        "fr"
+      ],
+      "note": {
+        "en": "Seven novellas set at different points of the saga; optional, best after book 8.",
+        "fr": "Sept novellas situées à divers moments de la saga ; facultatif, idéalement après le tome 8.",
+        "es": "Siete novelas cortas situadas en distintos momentos de la saga; opcional, mejor después del libro 8."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Outlander Books in Order: All 9 Novels + Novellas",
+      "description": "Read the Outlander books in order: the 9 novels from Outlander (1991) to Go Tell the Bees That I Am Gone, plus where the Lord John books and novellas fit.",
+      "h1": "Outlander books in order",
+      "lede": "There are 9 Outlander novels so far: start with Outlander (1991) and read them in order. The Lord John books and novellas are optional side stories; a tenth novel is being written.",
+      "about": "<p>Diana Gabaldon’s <em>Outlander</em> mixes historical fiction, romance and time travel. In 1946, Claire Randall, a former British Army nurse on a second honeymoon in Scotland, touches a standing stone and finds herself in 1743, in the middle of the Jacobite Highlands, where she meets the young Scot Jamie Fraser. The books are long, written for adults, with explicit sex scenes and graphic violence, including sexual violence.</p><p>The first novel came out in 1991 (in the UK as <em>Cross Stitch</em>), the ninth, <em>Go Tell the Bees That I Am Gone</em>, in 2021. Starz has adapted the series for television since 2014.</p>",
+      "advice": "<p>Gabaldon’s own advice is simple: read the nine “big books” in order. The Lord John Grey books (<em>Lord John and the Private Matter</em>, <em>Lord John and the Brotherhood of the Blade</em>, <em>The Scottish Prisoner</em> and the novellas in <em>Lord John and the Hand of Devils</em>) follow a secondary character, and most of them take place during a gap in <em>Voyager</em> (1756–1761). Read them after <em>Voyager</em> at the earliest, or skip them; you can read them in any order.</p><p>The collection <em>Seven Stones to Stand or Fall</em> gathers seven novellas spread across the timeline; the author’s chronology lists them all, and one of them is set after book 8, so it is safest after <em>Written in My Own Heart’s Blood</em>. The series is not finished: the tenth and final novel, <em>A Blessing for a Warrior Going Out</em>, is still being written, and no publication date has been announced.</p>",
+      "faq": [
+        {
+          "q": "What order do I read the Outlander books in?",
+          "a": "Publication order, starting with Outlander (1991), then Dragonfly in Amber, Voyager, Drums of Autumn, The Fiery Cross, A Breath of Snow and Ashes, An Echo in the Bone, Written in My Own Heart’s Blood and Go Tell the Bees That I Am Gone."
+        },
+        {
+          "q": "Do I need to read the Lord John books?",
+          "a": "No. They are a side series about Lord John Grey, set mostly during the years skipped in Voyager. They add depth to some later events, but the main story makes sense without them."
+        },
+        {
+          "q": "Is the Outlander series finished?",
+          "a": "Not yet. The tenth and last novel, A Blessing for a Warrior Going Out, is still being written, and no publication date has been announced."
+        },
+        {
+          "q": "Are the Outlander books spicy?",
+          "a": "Yes, they include explicit sex scenes. They also contain graphic violence, including sexual violence, so they are meant for adult readers."
+        },
+        {
+          "q": "Is Cross Stitch the same book as Outlander?",
+          "a": "Yes. Cross Stitch is the title of the first book’s original UK edition; it was later renamed Outlander everywhere."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture d’Outlander : les 9 tomes dans l’ordre",
+      "description": "Outlander (Le Chardon et le Tartan) dans l’ordre : les 9 tomes, du Chardon et le Tartan à L’Adieu aux abeilles, et la place des romans Lord John.",
+      "h1": "Outlander : ordre de lecture",
+      "lede": "La saga Outlander compte 9 tomes à ce jour : commencez par Le Chardon et le Tartan et lisez-les dans l’ordre. Les romans Lord John et les novellas sont facultatifs ; un dixième tome est en cours d’écriture.",
+      "about": "<p><em>Outlander</em>, longtemps publié en français sous le nom <em>Le Chardon et le Tartan</em>, mêle roman historique, romance et voyage dans le temps. En 1946, Claire Randall, ancienne infirmière militaire en second voyage de noces en Écosse, touche une pierre dressée et se retrouve en 1743, dans les Highlands jacobites, où elle rencontre le jeune Écossais Jamie Fraser. Ce sont de gros romans pour adultes, avec des scènes de sexe explicites et une violence crue, y compris sexuelle.</p><p>Le premier tome est paru en anglais en 1991, le neuvième, <em>L’Adieu aux abeilles</em>, en 2021. En français, chez J’ai lu, plusieurs tomes sont découpés en deux volumes (parties 1 et 2) : ne vous étonnez pas d’y voir plus de 9 livres. La chaîne Starz l’adapte en série depuis 2014.</p>",
+      "advice": "<p>Le conseil de Diana Gabaldon est simple : lisez les neuf grands romans dans l’ordre. Les romans Lord John suivent un personnage secondaire et se déroulent surtout pendant une ellipse du <em>Voyage</em> (1756-1761) : lisez-les après le tome 3 au plus tôt, dans l’ordre que vous voulez, ou laissez-les de côté.</p><p>Le recueil <em>Seven Stones to Stand or Fall</em>, non traduit en français, réunit sept novellas réparties sur toute la chronologie ; l’une d’elles se passe après le tome 8, donc mieux vaut le lire après <em>À l’encre de mon cœur</em>. La saga n’est pas terminée : le dixième et dernier tome, <em>A Blessing for a Warrior Going Out</em>, est en cours d’écriture et aucune date de parution n’a été annoncée.</p>",
+      "faq": [
+        {
+          "q": "Dans quel ordre lire Outlander ?",
+          "a": "Dans l’ordre de parution : Le Chardon et le Tartan, Le Talisman, Le Voyage, Les Tambours de l’automne, La Croix de feu, La Neige et la Cendre, L’Écho des cœurs lointains, À l’encre de mon cœur et L’Adieu aux abeilles."
+        },
+        {
+          "q": "Pourquoi y a-t-il plus de 9 livres Outlander en français ?",
+          "a": "Chez J’ai lu, plusieurs tomes, dont les tomes 7, 8 et 9, sont publiés en deux volumes (partie 1 et partie 2). Il s’agit toujours de 9 romans."
+        },
+        {
+          "q": "Faut-il lire les romans Lord John ?",
+          "a": "Non. C’est une série parallèle sur Lord John Grey, située surtout pendant les années sautées dans Le Voyage. Elle enrichit certains événements, mais l’histoire principale se comprend sans elle."
+        },
+        {
+          "q": "La saga Outlander est-elle terminée ?",
+          "a": "Pas encore. Le dixième et dernier tome, A Blessing for a Warrior Going Out, est en cours d’écriture, sans date de parution annoncée."
+        },
+        {
+          "q": "Outlander contient-il des scènes de sexe ?",
+          "a": "Oui, des scènes explicites, ainsi qu’une violence crue, y compris sexuelle. La saga s’adresse aux adultes."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Outlander: los 9 libros en orden",
+      "description": "La saga Outlander en orden: los 9 libros, de Forastera a Cuenta a las abejas que me fui, y dónde encajan Lord John y las novelas cortas.",
+      "h1": "Orden de lectura de Outlander",
+      "lede": "La saga Outlander tiene 9 novelas por ahora: empieza por Forastera y léelas en orden. Los libros de Lord John y las novelas cortas son opcionales; la décima novela está en proceso de escritura.",
+      "about": "<p><em>Outlander</em> mezcla novela histórica, romance y viajes en el tiempo. En 1946, Claire Randall, antigua enfermera del ejército británico, está de segunda luna de miel en Escocia cuando toca un círculo de piedras y aparece en 1743, en las Tierras Altas jacobitas, donde conoce al joven escocés Jamie Fraser. Son novelas largas para adultos, con escenas de sexo explícitas y violencia cruda, también sexual.</p><p>La primera se publicó en inglés en 1991 y la novena, <em>Cuenta a las abejas que me fui</em>, en 2021. En español las publica Salamandra. Starz la adapta como serie de televisión desde 2014.</p>",
+      "advice": "<p>El consejo de Diana Gabaldon es sencillo: lee las nueve novelas principales en orden. Los libros de Lord John Grey siguen a un personaje secundario y transcurren sobre todo durante un salto temporal de <em>Viajera</em> (1756-1761): léelos después del libro 3 como pronto, en el orden que quieras, o sáltatelos.</p><p><em>Siete piedras para resistir o caer</em> reúne siete novelas cortas repartidas por toda la cronología; una de ellas ocurre después del libro 8, así que conviene leerlo tras <em>Escrito con la sangre de mi corazón</em>. La saga no está terminada: la décima y última novela, <em>A Blessing for a Warrior Going Out</em>, se está escribiendo y no tiene fecha de publicación anunciada.</p>",
+      "faq": [
+        {
+          "q": "¿En qué orden leer Outlander?",
+          "a": "En orden de publicación: Forastera, Atrapada en el tiempo, Viajera, Tambores de otoño, La cruz ardiente, Viento y ceniza, Ecos del pasado, Escrito con la sangre de mi corazón y Cuenta a las abejas que me fui."
+        },
+        {
+          "q": "¿Hay que leer los libros de Lord John?",
+          "a": "No. Son una serie paralela sobre Lord John Grey, ambientada sobre todo en los años que se salta Viajera. Enriquecen algunos hechos posteriores, pero la historia principal se entiende sin ellos."
+        },
+        {
+          "q": "¿Está terminada la saga Outlander?",
+          "a": "Todavía no. La décima y última novela, A Blessing for a Warrior Going Out, está en proceso de escritura y no tiene fecha de publicación anunciada."
+        },
+        {
+          "q": "¿Los libros de Outlander tienen escenas de sexo?",
+          "a": "Sí, escenas explícitas, además de violencia cruda, también sexual. La saga está pensada para lectores adultos."
+        },
+        {
+          "q": "¿Forastera y Outlander son el mismo libro?",
+          "a": "Sí. Forastera es el título en español de Outlander, el primer libro de la saga."
+        }
+      ]
+    }
+  }
+}

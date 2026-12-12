@@ -1,0 +1,251 @@
+{
+  "slug": "the-witcher",
+  "author": "Andrzej Sapkowski",
+  "group": "fantasy",
+  "status": "complete",
+  "source": {
+    "url": "https://www.hachettebookgroup.com/series/the-witcher/",
+    "label": {
+      "en": "Orbit’s Witcher series page",
+      "fr": "Page de la série chez Orbit (éditeur américain)",
+      "es": "Página de la serie en Orbit (editorial en inglés)"
+    }
+  },
+  "name": {
+    "en": "The Witcher",
+    "fr": "Le Sorceleur",
+    "es": "Saga de Geralt de Rivia"
+  },
+  "short": null,
+  "tropes": [
+    "morally-grey",
+    "found-family"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1993,
+      "kind": "short-stories",
+      "title": {
+        "en": "The Last Wish",
+        "fr": "Le Dernier Vœu",
+        "es": "El último deseo"
+      },
+      "note": {
+        "en": "Start here: it introduces Geralt, Yennefer and Dandelion.",
+        "fr": "Commencez ici : ce recueil présente Geralt, Yennefer et Jaskier.",
+        "es": "Empieza aquí: presenta a Geralt, Yennefer y Jaskier."
+      }
+    },
+    {
+      "number": "2",
+      "year": 1992,
+      "kind": "short-stories",
+      "title": {
+        "en": "Sword of Destiny",
+        "fr": "L’Épée de la providence",
+        "es": "La espada del destino"
+      },
+      "note": {
+        "en": "Published first in Polish, but read it second: it sets up the saga.",
+        "fr": "Paru avant en polonais, mais à lire en second : il prépare la saga.",
+        "es": "Salió antes en polaco, pero se lee en segundo lugar: prepara la saga."
+      }
+    },
+    {
+      "number": "3",
+      "year": 1994,
+      "kind": "novel",
+      "title": {
+        "en": "Blood of Elves",
+        "fr": "Le Sang des elfes",
+        "es": "La sangre de los elfos"
+      }
+    },
+    {
+      "number": "4",
+      "year": 1995,
+      "kind": "novel",
+      "title": {
+        "en": "Time of Contempt",
+        "fr": "Le Temps du mépris",
+        "es": "Tiempo de odio"
+      }
+    },
+    {
+      "number": "5",
+      "year": 1996,
+      "kind": "novel",
+      "title": {
+        "en": "Baptism of Fire",
+        "fr": "Le Baptême du feu",
+        "es": "Bautismo de fuego"
+      }
+    },
+    {
+      "number": "6",
+      "year": 1997,
+      "kind": "novel",
+      "title": {
+        "en": "The Tower of the Swallow",
+        "fr": "La Tour de l’hirondelle",
+        "es": "La torre de la golondrina"
+      }
+    },
+    {
+      "number": "7",
+      "year": 1999,
+      "kind": "novel",
+      "title": {
+        "en": "The Lady of the Lake",
+        "fr": "La Dame du lac",
+        "es": "La dama del lago"
+      }
+    },
+    {
+      "number": "8",
+      "year": 2013,
+      "kind": "prequel",
+      "title": {
+        "en": "Season of Storms",
+        "fr": "La Saison des orages",
+        "es": "Estación de tormentas"
+      },
+      "note": {
+        "en": "Set during The Last Wish, but best read after the saga.",
+        "fr": "Se déroule pendant Le Dernier Vœu, mais se lit mieux après la saga.",
+        "es": "Transcurre durante El último deseo, pero se disfruta más tras la saga."
+      }
+    },
+    {
+      "number": "9",
+      "year": 2024,
+      "kind": "prequel",
+      "title": {
+        "en": "Crossroads of Ravens",
+        "fr": "La Croisée des corbeaux",
+        "es": "Crossroads of Ravens"
+      },
+      "untranslated": [
+        "es"
+      ],
+      "note": {
+        "en": "A standalone story of Geralt’s first year as a witcher.",
+        "fr": "Une histoire autonome sur la première année de Geralt comme sorceleur.",
+        "es": "Historia independiente sobre el primer año de Geralt como brujo; sin edición en español."
+      }
+    }
+  ],
+  "other_orders": [
+    {
+      "name": {
+        "en": "Chronological order",
+        "fr": "Ordre chronologique",
+        "es": "Orden cronológico"
+      },
+      "titles": [
+        "Crossroads of Ravens",
+        "The Last Wish",
+        "Season of Storms",
+        "Sword of Destiny",
+        "Blood of Elves",
+        "Time of Contempt",
+        "Baptism of Fire",
+        "The Tower of the Swallow",
+        "The Lady of the Lake"
+      ]
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "The Witcher Books in Order: All 9 Sapkowski Books",
+      "description": "The Witcher reading order: all 9 books by Andrzej Sapkowski, from The Last Wish to Crossroads of Ravens, plus the chronological order and the prequels.",
+      "h1": "The Witcher reading order",
+      "lede": "There are nine Witcher books: two short-story collections, the five-novel saga and two standalone prequels. Start with The Last Wish, then Sword of Destiny, then the saga from Blood of Elves to The Lady of the Lake.",
+      "about": "<p>Andrzej Sapkowski’s Witcher books follow Geralt of Rivia, a monster hunter for hire who was mutated as a child to do the job. <em>The Last Wish</em> is a set of linked stories: Geralt takes contracts, bends fairy tales out of shape and meets the sorceress Yennefer. It is adult fantasy, dry and often funny, with plenty of violence and moral grey areas.</p><p>The books first appeared in Polish between 1992 and 1999, with two later prequels, <em>Season of Storms</em> (2013) and <em>Crossroads of Ravens</em> (2024). The English editions, mostly translated by David French, were published from 2007 onwards. Netflix adapted the series as <em>The Witcher</em> starting in 2019, and the CD Projekt Red video games are set after the books.</p>",
+      "advice": "<p>Read the two story collections first, in this order, even though <em>Sword of Destiny</em> came out earlier in Polish: <em>The Last Wish</em> introduces the main characters and <em>Sword of Destiny</em> leads straight into <em>Blood of Elves</em>. Skipping them makes the saga much harder to follow. The five novels then run as one continuous story.</p><p><em>Season of Storms</em> takes place between stories in <em>The Last Wish</em>, and <em>Crossroads of Ravens</em> follows an 18-year-old Geralt before everything else. Both stand alone, but <em>Season of Storms</em> has an epilogue that only pays off once you have finished the saga, so most readers keep them for the end. If you prefer story order, use the chronological list below. The saga itself is complete.</p>",
+      "faq": [
+        {
+          "q": "How many Witcher books are there?",
+          "a": "Nine: two short-story collections (The Last Wish and Sword of Destiny), five saga novels, and two prequels, Season of Storms and Crossroads of Ravens."
+        },
+        {
+          "q": "Which Witcher book should I read first?",
+          "a": "The Last Wish. It introduces Geralt, Yennefer and Dandelion, and the Netflix series draws its first season from it and from Sword of Destiny."
+        },
+        {
+          "q": "Can I skip the short stories and start with Blood of Elves?",
+          "a": "It is not recommended. The novels build directly on characters and events from the two collections."
+        },
+        {
+          "q": "Where does Crossroads of Ravens fit?",
+          "a": "It is the earliest story chronologically, set when Geralt is 18, and it stands alone. You can read it first or after the saga."
+        },
+        {
+          "q": "Is The Witcher finished?",
+          "a": "Yes, the five-novel saga ended with The Lady of the Lake in 1999. Sapkowski has since added two standalone prequels."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture du Sorceleur (The Witcher) : 9 livres",
+      "description": "Ordre de lecture du Sorceleur (The Witcher) : les 9 livres d’Andrzej Sapkowski, du Dernier Vœu à La Croisée des corbeaux, avec l’ordre chronologique.",
+      "h1": "Ordre de lecture du Sorceleur (The Witcher)",
+      "lede": "Le Sorceleur compte neuf livres : deux recueils de nouvelles, une saga de cinq romans et deux préquelles autonomes. Commencez par Le Dernier Vœu, puis L’Épée de la providence, puis la saga, du Sang des elfes à La Dame du lac.",
+      "about": "<p>Les livres d’Andrzej Sapkowski suivent Geralt de Riv, un sorceleur, chasseur de monstres à gages transformé dès l’enfance pour ce métier. <em>Le Dernier Vœu</em> réunit des nouvelles liées entre elles : Geralt remplit des contrats, détourne des contes de fées et rencontre la magicienne Yennefer. C’est de la fantasy adulte, au ton pince-sans-rire, violente et pleine de zones grises.</p><p>Les livres sont parus en polonais entre 1992 et 1999, suivis de deux préquelles, <em>La Saison des orages</em> (2013) et <em>La Croisée des corbeaux</em> (2024). En France, Bragelonne publie la série depuis 2003, dans une traduction révisée de Lydia Cantin-Waleryszak. Netflix l’a adaptée en série à partir de 2019, et les jeux vidéo de CD Projekt Red se déroulent après les livres.</p>",
+      "advice": "<p>Lisez d’abord les deux recueils, dans cet ordre, même si <em>L’Épée de la providence</em> est sorti avant en polonais : <em>Le Dernier Vœu</em> présente les personnages et <em>L’Épée de la providence</em> mène directement au <em>Sang des elfes</em>. Sans eux, la saga est bien plus difficile à suivre. Les cinq romans forment ensuite une seule histoire continue.</p><p><em>La Saison des orages</em> se déroule entre deux nouvelles du <em>Dernier Vœu</em>, et <em>La Croisée des corbeaux</em> suit un Geralt de 18 ans, avant tout le reste. Les deux se lisent seuls, mais l’épilogue de <em>La Saison des orages</em> ne prend tout son sens qu’une fois la saga terminée : la plupart des lecteurs les gardent pour la fin. Pour suivre l’ordre de l’histoire, utilisez la liste chronologique ci-dessous. La saga elle-même est terminée.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de livres du Sorceleur ?",
+          "a": "Neuf : deux recueils de nouvelles (Le Dernier Vœu et L’Épée de la providence), cinq romans et deux préquelles, La Saison des orages et La Croisée des corbeaux."
+        },
+        {
+          "q": "Par quel livre du Sorceleur commencer ?",
+          "a": "Par Le Dernier Vœu. Il présente Geralt, Yennefer et Jaskier, et la première saison de la série Netflix s’en inspire largement."
+        },
+        {
+          "q": "Peut-on sauter les nouvelles et commencer par Le Sang des elfes ?",
+          "a": "Ce n’est pas conseillé. Les romans reposent directement sur les personnages et les événements des deux recueils."
+        },
+        {
+          "q": "Où placer La Croisée des corbeaux ?",
+          "a": "C’est la première histoire dans la chronologie, quand Geralt a 18 ans, et elle se lit seule. Vous pouvez la lire en premier ou après la saga."
+        },
+        {
+          "q": "La saga du Sorceleur est-elle terminée ?",
+          "a": "Oui, la saga s’achève avec La Dame du lac, parue en 1999 en polonais. Sapkowski a depuis ajouté deux préquelles autonomes."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de The Witcher: los 9 libros",
+      "description": "Orden de lectura de The Witcher (Geralt de Rivia): los 9 libros de Sapkowski, de El último deseo a Crossroads of Ravens, con el orden cronológico.",
+      "h1": "Orden de lectura de The Witcher (Geralt de Rivia)",
+      "lede": "La saga de Geralt de Rivia tiene nueve libros: dos recopilaciones de relatos, cinco novelas y dos precuelas independientes. Empieza por El último deseo, sigue con La espada del destino y luego lee la saga, de La sangre de los elfos a La dama del lago.",
+      "about": "<p>Los libros de Andrzej Sapkowski siguen a Geralt de Rivia, un brujo: un cazador de monstruos a sueldo, mutado desde niño para ese oficio. <em>El último deseo</em> reúne relatos enlazados en los que Geralt acepta encargos, retuerce cuentos de hadas y conoce a la hechicera Yennefer. Es fantasía adulta, con humor seco, bastante violencia y muchos grises morales.</p><p>Los libros se publicaron en polaco entre 1992 y 1999, y después llegaron dos precuelas, <em>Estación de tormentas</em> (2013) y <em>Crossroads of Ravens</em> (2024). En español los editó Alamut, pero hoy están descatalogados mientras la editorial negocia la renovación de los derechos, y <em>Crossroads of Ravens</em> no tiene todavía edición en español. Netflix la adaptó como <em>The Witcher</em> desde 2019, y los videojuegos de CD Projekt Red transcurren después de los libros.</p>",
+      "advice": "<p>Lee primero las dos recopilaciones de relatos, en este orden, aunque <em>La espada del destino</em> salió antes en polaco: <em>El último deseo</em> presenta a los personajes y <em>La espada del destino</em> enlaza directamente con <em>La sangre de los elfos</em>. Sin ellas, la saga cuesta mucho más de seguir. Las cinco novelas forman después una sola historia continua.</p><p><em>Estación de tormentas</em> transcurre entre los relatos de <em>El último deseo</em>, y <em>Crossroads of Ravens</em> sigue a un Geralt de 18 años, antes que todo lo demás. Las dos se leen por separado, pero el epílogo de <em>Estación de tormentas</em> solo cobra sentido cuando has terminado la saga, así que casi todos los lectores las dejan para el final. Si prefieres el orden de la historia, usa la lista cronológica de abajo. La saga principal está terminada.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene The Witcher?",
+          "a": "Nueve: dos recopilaciones de relatos (El último deseo y La espada del destino), cinco novelas y dos precuelas, Estación de tormentas y Crossroads of Ravens."
+        },
+        {
+          "q": "¿Por qué libro de The Witcher empiezo?",
+          "a": "Por El último deseo. Presenta a Geralt, Yennefer y Jaskier, y la primera temporada de Netflix se basa en gran parte en él."
+        },
+        {
+          "q": "¿Puedo saltarme los relatos y empezar por La sangre de los elfos?",
+          "a": "No es recomendable. Las novelas se apoyan directamente en los personajes y hechos de las dos recopilaciones."
+        },
+        {
+          "q": "¿Está Crossroads of Ravens en español?",
+          "a": "No. Salió en polaco en 2024 y en inglés en 2025, pero Alamut, que tiene los derechos en español, no la ha publicado."
+        },
+        {
+          "q": "¿Está terminada la saga de Geralt de Rivia?",
+          "a": "Sí, la saga termina con La dama del lago, publicada en polaco en 1999. Sapkowski ha añadido después dos precuelas independientes."
+        }
+      ]
+    }
+  }
+}

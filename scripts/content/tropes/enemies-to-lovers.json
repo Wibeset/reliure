@@ -1,0 +1,216 @@
+{
+  "id": "enemies-to-lovers",
+  "genre": "romance",
+  "name": {
+    "en": "Enemies to lovers",
+    "fr": "Enemies to lovers",
+    "es": "Enemies to lovers"
+  },
+  "related": [
+    "slow-burn",
+    "forced-proximity",
+    "morally-grey"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Hating Game",
+        "fr": "Meilleurs ennemis",
+        "es": "Cariño, cuánto te odio"
+      },
+      "author": "Sally Thorne",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Two executive assistants who share an office and loathe each other are pitted against each other for the same promotion.",
+        "fr": "Deux assistants de direction qui partagent un bureau et se détestent se retrouvent en concurrence pour la même promotion.",
+        "es": "Dos asistentes de dirección que comparten despacho y se odian compiten por el mismo ascenso."
+      }
+    },
+    {
+      "title": {
+        "en": "The Cruel Prince",
+        "fr": "Le Prince cruel",
+        "es": "El príncipe cruel"
+      },
+      "author": "Holly Black",
+      "year": 2018,
+      "audience": "ya",
+      "why": {
+        "en": "Jude, a mortal raised in the High Court of Faerie, fights for her place against Cardan, the prince who torments her.",
+        "fr": "Jude, une mortelle élevée à la cour de Faërie, se bat pour sa place face à Cardan, le prince qui la tourmente.",
+        "es": "Jude, una mortal criada en la corte de las hadas, lucha por su lugar frente a Cardan, el príncipe que la atormenta."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Thorns and Roses",
+        "fr": "Un palais d’épines et de roses",
+        "es": "Una corte de rosas y espinas"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2015,
+      "audience": "adult",
+      "why": {
+        "en": "A huntress who kills a wolf in the woods is dragged into the faerie lands by the creature who comes to collect the debt.",
+        "fr": "Une chasseuse qui abat un loup dans la forêt est emmenée au pays des fées par la créature venue réclamer son dû.",
+        "es": "Una cazadora que mata a un lobo en el bosque es llevada a las tierras de las hadas por la criatura que viene a cobrar la deuda."
+      }
+    },
+    {
+      "title": {
+        "en": "Fourth Wing",
+        "fr": "Fourth Wing",
+        "es": "Alas de sangre"
+      },
+      "author": "Rebecca Yarros",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "At a deadly war college for dragon riders, Violet must survive Xaden, a wingleader with every reason to want her gone.",
+        "fr": "Dans une école de guerre où les cavaliers de dragons risquent leur vie, Violet doit survivre à Xaden, un chef d’escadre qui a toutes les raisons de vouloir sa perte.",
+        "es": "En una letal academia de jinetes de dragones, Violet debe sobrevivir a Xaden, un líder de ala con todos los motivos para quererla muerta."
+      }
+    },
+    {
+      "title": {
+        "en": "From Blood and Ash",
+        "fr": "Le Sang et la Cendre",
+        "es": "De sangre y cenizas"
+      },
+      "author": "Jennifer L. Armentrout",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "A sheltered Maiden chafes against the new guard sworn to protect her, in a kingdom where nothing is what it seems.",
+        "fr": "Une Élue cloîtrée se heurte au nouveau garde chargé de la protéger, dans un royaume où rien n’est ce qu’il paraît.",
+        "es": "Una Doncella recluida choca con el nuevo guardia encargado de protegerla, en un reino donde nada es lo que parece."
+      }
+    },
+    {
+      "title": {
+        "en": "Serpent & Dove",
+        "fr": "Serpent & Dove",
+        "es": "Asesino de brujas. La bruja blanca"
+      },
+      "author": "Shelby Mahurin",
+      "year": 2019,
+      "audience": "ya",
+      "why": {
+        "en": "A witch in hiding ends up bound in marriage to a witch hunter sworn to destroy her kind.",
+        "fr": "Une sorcière en fuite se retrouve mariée à un chasseur de sorcières qui a juré d’anéantir les siens.",
+        "es": "Una bruja que vive escondida acaba casada con un cazador de brujas que ha jurado acabar con los suyos."
+      }
+    },
+    {
+      "title": {
+        "en": "Divine Rivals",
+        "fr": "Divines Rivalités",
+        "es": "Rivales divinos"
+      },
+      "author": "Rebecca Ross",
+      "year": 2023,
+      "audience": "ya",
+      "why": {
+        "en": "Two rival young journalists compete for the same column while a war between gods spreads, and secret letters complicate everything.",
+        "fr": "Deux jeunes journalistes rivaux se disputent la même chronique pendant qu’une guerre des dieux s’étend, et des lettres secrètes brouillent tout.",
+        "es": "Dos jóvenes periodistas rivales compiten por la misma columna mientras se extiende una guerra entre dioses, y unas cartas secretas lo complican todo."
+      }
+    },
+    {
+      "title": {
+        "en": "Powerless",
+        "fr": "Powerless",
+        "es": "Powerless"
+      },
+      "author": "Lauren Roberts",
+      "year": 2023,
+      "audience": "ya",
+      "why": {
+        "en": "An Ordinary girl hiding among the powered Elites is thrown into deadly trials beside the prince trained to hunt people like her.",
+        "fr": "Une Ordinaire cachée parmi les Élites dotées de pouvoirs est jetée dans des épreuves mortelles aux côtés du prince formé pour traquer les gens comme elle.",
+        "es": "Una Ordinaria que se oculta entre las Élites con poderes acaba en unas pruebas mortales junto al príncipe entrenado para cazar a gente como ella."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Enemies to Lovers Books: 8 Best Reads and Meaning",
+      "description": "What enemies to lovers means, where the trope comes from, and 8 of the best enemies-to-lovers books, from The Hating Game to Fourth Wing.",
+      "h1": "Enemies to lovers: what it means and the best books",
+      "lede": "Enemies to lovers is a romance trope in which two characters start out as genuine adversaries (rivals, opponents or people on opposite sides of a conflict) and slowly fall in love.",
+      "meaning": "<p>The pleasure of <strong>enemies to lovers</strong> lies in the turn: the same sharp attention that fuels the hostility becomes, chapter by chapter, something else. The enmity can be personal (two colleagues competing for one job), social (a commoner and the prince who despises her) or political (a witch and a witch hunter). A softer cousin is <em>rivals to lovers</em>, where the two are competitors rather than true enemies.</p><p>The trope is old. Elizabeth Bennet and Mr Darcy in <em>Pride and Prejudice</em> (1813) set the template, and Beatrice and Benedick’s “merry war” in Shakespeare’s <em>Much Ado About Nothing</em> is older still. Readers love it because the conflict creates tension from the first page, the banter is half the fun, and the romance has to be earned: each character must change how they see the other.</p>",
+      "tips": "<p>Romantasy is the richest vein right now, with whole series built on this dynamic, while contemporary romance tends to favour workplace or academic rivals. Enemies to lovers pairs naturally with a <strong>slow burn</strong>, since trust takes time; with <strong>forced proximity</strong>, which keeps the two from walking away; and with a <strong>morally grey</strong> love interest whose motives stay unclear. Tagging the books you read lets you see which of these combinations you return to.</p>",
+      "faq": [
+        {
+          "q": "What does enemies to lovers mean?",
+          "a": "It describes a romance where the two leads begin as real antagonists, through rivalry, prejudice or opposing loyalties, and end up falling in love. The hostility is genuine at the start, not a misunderstanding cleared up in a chapter."
+        },
+        {
+          "q": "What is the difference between enemies to lovers and rivals to lovers?",
+          "a": "Rivals compete for the same goal, like a promotion or a prize, but don’t necessarily wish each other harm. Enemies have deeper stakes: opposing sides, a real grudge or a threat to each other’s lives."
+        },
+        {
+          "q": "Are enemies-to-lovers books always spicy?",
+          "a": "No. The trope says nothing about heat level: The Cruel Prince and Divine Rivals stay mild, while some adult romantasy is far steamier. Check each book’s spice level before you start."
+        },
+        {
+          "q": "What is the most famous enemies-to-lovers book?",
+          "a": "Pride and Prejudice is the classic reference. Among recent books, The Hating Game, The Cruel Prince and Fourth Wing are the titles readers cite most often."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres enemies to lovers : les 8 meilleurs et définition",
+      "description": "Ce que veut dire enemies to lovers, d’où vient ce trope et 8 des meilleurs livres enemies to lovers, de Meilleurs ennemis à Fourth Wing.",
+      "h1": "Enemies to lovers : définition et meilleurs livres",
+      "lede": "L’enemies to lovers (« d’ennemis à amants ») est un trope de romance où deux personnages commencent en véritables adversaires (rivaux, opposants ou ennemis de camp) avant de tomber peu à peu amoureux.",
+      "meaning": "<p>Tout le plaisir de l’<strong>enemies to lovers</strong> tient dans le basculement : l’attention féroce que les deux personnages se portent change de nature, chapitre après chapitre. L’hostilité peut être personnelle (deux collègues qui visent le même poste), sociale (une mortelle et le prince qui la méprise) ou politique (une sorcière et un chasseur de sorcières). Sa variante plus douce, le <em>rivals to lovers</em>, met en scène des concurrents plutôt que de vrais ennemis.</p><p>Le trope est ancien. Elizabeth Bennet et Mr Darcy dans <em>Orgueil et Préjugés</em> (1813) en ont fixé le modèle, et les joutes de Béatrice et Bénédict dans <em>Beaucoup de bruit pour rien</em> de Shakespeare sont plus anciennes encore. On l’aime parce que le conflit crée de la tension dès la première page, que les répliques cinglantes font la moitié du plaisir et que l’histoire d’amour doit se mériter : chacun doit changer son regard sur l’autre.</p>",
+      "tips": "<p>La romantasy est aujourd’hui le terrain le plus riche, avec des sagas entières construites sur cette dynamique, tandis que la romance contemporaine préfère les rivaux de bureau ou de fac. L’enemies to lovers se marie naturellement avec le <strong>slow burn</strong>, car la confiance prend du temps, avec la <strong>forced proximity</strong>, qui empêche les deux de s’éviter, et avec un personnage <strong>morally grey</strong> dont on ne connaît jamais tout à fait les intentions. En étiquetant vos lectures, vous verrez vite quelles combinaisons vous reviennent le plus.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire enemies to lovers ?",
+          "a": "L’expression désigne une romance où les deux personnages principaux commencent en véritables adversaires, par rivalité, préjugé ou loyautés opposées, avant de tomber amoureux. L’hostilité de départ est réelle, pas un simple malentendu."
+        },
+        {
+          "q": "Quelle différence entre enemies to lovers et rivals to lovers ?",
+          "a": "Les rivaux visent le même objectif, une promotion ou un prix, sans forcément se vouloir du mal. Les ennemis ont des enjeux plus lourds : camps opposés, vraie rancune ou menace pour la vie de l’autre."
+        },
+        {
+          "q": "Les livres enemies to lovers sont-ils toujours épicés ?",
+          "a": "Non. Le trope ne dit rien du niveau de spice : Le Prince cruel et Divines Rivalités restent sages, alors que certaines romantasy adultes sont bien plus chaudes. Vérifiez le niveau de chaque livre avant de vous lancer."
+        },
+        {
+          "q": "Quel est le livre enemies to lovers le plus connu ?",
+          "a": "Orgueil et Préjugés reste la référence classique. Parmi les livres récents, Meilleurs ennemis, Le Prince cruel et Fourth Wing sont les plus cités."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros enemies to lovers: los 8 mejores y significado",
+      "description": "Qué significa enemies to lovers, de dónde viene este tropo y 8 de los mejores libros enemies to lovers, de Cariño, cuánto te odio a Alas de sangre.",
+      "h1": "Enemies to lovers: qué significa y los mejores libros",
+      "lede": "Enemies to lovers («de enemigos a amantes») es un tropo romántico en el que dos personajes empiezan como auténticos adversarios (rivales, contrincantes o enemigos de bando) y poco a poco se enamoran.",
+      "meaning": "<p>La gracia del <strong>enemies to lovers</strong> está en el giro: la atención feroz que se prestan los dos protagonistas cambia de naturaleza capítulo a capítulo. La enemistad puede ser personal (dos compañeros que aspiran al mismo puesto), social (una mortal y el príncipe que la desprecia) o política (una bruja y un cazador de brujas). Su variante más suave, el <em>rivals to lovers</em>, enfrenta a competidores más que a enemigos de verdad.</p><p>El tropo es antiguo. Elizabeth Bennet y el señor Darcy en <em>Orgullo y prejuicio</em> (1813) fijaron el modelo, y los duelos verbales de Beatriz y Benedicto en <em>Mucho ruido y pocas nueces</em> de Shakespeare son aún anteriores. Gusta porque el conflicto genera tensión desde la primera página, las réplicas afiladas son la mitad de la diversión y el amor hay que ganárselo: cada uno tiene que cambiar la forma en que ve al otro.</p>",
+      "tips": "<p>La romantasy es hoy el terreno más fértil, con sagas enteras construidas sobre esta dinámica, mientras que la romántica contemporánea prefiere rivales de oficina o de universidad. El enemies to lovers combina de forma natural con el <strong>slow burn</strong>, porque la confianza lleva tiempo; con la <strong>forced proximity</strong>, que impide que los dos se eviten; y con un interés amoroso <strong>morally grey</strong> cuyas intenciones nunca están del todo claras. Si etiquetas tus lecturas, verás enseguida qué combinaciones de tropos te enganchan más.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa enemies to lovers?",
+          "a": "Describe una historia de amor en la que los dos protagonistas empiezan como verdaderos antagonistas, por rivalidad, prejuicio o lealtades opuestas, y acaban enamorándose. La hostilidad inicial es real, no un simple malentendido."
+        },
+        {
+          "q": "¿Qué diferencia hay entre enemies to lovers y rivals to lovers?",
+          "a": "Los rivales compiten por el mismo objetivo, como un ascenso o un premio, sin desearse necesariamente ningún mal. Los enemigos tienen más en juego: bandos opuestos, un rencor real o una amenaza para la vida del otro."
+        },
+        {
+          "q": "¿Los libros enemies to lovers siempre son picantes?",
+          "a": "No. El tropo no dice nada del nivel de picante: El príncipe cruel y Rivales divinos son suaves, mientras que algunas romantasy para adultos suben mucho la temperatura. Revisa el nivel de cada libro antes de empezar."
+        },
+        {
+          "q": "¿Cuál es el libro enemies to lovers más famoso?",
+          "a": "Orgullo y prejuicio sigue siendo la referencia clásica. Entre los libros recientes, Cariño, cuánto te odio, El príncipe cruel y Alas de sangre son los más citados."
+        }
+      ]
+    }
+  }
+}

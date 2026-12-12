@@ -1,0 +1,216 @@
+{
+  "id": "grumpy-sunshine",
+  "genre": "romance",
+  "name": {
+    "en": "Grumpy × sunshine",
+    "fr": "Grumpy × sunshine",
+    "es": "Grumpy × sunshine"
+  },
+  "related": [
+    "enemies-to-lovers",
+    "he-falls-first",
+    "fake-dating"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Love Hypothesis",
+        "fr": "Love Hypothesis",
+        "es": "La hipótesis del amor"
+      },
+      "author": "Ali Hazelwood",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "Bubbly PhD student Olive fake-dates Adam Carlsen, a young professor famous for terrifying his students.",
+        "fr": "Olive, doctorante pétillante, entame une fausse relation avec Adam Carlsen, un jeune professeur connu pour terrifier ses étudiants.",
+        "es": "Olive, una doctoranda risueña, finge salir con Adam Carlsen, un joven profesor famoso por aterrorizar a sus alumnos."
+      }
+    },
+    {
+      "title": {
+        "en": "The Hating Game",
+        "fr": "Meilleurs ennemis",
+        "es": "Cariño, cuánto te odio"
+      },
+      "author": "Sally Thorne",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Lucy, warm and eager to please, sits across from Joshua, cold, precise and seemingly incapable of a smile.",
+        "fr": "Lucy, chaleureuse et soucieuse de plaire, travaille face à Joshua, froid, méthodique et apparemment incapable de sourire.",
+        "es": "Lucy, cálida y siempre dispuesta a agradar, trabaja frente a Joshua, frío, meticuloso y en apariencia incapaz de sonreír."
+      }
+    },
+    {
+      "title": {
+        "en": "Beach Read",
+        "fr": "Comme dans un roman d’été",
+        "es": "La novela del verano"
+      },
+      "author": "Emily Henry",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "A romance writer who believes in happy endings and a brooding literary novelist who doesn’t swap genres for a summer.",
+        "fr": "Une autrice de romance qui croit aux fins heureuses et un romancier littéraire ténébreux qui n’y croit pas échangent leurs genres le temps d’un été.",
+        "es": "Una autora de novela romántica que cree en los finales felices y un novelista literario taciturno que no cree en ellos intercambian géneros durante un verano."
+      }
+    },
+    {
+      "title": {
+        "en": "Fangirl",
+        "fr": "Fangirl",
+        "es": "Fangirl"
+      },
+      "author": "Rainbow Rowell",
+      "year": 2013,
+      "audience": "ya",
+      "why": {
+        "en": "Anxious, introverted Cath starts university and keeps running into Levi, her roommate’s endlessly friendly friend with a smile for everyone.",
+        "fr": "Cath, anxieuse et introvertie, entre à la fac et croise sans cesse Levi, l’ami de sa colocataire, aimable avec tout le monde et toujours souriant.",
+        "es": "Cath, ansiosa e introvertida, empieza la universidad y no deja de cruzarse con Levi, el amigo de su compañera de cuarto, simpático con todo el mundo."
+      }
+    },
+    {
+      "title": {
+        "en": "Emily Wilde’s Encyclopaedia of Faeries",
+        "fr": "L’Encyclopédie féerique d’Emily Wilde",
+        "es": "La enciclopedia de hadas de Emily Wilde"
+      },
+      "author": "Heather Fawcett",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "Emily, who prefers faeries to people, is joined in the field by Wendell Bambleby, a charming colleague everyone adores.",
+        "fr": "Emily, qui préfère les fées aux humains, voit débarquer sur son terrain d’étude Wendell Bambleby, un collègue charmeur que tout le monde adore.",
+        "es": "Emily, que prefiere las hadas a las personas, recibe en su trabajo de campo a Wendell Bambleby, un colega encantador al que todos adoran."
+      }
+    },
+    {
+      "title": {
+        "en": "A Deadly Education",
+        "fr": "Éducation meurtrière",
+        "es": "Una educación mortal"
+      },
+      "author": "Naomi Novik",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "El, sharp-tongued and friendless, is stuck with Orion Lake, the school’s golden hero who keeps rescuing everyone, her included.",
+        "fr": "El, acerbe et sans amis, se retrouve collée à Orion Lake, le héros adulé de l’école qui sauve tout le monde, elle comprise.",
+        "es": "El, mordaz y sin amigos, no se libra de Orion Lake, el héroe dorado de la escuela que no para de rescatar a todos, a ella incluida."
+      }
+    },
+    {
+      "title": {
+        "en": "Icebreaker",
+        "fr": "Icebreaker",
+        "es": "Romper el hielo"
+      },
+      "author": "Hannah Grace",
+      "year": 2022,
+      "audience": "adult",
+      "why": {
+        "en": "Driven, guarded figure skater Anastasia clashes with Nate, the easygoing hockey captain who refuses to take her coldness personally.",
+        "fr": "Anastasia, patineuse exigeante et sur la réserve, se heurte à Nate, le capitaine de hockey décontracté qui refuse de prendre sa froideur pour lui.",
+        "es": "Anastasia, una patinadora exigente y reservada, choca con Nate, el capitán de hockey despreocupado que no se toma su frialdad como algo personal."
+      }
+    },
+    {
+      "title": {
+        "en": "Funny Story",
+        "fr": "Funny Story",
+        "es": "Funny Story"
+      },
+      "author": "Emily Henry",
+      "year": 2024,
+      "audience": "adult",
+      "why": {
+        "en": "Reserved librarian Daphne ends up sharing a flat with Miles, a carefree charmer who is her opposite in almost every way.",
+        "fr": "Daphne, bibliothécaire réservée, se retrouve en colocation avec Miles, un charmeur insouciant qui est son contraire en presque tout.",
+        "es": "Daphne, una bibliotecaria reservada, acaba compartiendo piso con Miles, un encantador despreocupado que es su opuesto en casi todo."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Grumpy Sunshine Books: 8 Best Reads and Meaning",
+      "description": "What grumpy × sunshine means in romance, why opposites attract on the page, and 8 of the best grumpy sunshine books, from Ali Hazelwood to Emily Henry.",
+      "h1": "Grumpy × sunshine: what it means and the best books",
+      "lede": "Grumpy × sunshine is a romance trope that pairs a gruff, guarded character with a warm, optimistic one, and lets each soften or steady the other.",
+      "meaning": "<p>In a <strong>grumpy × sunshine</strong> romance, the contrast is the point. The grumpy one is closed off, blunt or simply tired of people; the sunshine one is open, friendly and hard to discourage. The fun comes from watching the grump slowly make an exception, often while pretending not to, and from the moment the sunny character’s cheerfulness turns out to hide something more fragile. The roles are not tied to gender: the grumpy one is often the heroine.</p><p>The label comes from online fandom and BookTok, but the dynamic is far older, from the brooding hero and lively heroine of classic romance to screwball comedies. Readers love it because it shows someone being seen and chosen exactly as they are: the grump is loved without having to become cheerful, and the sunshine is taken seriously.</p>",
+      "tips": "<p>Workplace, academic and small-town romances are full of grumpy × sunshine pairings, as are cosy fantasies. The trope pairs naturally with <strong>enemies to lovers</strong>, when the grump’s first reaction is hostility, with <strong>he falls first</strong>, when the grumpy one turns out to be the more smitten, and with <strong>fake dating</strong>, which forces two opposites to perform a couple. Tagging your books shows you which pairings you keep picking up.</p>",
+      "faq": [
+        {
+          "q": "What does grumpy sunshine mean?",
+          "a": "It describes a couple made of one gruff, reserved character and one cheerful, open one. The romance plays on that contrast and on how each changes the other’s days."
+        },
+        {
+          "q": "Is the grumpy one always the man?",
+          "a": "No. Plenty of books flip it, with a prickly heroine and a sunny hero, as in Emily Wilde’s Encyclopaedia of Faeries, A Deadly Education or Icebreaker."
+        },
+        {
+          "q": "What is the difference between grumpy sunshine and enemies to lovers?",
+          "a": "Grumpy sunshine is about temperament: the two may never be enemies at all. Enemies to lovers is about the relationship starting in real conflict. The two often overlap."
+        },
+        {
+          "q": "Are grumpy sunshine books spicy?",
+          "a": "It depends on the book. Fangirl is mild, while some adult contemporary romances are much steamier. The trope itself says nothing about heat level."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres grumpy sunshine : les 8 meilleurs et définition",
+      "description": "Ce que veut dire grumpy × sunshine en romance, pourquoi les contraires s’attirent et 8 des meilleurs livres grumpy sunshine, de Hazelwood à Emily Henry.",
+      "h1": "Grumpy × sunshine : définition et meilleurs livres",
+      "lede": "Le grumpy × sunshine (« le ronchon et le rayon de soleil ») est un trope de romance qui associe un personnage bourru et sur la défensive à un personnage chaleureux et optimiste, chacun adoucissant ou ancrant l’autre.",
+      "meaning": "<p>Dans un <strong>grumpy × sunshine</strong>, tout repose sur le contraste. Le grumpy est fermé, direct ou simplement lassé des autres ; le sunshine est ouvert, aimable et difficile à décourager. Le plaisir vient de voir le ronchon faire peu à peu une exception, souvent en faisant semblant du contraire, et du moment où la bonne humeur du personnage solaire laisse entrevoir quelque chose de plus fragile. Les rôles ne dépendent pas du genre : le grumpy est souvent l’héroïne.</p><p>L’étiquette vient des fandoms en ligne et de BookTok, mais la dynamique est bien plus ancienne, du héros ténébreux face à l’héroïne pleine de vie des romances classiques aux comédies loufoques du cinéma. On l’aime parce qu’elle montre quelqu’un être vu et choisi tel qu’il est : le grumpy est aimé sans devoir devenir joyeux, et le sunshine est enfin pris au sérieux.</p>",
+      "tips": "<p>Les romances de bureau, d’université et de petite ville regorgent de duos grumpy × sunshine, tout comme la cosy fantasy. Le trope se marie naturellement avec l’<strong>enemies to lovers</strong>, quand le ronchon commence par l’hostilité, avec le <strong>he falls first</strong>, quand le grumpy se révèle le plus épris des deux, et avec le <strong>fake dating</strong>, qui oblige deux opposés à jouer les amoureux. En étiquetant vos livres, vous verrez quels duos vous choisissez le plus souvent.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire grumpy sunshine ?",
+          "a": "L’expression désigne un couple formé d’un personnage bourru et réservé et d’un personnage joyeux et ouvert. La romance joue sur ce contraste et sur la façon dont chacun change le quotidien de l’autre."
+        },
+        {
+          "q": "Le grumpy est-il toujours l’homme ?",
+          "a": "Non. Beaucoup de livres inversent les rôles, avec une héroïne piquante et un héros solaire, comme L’Encyclopédie féerique d’Emily Wilde, Éducation meurtrière ou Icebreaker."
+        },
+        {
+          "q": "Quelle différence entre grumpy sunshine et enemies to lovers ?",
+          "a": "Le grumpy sunshine est une question de tempérament : les deux ne sont pas forcément ennemis. L’enemies to lovers repose sur une relation qui commence par un vrai conflit. Les deux se croisent souvent."
+        },
+        {
+          "q": "Les livres grumpy sunshine sont-ils épicés ?",
+          "a": "Ça dépend du livre. Fangirl reste très sage, alors que certaines romances contemporaines adultes sont bien plus chaudes. Le trope ne dit rien du niveau de spice."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros grumpy sunshine: los 8 mejores y significado",
+      "description": "Qué significa grumpy × sunshine en la novela romántica, por qué los opuestos se atraen y 8 de los mejores libros, de Ali Hazelwood a Emily Henry.",
+      "h1": "Grumpy × sunshine: qué significa y los mejores libros",
+      "lede": "Grumpy × sunshine («el gruñón y el rayo de sol») es un tropo romántico que junta a un personaje huraño y a la defensiva con otro cálido y optimista, y deja que cada uno suavice o equilibre al otro.",
+      "meaning": "<p>En un <strong>grumpy × sunshine</strong>, el contraste lo es todo. El grumpy es cerrado, seco o simplemente está harto de la gente; el sunshine es abierto, simpático y difícil de desanimar. La gracia está en ver cómo el gruñón hace poco a poco una excepción, a menudo fingiendo que no, y en el momento en que la alegría del personaje luminoso deja ver algo más frágil. Los papeles no dependen del género: muchas veces la gruñona es ella.</p><p>La etiqueta viene del fandom en internet y de BookTok, pero la dinámica es mucho más antigua, desde el héroe sombrío y la heroína vivaz de la novela romántica clásica hasta las comedias alocadas del cine. Gusta porque muestra a alguien al que ven y eligen tal como es: al gruñón lo quieren sin que tenga que volverse alegre, y al sunshine por fin lo toman en serio.</p>",
+      "tips": "<p>Las novelas románticas de oficina, de universidad y de pueblo pequeño están llenas de parejas grumpy × sunshine, igual que la fantasía cosy. El tropo combina de forma natural con el <strong>enemies to lovers</strong>, cuando el gruñón empieza con hostilidad; con el <strong>he falls first</strong>, cuando el grumpy resulta ser el más enamorado de los dos; y con el <strong>fake dating</strong>, que obliga a dos opuestos a fingir que son pareja. Si etiquetas tus libros, verás qué parejas eliges más a menudo.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa grumpy sunshine?",
+          "a": "Describe una pareja formada por un personaje huraño y reservado y otro alegre y abierto. El romance juega con ese contraste y con cómo cada uno cambia el día a día del otro."
+        },
+        {
+          "q": "¿El grumpy siempre es el chico?",
+          "a": "No. Muchos libros invierten los papeles, con una protagonista arisca y un protagonista luminoso, como La enciclopedia de hadas de Emily Wilde, Una educación mortal o Romper el hielo."
+        },
+        {
+          "q": "¿Qué diferencia hay entre grumpy sunshine y enemies to lovers?",
+          "a": "El grumpy sunshine va de carácter: puede que nunca sean enemigos. El enemies to lovers va de una relación que empieza con un conflicto real. A menudo se combinan."
+        },
+        {
+          "q": "¿Los libros grumpy sunshine son picantes?",
+          "a": "Depende del libro. Fangirl es muy suave, mientras que algunas novelas románticas contemporáneas para adultos suben mucho la temperatura. El tropo no dice nada del picante."
+        }
+      ]
+    }
+  }
+}

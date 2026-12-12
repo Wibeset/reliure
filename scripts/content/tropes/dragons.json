@@ -1,0 +1,216 @@
+{
+  "id": "dragons",
+  "genre": "fantasy",
+  "name": {
+    "en": "Dragons",
+    "fr": "Dragons",
+    "es": "Dragones"
+  },
+  "related": [
+    "chosen-one",
+    "found-family",
+    "court-intrigue"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Hobbit",
+        "fr": "Le Hobbit",
+        "es": "El hobbit"
+      },
+      "author": "J. R. R. Tolkien",
+      "year": 1937,
+      "audience": "ya",
+      "why": {
+        "en": "Bilbo joins a company of dwarves to reclaim their mountain home and its treasure from Smaug, the dragon who seized it.",
+        "fr": "Bilbo rejoint une compagnie de nains partie reprendre leur montagne et son trésor à Smaug, le dragon qui s’en est emparé.",
+        "es": "Bilbo se une a una compañía de enanos que quiere recuperar su montaña y su tesoro de manos de Smaug, el dragón que se apoderó de ellos."
+      }
+    },
+    {
+      "title": {
+        "en": "Dragonflight",
+        "fr": "Le Vol du dragon",
+        "es": "El vuelo del dragón"
+      },
+      "author": "Anne McCaffrey",
+      "year": 1968,
+      "audience": "adult",
+      "why": {
+        "en": "On the planet Pern, riders share a telepathic bond with their dragons, and Lessa’s bond with a young queen makes her a force to reckon with.",
+        "fr": "Sur la planète Pern, les dragonniers partagent un lien télépathique avec leur dragon, et celui de Lessa avec une jeune reine fait d’elle une force incontournable.",
+        "es": "En el planeta Pern, los jinetes comparten un vínculo telepático con sus dragones, y el de Lessa con una joven reina la convierte en alguien a tener en cuenta."
+      }
+    },
+    {
+      "title": {
+        "en": "A Game of Thrones",
+        "fr": "Le Trône de fer",
+        "es": "Juego de tronos"
+      },
+      "author": "George R. R. Martin",
+      "year": 1996,
+      "audience": "adult",
+      "why": {
+        "en": "While great houses fight over the Iron Throne, an exiled princess across the sea is given three dragon eggs everyone believes turned to stone.",
+        "fr": "Pendant que les grandes maisons se disputent le Trône de fer, une princesse en exil reçoit trois œufs de dragon que tous croient pétrifiés.",
+        "es": "Mientras las grandes casas luchan por el Trono de Hierro, una princesa exiliada al otro lado del mar recibe tres huevos de dragón que todos creen de piedra."
+      }
+    },
+    {
+      "title": {
+        "en": "Eragon",
+        "fr": "Eragon",
+        "es": "Eragon"
+      },
+      "author": "Christopher Paolini",
+      "year": 2002,
+      "audience": "ya",
+      "why": {
+        "en": "A farm boy finds a polished blue stone that hatches into the dragon Saphira, and the two become the first new Rider and dragon in generations.",
+        "fr": "Un jeune fermier trouve une pierre bleue qui donne naissance à la dragonne Saphira, et tous deux deviennent les premiers Dragonniers depuis des générations.",
+        "es": "Un chico de granja encuentra una piedra azul de la que nace la dragona Saphira, y juntos se convierten en el primer Jinete y dragón en generaciones."
+      }
+    },
+    {
+      "title": {
+        "en": "His Majesty’s Dragon",
+        "fr": "Les Dragons de Sa Majesté",
+        "es": "El dragón de Su Majestad"
+      },
+      "author": "Naomi Novik",
+      "year": 2006,
+      "audience": "adult",
+      "why": {
+        "en": "During the Napoleonic Wars, a navy captain becomes bonded to a newly hatched dragon, Temeraire, and joins Britain’s aerial corps.",
+        "fr": "Pendant les guerres napoléoniennes, un capitaine de marine se retrouve lié à un dragon tout juste éclos, Téméraire, et rejoint l’aviation britannique.",
+        "es": "Durante las guerras napoleónicas, un capitán de la marina queda unido a un dragón recién nacido, Temerario, y se incorpora al cuerpo aéreo británico."
+      }
+    },
+    {
+      "title": {
+        "en": "Seraphina",
+        "fr": "Seraphina",
+        "es": "Seraphina"
+      },
+      "author": "Rachel Hartman",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "In a kingdom where dragons can take human form under a fragile peace treaty, a gifted court musician hides a dangerous secret.",
+        "fr": "Dans un royaume où les dragons peuvent prendre forme humaine grâce à un fragile traité de paix, une musicienne de la cour cache un secret dangereux.",
+        "es": "En un reino donde los dragones pueden adoptar forma humana gracias a un frágil tratado de paz, una música de la corte esconde un secreto peligroso."
+      }
+    },
+    {
+      "title": {
+        "en": "The Priory of the Orange Tree",
+        "fr": "Le Prieuré de l’Oranger",
+        "es": "El priorato del naranjo"
+      },
+      "author": "Samantha Shannon",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "East and West disagree on whether dragons are gods or monsters, just as an ancient fire-breathing enemy begins to stir.",
+        "fr": "L’Orient et l’Occident ne s’accordent pas sur la nature des dragons, dieux ou monstres, au moment où un ancien ennemi cracheur de feu se réveille.",
+        "es": "Oriente y Occidente no se ponen de acuerdo sobre si los dragones son dioses o monstruos, justo cuando un antiguo enemigo que escupe fuego empieza a despertar."
+      }
+    },
+    {
+      "title": {
+        "en": "Fourth Wing",
+        "fr": "Fourth Wing",
+        "es": "Alas de sangre"
+      },
+      "author": "Rebecca Yarros",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "Violet is forced into a war college where cadets must survive long enough to be chosen by a dragon, or die trying.",
+        "fr": "Violet est forcée d’entrer dans une école de guerre où les cadets doivent survivre assez longtemps pour être choisis par un dragon, ou mourir.",
+        "es": "Violet es obligada a entrar en una academia militar donde los cadetes deben sobrevivir lo suficiente para que un dragón los elija, o morir en el intento."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Dragon Books: 8 Best Fantasy Reads and Meaning",
+      "description": "What the dragons trope covers in fantasy, from hoarding monsters to bonded dragon riders, and 8 books worth reading, from The Hobbit to Fourth Wing.",
+      "h1": "Dragons: what the trope means and the best books",
+      "lede": "Dragon books are fantasy stories where dragons are central to the plot, whether as monsters to defeat, ancient intelligences, weapons of war or companions bonded to a rider. Today the trope most often means the dragon rider: a human and a dragon linked for life.",
+      "meaning": "<p>Dragons in fiction fall into a few broad types. There is the hoarding monster of myth, Smaug and his ancestors, guarding gold and waiting to be slain. There is the wise, often ancient dragon who speaks, schemes and sometimes rules. And there is the bonded dragon, linked to a rider by telepathy, magic or choice, which turns the story into one about partnership, trust and shared danger. Recent romantasy adds dragon riding academies, dragons who choose their riders, and dragons with strong opinions about their riders’ love lives.</p><p>The roots go back to <em>Beowulf</em>, Saint George and Fáfnir, but modern dragon fantasy really starts with Tolkien’s Smaug and Anne McCaffrey’s Pern, which invented much of the rider-and-dragon bond that <em>Eragon</em> and <em>Fourth Wing</em> later popularised. Readers love dragons for the scale and the wonder, and for the bond: a creature far more powerful than you who chooses you anyway.</p>",
+      "tips": "<p>Look for blurbs that mention riders, eggs, hatchlings, bonding, aerial combat or a dragon corps, and check the series name, since dragon books often come in long sagas. Dragon riders are frequently <strong>chosen ones</strong> marked by their bond, the rider-dragon pair often grows into a <strong>found family</strong> of riders and wingmates, and dragons sit naturally in stories of <strong>court intrigue</strong>, where whoever controls them controls the throne. In Reliure, tag books with this trope to see how much of your fantasy reading it represents.</p>",
+      "faq": [
+        {
+          "q": "What are the best books with dragons?",
+          "a": "Classic starting points include The Hobbit, Dragonflight and A Game of Thrones. For more recent reads, The Priory of the Orange Tree and Fourth Wing are among the most widely recommended."
+        },
+        {
+          "q": "What is a dragon rider book?",
+          "a": "It is a fantasy story where humans ride and usually bond with dragons, often through telepathy or magic. The bond between rider and dragon is a central relationship in the book."
+        },
+        {
+          "q": "Are there dragon books for adults and not just kids?",
+          "a": "Yes. His Majesty’s Dragon, The Priory of the Orange Tree, A Game of Thrones and Fourth Wing are all written for adults, while Eragon, Seraphina and The Hobbit suit younger readers too."
+        },
+        {
+          "q": "Are dragon romantasy books always spicy?",
+          "a": "No. Some, like Fourth Wing, include explicit scenes, while many dragon fantasies have little or no romance at all. Check the spice level of each book rather than assuming from the dragons."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres de dragons : les 8 meilleurs et définition",
+      "description": "Ce que recouvre le trope des dragons en fantasy, du monstre gardien de trésor au lien avec un dragonnier, et 8 livres à lire, du Hobbit à Fourth Wing.",
+      "h1": "Dragons : définition du trope et meilleurs livres",
+      "lede": "Les livres de dragons sont des récits de fantasy où les dragons jouent un rôle central : monstres à vaincre, intelligences millénaires, armes de guerre ou compagnons liés à un cavalier. Aujourd’hui, le trope désigne surtout le dragonnier : un humain et un dragon liés pour la vie.",
+      "meaning": "<p>Les dragons de fiction se répartissent en quelques grands types. Le monstre des mythes, Smaug et ses ancêtres, qui garde son or en attendant d’être tué. Le dragon sage, souvent très ancien, qui parle, intrigue et parfois gouverne. Et le dragon lié, uni à son cavalier par télépathie, magie ou choix, qui fait du récit une histoire de partenariat, de confiance et de danger partagé. La romantasy récente y ajoute des écoles de dragonniers, des dragons qui choisissent leur cavalier et qui ont un avis tranché sur sa vie amoureuse.</p><p>Les racines remontent à <em>Beowulf</em>, à saint Georges et à Fáfnir, mais la fantasy draconique moderne commence vraiment avec le Smaug de Tolkien et la Pern d’Anne McCaffrey, qui a inventé une grande partie du lien dragon-cavalier popularisé ensuite par <em>Eragon</em> et <em>Fourth Wing</em>. Les lecteurs aiment les dragons pour le grandiose et l’émerveillement, et pour le lien : une créature bien plus puissante que vous, qui vous choisit malgré tout.</p>",
+      "tips": "<p>Repérez les résumés qui parlent de dragonniers, d’œufs, d’éclosion, de lien, de combats aériens ou de corps de dragons, et regardez le nom de la série, car les livres de dragons s’étirent souvent en longues sagas. Les dragonniers sont souvent des <strong>élu·e·s</strong> marqués par leur lien, le duo cavalier-dragon devient fréquemment une <strong>found family</strong> d’escadron, et les dragons trouvent naturellement leur place dans les <strong>intrigues de cour</strong>, où celui qui les contrôle contrôle le trône. Dans Reliure, taguez vos lectures avec ce trope pour voir la part qu’il prend dans vos lectures de fantasy.</p>",
+      "faq": [
+        {
+          "q": "Quels sont les meilleurs livres de dragons ?",
+          "a": "Pour les classiques, Le Hobbit, Le Vol du dragon et Le Trône de fer. Parmi les plus récents, Le Prieuré de l’Oranger et Fourth Wing sont parmi les plus recommandés."
+        },
+        {
+          "q": "Qu’est-ce qu’un livre de dragonnier ?",
+          "a": "C’est un récit de fantasy où des humains chevauchent des dragons et se lient à eux, souvent par télépathie ou magie. Le lien entre cavalier et dragon est une relation centrale du livre."
+        },
+        {
+          "q": "Existe-t-il des livres de dragons pour adultes ?",
+          "a": "Oui. Les Dragons de Sa Majesté, Le Prieuré de l’Oranger, Le Trône de fer et Fourth Wing s’adressent aux adultes, tandis qu’Eragon, Seraphina et Le Hobbit conviennent aussi aux plus jeunes."
+        },
+        {
+          "q": "La romantasy avec des dragons est-elle toujours spicy ?",
+          "a": "Non. Certains titres, comme Fourth Wing, contiennent des scènes explicites, mais beaucoup de livres de dragons n’ont que peu ou pas de romance. Vérifiez le niveau de spice de chaque livre."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros de dragones: los 8 mejores y qué es el tropo",
+      "description": "Qué abarca el tropo de los dragones en la fantasía, del monstruo que guarda su tesoro al jinete de dragón, y 8 libros, de El hobbit a Alas de sangre.",
+      "h1": "Dragones: qué significa el tropo y los mejores libros",
+      "lede": "Los libros de dragones son historias de fantasía en las que los dragones son centrales en la trama: monstruos a los que vencer, inteligencias milenarias, armas de guerra o compañeros unidos a un jinete. Hoy el tropo se refiere sobre todo al jinete de dragón: un humano y un dragón unidos de por vida.",
+      "meaning": "<p>Los dragones de ficción se reparten en unos pocos tipos. El monstruo de los mitos, Smaug y sus antepasados, que custodia su oro a la espera de que alguien lo mate. El dragón sabio, a menudo antiquísimo, que habla, conspira y a veces gobierna. Y el dragón vinculado, unido a su jinete por telepatía, magia o elección, que convierte la historia en una de compañerismo, confianza y peligro compartido. El romantasy reciente añade academias de jinetes, dragones que eligen a su jinete y dragones con opiniones muy claras sobre su vida amorosa.</p><p>Las raíces se remontan a <em>Beowulf</em>, san Jorge y Fáfnir, pero la fantasía moderna de dragones empieza de verdad con el Smaug de Tolkien y el Pern de Anne McCaffrey, que inventó buena parte del vínculo entre jinete y dragón que luego popularizaron <em>Eragon</em> y <em>Alas de sangre</em>. Gustan por la escala y el asombro, y por el vínculo: una criatura mucho más poderosa que tú que, aun así, te elige.</p>",
+      "tips": "<p>Busca sinopsis que mencionen jinetes, huevos, eclosiones, vínculos, combates aéreos o cuerpos de dragones, y fíjate en el nombre de la saga, porque los libros de dragones suelen venir en series largas. Los jinetes de dragón suelen ser <strong>elegidos/as</strong> marcados por su vínculo, la pareja jinete-dragón a menudo crece hasta formar una <strong>found family</strong> de escuadrón, y los dragones encajan de forma natural en las <strong>intrigas palaciegas</strong>, donde quien los controla controla el trono. En Reliure, etiqueta tus lecturas con este tropo para ver cuánto pesa en tus lecturas de fantasía.</p>",
+      "faq": [
+        {
+          "q": "¿Cuáles son los mejores libros de dragones?",
+          "a": "Entre los clásicos, El hobbit, El vuelo del dragón y Juego de tronos. Entre los más recientes, El priorato del naranjo y Alas de sangre están entre los más recomendados."
+        },
+        {
+          "q": "¿Qué es un libro de jinetes de dragón?",
+          "a": "Es una historia de fantasía en la que los humanos montan dragones y suelen vincularse con ellos, a menudo por telepatía o magia. El vínculo entre jinete y dragón es una relación central del libro."
+        },
+        {
+          "q": "¿Hay libros de dragones para adultos?",
+          "a": "Sí. El dragón de Su Majestad, El priorato del naranjo, Juego de tronos y Alas de sangre están escritos para adultos, mientras que Eragon, Seraphina y El hobbit también funcionan para lectores más jóvenes."
+        },
+        {
+          "q": "¿El romantasy con dragones siempre es spicy?",
+          "a": "No. Algunos títulos, como Alas de sangre, incluyen escenas explícitas, pero muchos libros de dragones tienen poco o ningún romance. Mira el nivel de spice de cada libro."
+        }
+      ]
+    }
+  }
+}

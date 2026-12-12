@@ -1,0 +1,189 @@
+{
+  "slug": "twilight",
+  "author": "Stephenie Meyer",
+  "group": "young-adult",
+  "status": "complete",
+  "source": {
+    "url": "https://stepheniemeyer.com/the-twilight-saga/",
+    "label": {
+      "en": "Stephenie Meyer’s website",
+      "fr": "Site de Stephenie Meyer",
+      "es": "Web de Stephenie Meyer"
+    }
+  },
+  "name": {
+    "en": "The Twilight Saga",
+    "fr": "Twilight",
+    "es": "Saga Crepúsculo"
+  },
+  "short": null,
+  "tropes": [
+    "love-triangle",
+    "small-town-secrets",
+    "slow-burn"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "Twilight",
+        "fr": "Fascination",
+        "es": "Crepúsculo"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2006,
+      "kind": "novel",
+      "title": {
+        "en": "New Moon",
+        "fr": "Tentation",
+        "es": "Luna nueva"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2007,
+      "kind": "novel",
+      "title": {
+        "en": "Eclipse",
+        "fr": "Hésitation",
+        "es": "Eclipse"
+      }
+    },
+    {
+      "number": "3.5",
+      "year": 2010,
+      "kind": "novella",
+      "title": {
+        "en": "The Short Second Life of Bree Tanner",
+        "fr": "L’Appel du sang",
+        "es": "La segunda vida de Bree Tanner"
+      },
+      "note": {
+        "en": "Read after Eclipse: it tells a side of that book’s events.",
+        "fr": "À lire après Hésitation : elle raconte une autre facette des mêmes événements.",
+        "es": "Léela después de Eclipse: cuenta otra cara de los mismos hechos."
+      }
+    },
+    {
+      "number": "4",
+      "year": 2008,
+      "kind": "novel",
+      "title": {
+        "en": "Breaking Dawn",
+        "fr": "Révélation",
+        "es": "Amanecer"
+      }
+    },
+    {
+      "number": "",
+      "year": 2020,
+      "kind": "companion",
+      "title": {
+        "en": "Midnight Sun",
+        "fr": "Midnight Sun",
+        "es": "Sol de medianoche"
+      },
+      "note": {
+        "en": "Twilight retold by Edward; best read after the four novels.",
+        "fr": "Fascination racontée par Edward ; à lire après les quatre romans.",
+        "es": "Crepúsculo contado por Edward; mejor después de las cuatro novelas."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Twilight Reading Order: All Books in Order",
+      "description": "The Twilight Saga in order: 4 novels from Twilight (2005) to Breaking Dawn (2008), plus where Bree Tanner (2010) and Midnight Sun (2020) fit.",
+      "h1": "Twilight reading order",
+      "lede": "The Twilight Saga is four novels, Twilight, New Moon, Eclipse and Breaking Dawn (2005–2008), plus the novella The Short Second Life of Bree Tanner and Midnight Sun, Twilight retold by Edward. Start with Twilight and keep Midnight Sun for after Breaking Dawn.",
+      "about": "<p>Seventeen-year-old Bella Swan leaves sunny Phoenix to live with her father in Forks, a small, rainy town in Washington State. At her new high school she is drawn to Edward Cullen, a pale, distant classmate from a strange family, and slowly discovers that he is a vampire.</p><p>Stephenie Meyer published the four novels with Little, Brown between 2005 and 2008. They are young adult paranormal romance, narrated by Bella (with one section of <em>Breaking Dawn</em> told by Jacob Black), and were adapted into five films from 2008 to 2012.</p>",
+      "advice": "<p><em>The Short Second Life of Bree Tanner</em> (2010) is a novella about a newborn vampire who appears in <em>Eclipse</em>; read it after <em>Eclipse</em> and before <em>Breaking Dawn</em>, or after the saga. <em>Midnight Sun</em> (2020) retells the events of <em>Twilight</em> from Edward’s point of view. Chronologically it sits alongside book 1, but it reveals what Edward knows and thinks, so it is best read once you have finished the four novels.</p><p>The tenth-anniversary edition of <em>Twilight</em> also includes <em>Life and Death</em> (2015), a reimagining with the genders of the main characters swapped; it is optional. Meyer has said she has ideas for more Twilight books, but none had been announced as of December 2026.</p>",
+      "faq": [
+        {
+          "q": "How many Twilight books are there?",
+          "a": "There are four Twilight novels: Twilight, New Moon, Eclipse and Breaking Dawn. Add the novella The Short Second Life of Bree Tanner and Midnight Sun, which retells Twilight from Edward’s point of view."
+        },
+        {
+          "q": "Should I read Midnight Sun first?",
+          "a": "No. Midnight Sun covers the same story as Twilight from Edward’s side, so read Twilight first, and ideally all four novels before it."
+        },
+        {
+          "q": "When should I read The Short Second Life of Bree Tanner?",
+          "a": "After Eclipse, where Bree appears. You can read it before Breaking Dawn or after the whole saga."
+        },
+        {
+          "q": "Is Twilight spicy?",
+          "a": "No. Twilight is young adult romance with a lot of longing and kissing but no explicit scenes; even in Breaking Dawn, the intimate moments happen off the page."
+        },
+        {
+          "q": "Is the Twilight Saga finished?",
+          "a": "Yes. The four novels tell a complete story. Stephenie Meyer has mentioned ideas for more books, but no new title or date has been announced."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Twilight : tous les tomes dans l’ordre",
+      "description": "La saga Twilight dans l’ordre : 4 romans, de Fascination (2005) à Révélation (2008), et la place de L’Appel du sang (2010) et de Midnight Sun (2020).",
+      "h1": "Ordre de lecture de Twilight",
+      "lede": "La saga Twilight compte quatre romans, Fascination, Tentation, Hésitation et Révélation (2005-2008), plus la novella L’Appel du sang et Midnight Sun, Fascination racontée par Edward. Commencez par Fascination et gardez Midnight Sun pour après Révélation.",
+      "about": "<p>Bella Swan, dix-sept ans, quitte l’Arizona ensoleillé pour vivre chez son père à Forks, une petite ville pluvieuse de l’État de Washington. Au lycée, elle est attirée par Edward Cullen, un camarade pâle et distant issu d’une famille étrange, et découvre peu à peu qu’il est un vampire.</p><p>Stephenie Meyer publie les quatre romans entre 2005 et 2008 ; en français, ils paraissent chez Hachette. C’est de la romance paranormale young adult, racontée par Bella (une partie de <em>Révélation</em> est narrée par Jacob Black), adaptée en cinq films de 2008 à 2012.</p>",
+      "advice": "<p><em>L’Appel du sang</em> (2010), sous-titré <em>La Seconde Vie de Bree Tanner</em>, est une novella sur une jeune vampire qui apparaît dans <em>Hésitation</em> : lisez-la après <em>Hésitation</em> et avant <em>Révélation</em>, ou après la saga. <em>Midnight Sun</em> (2020) raconte les événements de <em>Fascination</em> du point de vue d’Edward. Chronologiquement, il se place à côté du tome 1, mais il révèle ce que sait et pense Edward : mieux vaut le lire une fois les quatre romans terminés.</p><p>L’édition anglaise des dix ans de <em>Twilight</em> contient aussi <em>Life and Death</em> (2015), une réécriture où le genre des personnages principaux est inversé ; elle est facultative. Stephenie Meyer a dit avoir des idées pour d’autres livres, mais aucun n’avait été annoncé en décembre 2026.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de tomes dans Twilight ?",
+          "a": "La saga compte quatre romans : Fascination, Tentation, Hésitation et Révélation. S’y ajoutent la novella L’Appel du sang et Midnight Sun, qui raconte Fascination du point de vue d’Edward."
+        },
+        {
+          "q": "Faut-il lire Midnight Sun en premier ?",
+          "a": "Non. Midnight Sun reprend l’histoire de Fascination du côté d’Edward : lisez d’abord Fascination, et idéalement les quatre romans."
+        },
+        {
+          "q": "Quand lire L’Appel du sang ?",
+          "a": "Après Hésitation, où apparaît Bree Tanner. Vous pouvez le lire avant Révélation ou à la fin de la saga."
+        },
+        {
+          "q": "Twilight est-il un livre « spicy » ?",
+          "a": "Non. C’est une romance young adult faite de désir contenu et de baisers, sans scène explicite ; même dans Révélation, les moments intimes restent hors champ."
+        },
+        {
+          "q": "La saga Twilight est-elle terminée ?",
+          "a": "Oui. Les quatre romans racontent une histoire complète. Stephenie Meyer a évoqué des idées pour d’autres livres, mais aucun titre ni aucune date n’ont été annoncés."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Crepúsculo: todos los libros en orden",
+      "description": "La saga Crepúsculo en orden: 4 novelas, de Crepúsculo (2005) a Amanecer (2008), y dónde encajan Bree Tanner (2010) y Sol de medianoche (2020).",
+      "h1": "Orden de lectura de la saga Crepúsculo",
+      "lede": "La saga Crepúsculo son cuatro novelas, Crepúsculo, Luna nueva, Eclipse y Amanecer (2005-2008), más la novela corta La segunda vida de Bree Tanner y Sol de medianoche, Crepúsculo contado por Edward. Empieza por Crepúsculo y deja Sol de medianoche para después de Amanecer.",
+      "about": "<p>Bella Swan, de diecisiete años, deja la soleada Phoenix para vivir con su padre en Forks, un pueblo pequeño y lluvioso del estado de Washington. En el instituto se siente atraída por Edward Cullen, un compañero pálido y distante de una familia extraña, y poco a poco descubre que es un vampiro.</p><p>Stephenie Meyer publicó las cuatro novelas entre 2005 y 2008; en español las edita Alfaguara. Es romance paranormal juvenil narrado por Bella (una parte de <em>Amanecer</em> la cuenta Jacob Black), y se adaptó en cinco películas entre 2008 y 2012.</p>",
+      "advice": "<p><em>La segunda vida de Bree Tanner</em> (2010) es una novela corta sobre una vampira neófita que aparece en <em>Eclipse</em>: léela después de <em>Eclipse</em> y antes de <em>Amanecer</em>, o al terminar la saga. <em>Sol de medianoche</em> (2020) vuelve a contar <em>Crepúsculo</em> desde el punto de vista de Edward. Cronológicamente va junto al libro 1, pero revela lo que Edward sabe y piensa, así que es mejor leerlo después de las cuatro novelas.</p><p>La edición en inglés del décimo aniversario de <em>Twilight</em> incluye también <em>Life and Death</em> (2015), una reescritura con el género de los protagonistas invertido; es opcional. Meyer ha dicho que tiene ideas para más libros de la saga, pero en diciembre de 2026 no se había anunciado ninguno.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene la saga Crepúsculo?",
+          "a": "Cuatro novelas: Crepúsculo, Luna nueva, Eclipse y Amanecer. A ellas se suman la novela corta La segunda vida de Bree Tanner y Sol de medianoche, que cuenta Crepúsculo desde el punto de vista de Edward."
+        },
+        {
+          "q": "¿Hay que leer Sol de medianoche primero?",
+          "a": "No. Sol de medianoche cuenta la misma historia que Crepúsculo desde el lado de Edward, así que lee antes Crepúsculo y, mejor aún, las cuatro novelas."
+        },
+        {
+          "q": "¿Cuándo leer La segunda vida de Bree Tanner?",
+          "a": "Después de Eclipse, donde aparece Bree. Puedes leerla antes de Amanecer o al final de la saga."
+        },
+        {
+          "q": "¿Crepúsculo tiene escenas picantes?",
+          "a": "No. Es romance juvenil con mucha tensión y besos, pero sin escenas explícitas; incluso en Amanecer, los momentos íntimos quedan fuera de página."
+        },
+        {
+          "q": "¿Está terminada la saga Crepúsculo?",
+          "a": "Sí. Las cuatro novelas cuentan una historia completa. Stephenie Meyer ha hablado de ideas para más libros, pero no se ha anunciado ningún título ni fecha."
+        }
+      ]
+    }
+  }
+}

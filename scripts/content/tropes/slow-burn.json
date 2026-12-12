@@ -1,0 +1,216 @@
+{
+  "id": "slow-burn",
+  "genre": "romance",
+  "name": {
+    "en": "Slow burn",
+    "fr": "Slow burn",
+    "es": "Slow burn"
+  },
+  "related": [
+    "enemies-to-lovers",
+    "friends-to-lovers",
+    "forced-proximity"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "Six of Crows",
+        "fr": "Six of Crows",
+        "es": "Seis de cuervos"
+      },
+      "author": "Leigh Bardugo",
+      "year": 2015,
+      "audience": "ya",
+      "why": {
+        "en": "Behind an impossible heist, Kaz and Inej’s bond builds through glances and unfinished sentences rather than declarations.",
+        "fr": "Derrière un casse impossible, le lien entre Kaz et Inej se construit à coups de regards et de phrases inachevées plutôt que de déclarations.",
+        "es": "Detrás de un golpe imposible, el vínculo entre Kaz e Inej se construye con miradas y frases a medias, no con declaraciones."
+      }
+    },
+    {
+      "title": {
+        "en": "The Priory of the Orange Tree",
+        "fr": "Le Prieuré de l’Oranger",
+        "es": "El priorato del naranjo"
+      },
+      "author": "Samantha Shannon",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "In a world threatened by dragons, a sworn protector and the queen she guards in secret grow close over hundreds of pages of court politics.",
+        "fr": "Dans un monde menacé par les dragons, une protectrice secrète et la reine qu’elle veille se rapprochent au fil de centaines de pages d’intrigues de cour.",
+        "es": "En un mundo amenazado por dragones, una protectora secreta y la reina a la que custodia se acercan a lo largo de cientos de páginas de intrigas de corte."
+      }
+    },
+    {
+      "title": {
+        "en": "The Raven Boys",
+        "fr": "Le Cycle du corbeau, tome 1 : La Prophétie de Glendower",
+        "es": "The Raven Boys: La profecía del cuervo"
+      },
+      "author": "Maggie Stiefvater",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "Blue has been told that if she kisses her true love he will die, which makes every slow step towards one of the raven boys fraught.",
+        "fr": "On a prédit à Blue que si elle embrasse son grand amour, il mourra, ce qui rend chaque pas vers l’un des garçons du corbeau lourd de sens.",
+        "es": "A Blue le han dicho que si besa a su amor verdadero, él morirá, así que cada paso lento hacia uno de los chicos del cuervo pesa."
+      }
+    },
+    {
+      "title": {
+        "en": "The Night Circus",
+        "fr": "Le Cirque des rêves",
+        "es": "El circo de la noche"
+      },
+      "author": "Erin Morgenstern",
+      "year": 2011,
+      "audience": "adult",
+      "why": {
+        "en": "Two young magicians bound to a duel they don’t understand fall for each other through the circus tents they create, years before they truly meet.",
+        "fr": "Deux jeunes magiciens liés par un duel qu’ils ne comprennent pas tombent amoureux à travers les chapiteaux qu’ils créent, des années avant de vraiment se rencontrer.",
+        "es": "Dos jóvenes magos atados a un duelo que no entienden se enamoran a través de las carpas que crean, años antes de conocerse de verdad."
+      }
+    },
+    {
+      "title": {
+        "en": "The Bear and the Nightingale",
+        "fr": "L’Ours et le Rossignol",
+        "es": "El oso y el ruiseñor"
+      },
+      "author": "Katherine Arden",
+      "year": 2017,
+      "audience": "adult",
+      "why": {
+        "en": "In medieval Russia, Vasya’s connection with the frost-demon Morozko unfolds so gradually that it spans the whole trilogy.",
+        "fr": "Dans la Russie médiévale, le lien entre Vassia et Morozko, le démon du gel, se tisse si lentement qu’il s’étend sur toute la trilogie.",
+        "es": "En la Rusia medieval, el vínculo entre Vasia y Morozko, el demonio del hielo, avanza tan despacio que abarca toda la trilogía."
+      }
+    },
+    {
+      "title": {
+        "en": "A Deadly Education",
+        "fr": "Éducation meurtrière",
+        "es": "Una educación mortal"
+      },
+      "author": "Naomi Novik",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "At a school for magic that tries to kill its students, prickly El resents Orion for repeatedly saving her life, and that resentment takes its time to change.",
+        "fr": "Dans une école de magie qui cherche à tuer ses élèves, la revêche El en veut à Orion de lui sauver sans cesse la vie, et cette rancune met longtemps à changer.",
+        "es": "En una escuela de magia que intenta matar a sus alumnos, la arisca El le guarda rencor a Orion por salvarle la vida una y otra vez, y ese rencor tarda en cambiar."
+      }
+    },
+    {
+      "title": {
+        "en": "Emily Wilde’s Encyclopaedia of Faeries",
+        "fr": "L’Encyclopédie féerique d’Emily Wilde",
+        "es": "La enciclopedia de hadas de Emily Wilde"
+      },
+      "author": "Heather Fawcett",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "A scholar doing fieldwork on faeries in a remote village is joined by her charming academic rival, and their partnership warms one diary entry at a time.",
+        "fr": "Une universitaire qui étudie les fées dans un village isolé voit débarquer son charmant rival, et leur collaboration se réchauffe une page de journal à la fois.",
+        "es": "Una erudita que estudia a las hadas en una aldea remota recibe la visita de su encantador rival académico, y su colaboración se templa entrada a entrada de su diario."
+      }
+    },
+    {
+      "title": {
+        "en": "One Day",
+        "fr": "Un jour",
+        "es": "Siempre el mismo día"
+      },
+      "author": "David Nicholls",
+      "year": 2009,
+      "audience": "adult",
+      "why": {
+        "en": "Revisiting Emma and Dexter on the same date each year, the novel lets their feelings build across twenty years.",
+        "fr": "En retrouvant Emma et Dexter à la même date chaque année, le roman laisse leurs sentiments mûrir sur vingt ans.",
+        "es": "Al volver a Emma y Dexter el mismo día de cada año, la novela deja que sus sentimientos crezcan a lo largo de veinte años."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Slow Burn Books: 8 Best Slow Burn Romances and Meaning",
+      "description": "What slow burn means in romance, how it differs from instalove, and 8 of the best slow burn books, from Six of Crows to The Night Circus.",
+      "h1": "Slow burn: what it means and the best books",
+      "lede": "A slow burn is a romance that takes most of the book, or a whole series, to develop: the attraction is there early, but the couple only gets together after a long build-up.",
+      "meaning": "<p>The <strong>slow burn</strong> is about pacing rather than setup. The tension builds through small moments (a look held too long, a hand almost touched, a sentence left unfinished) and each step forward is earned. In romantasy, the slow burn often stretches across several volumes; in contemporary romance, it usually fills a single book where the first kiss arrives in the last third. Its opposite is <em>instalove</em>, where the characters fall for each other almost at once.</p><p>Classic novels were slow burns by default: <em>Pride and Prejudice</em> and <em>Jane Eyre</em> make the reader wait. Fans love the trope for its anticipation. When the payoff finally comes, it lands harder because the reader has watched every brick of trust being laid.</p>",
+      "tips": "<p>Fantasy and dark academia are full of slow burns because the plot gives the romance room to simmer in the background. The slow burn pairs especially well with <strong>enemies to lovers</strong>, where hostility needs time to turn, with <strong>friends to lovers</strong>, where the friendship has to be risked, and with <strong>forced proximity</strong>, which keeps the tension in the same room. Tagging the books you read helps you track which slow burns were worth the wait.</p>",
+      "faq": [
+        {
+          "q": "What does slow burn mean in books?",
+          "a": "It means the romance develops gradually over a long stretch of the story, with the couple getting together late in the book or in a later volume. The emphasis is on tension and build-up rather than early payoff."
+        },
+        {
+          "q": "What is the difference between slow burn and instalove?",
+          "a": "Instalove is immediate attraction that turns into love within a few chapters. A slow burn delays that moment and makes the relationship grow through many small steps."
+        },
+        {
+          "q": "Are slow burn books spicy?",
+          "a": "Not necessarily. Many slow burns, like Six of Crows or The Night Circus, are mild, while others end with a steamy payoff. Slow burn describes the pace, not the heat."
+        },
+        {
+          "q": "How slow is a slow burn?",
+          "a": "In a standalone, the first kiss often comes past the halfway point or in the final act. In a fantasy series, the romance can take two or three books to resolve."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres slow burn : les 8 meilleures romances et définition",
+      "description": "Ce que veut dire slow burn en romance, la différence avec l’instalove et 8 des meilleurs livres slow burn, de Six of Crows au Cirque des rêves.",
+      "h1": "Slow burn : définition et meilleurs livres",
+      "lede": "Le slow burn (« combustion lente ») désigne une romance qui met presque tout le livre, voire toute une saga, à se concrétiser : l’attirance est là tôt, mais le couple ne se forme qu’après une longue montée en tension.",
+      "meaning": "<p>Le <strong>slow burn</strong> est une question de rythme plutôt que de situation. La tension monte par petites touches (un regard qui dure trop, une main qui frôle l’autre, une phrase laissée en suspens) et chaque avancée se mérite. En romantasy, le slow burn s’étire souvent sur plusieurs tomes ; en romance contemporaine, il occupe en général un seul livre où le premier baiser arrive dans le dernier tiers. Son contraire est l’<em>instalove</em>, le coup de foudre quasi immédiat.</p><p>Les classiques étaient des slow burn par nature : <em>Orgueil et Préjugés</em> et <em>Jane Eyre</em> font patienter le lecteur. On aime ce trope pour l’attente qu’il crée. Quand le dénouement arrive enfin, il frappe plus fort, parce qu’on a vu se poser chaque pierre de la confiance.</p>",
+      "tips": "<p>La fantasy et la dark academia regorgent de slow burn, car l’intrigue laisse la romance mijoter en arrière-plan. Le slow burn se marie particulièrement bien avec l’<strong>enemies to lovers</strong>, où l’hostilité a besoin de temps pour se transformer, avec le <strong>friends to lovers</strong>, où il faut oser risquer l’amitié, et avec la <strong>forced proximity</strong>, qui garde la tension dans la même pièce. Étiqueter vos lectures vous aide à repérer les slow burn qui valaient vraiment l’attente.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire slow burn en littérature ?",
+          "a": "Le terme désigne une romance qui se construit lentement sur une grande partie du récit, le couple ne se formant que tard dans le livre ou dans un tome suivant. L’accent est mis sur la tension et l’attente."
+        },
+        {
+          "q": "Quelle différence entre slow burn et instalove ?",
+          "a": "L’instalove est une attirance immédiate qui devient de l’amour en quelques chapitres. Le slow burn retarde ce moment et fait grandir la relation par une succession de petits pas."
+        },
+        {
+          "q": "Les livres slow burn sont-ils épicés ?",
+          "a": "Pas forcément. Beaucoup de slow burn, comme Six of Crows ou Le Cirque des rêves, restent sages, d’autres se terminent sur des scènes plus chaudes. Le slow burn décrit le rythme, pas le niveau de spice."
+        },
+        {
+          "q": "Combien de temps dure un slow burn ?",
+          "a": "Dans un one-shot, le premier baiser arrive souvent après la moitié du livre ou dans le dernier acte. Dans une saga de fantasy, la romance peut mettre deux ou trois tomes à se dénouer."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros slow burn: las 8 mejores novelas y significado",
+      "description": "Qué significa slow burn en la novela romántica, en qué se diferencia del instalove y 8 de los mejores libros, de Seis de cuervos a El circo de la noche.",
+      "h1": "Slow burn: qué significa y los mejores libros",
+      "lede": "Un slow burn («combustión lenta») es una historia de amor que tarda casi todo el libro, o toda una saga, en concretarse: la atracción aparece pronto, pero la pareja solo se forma tras una larga acumulación de tensión.",
+      "meaning": "<p>El <strong>slow burn</strong> tiene que ver con el ritmo más que con la situación de partida. La tensión crece a base de pequeños momentos (una mirada que dura demasiado, una mano que casi roza la otra, una frase que se queda a medias) y cada avance hay que ganárselo. En la romantasy, el slow burn suele ocupar varios tomos; en la romántica contemporánea, llena un solo libro en el que el primer beso llega en el último tercio. Su opuesto es el <em>instalove</em>, el flechazo casi inmediato.</p><p>Los clásicos eran slow burn por naturaleza: <em>Orgullo y prejuicio</em> y <em>Jane Eyre</em> hacen esperar al lector. Gusta por la expectación que crea. Cuando por fin llega el desenlace, pega más fuerte, porque has visto colocar cada ladrillo de la confianza.</p>",
+      "tips": "<p>La fantasía y la dark academia están llenas de slow burn, porque la trama deja que el romance se cueza a fuego lento en segundo plano. El slow burn combina especialmente bien con el <strong>enemies to lovers</strong>, donde la hostilidad necesita tiempo para cambiar; con el <strong>friends to lovers</strong>, donde hay que arriesgar la amistad; y con la <strong>forced proximity</strong>, que mantiene la tensión en la misma habitación. Etiquetar tus lecturas te ayuda a recordar qué slow burn merecieron la espera.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa slow burn en los libros?",
+          "a": "Significa que la historia de amor avanza poco a poco durante buena parte del relato, y la pareja se forma tarde en el libro o en un tomo posterior. Lo importante es la tensión y la espera."
+        },
+        {
+          "q": "¿Qué diferencia hay entre slow burn e instalove?",
+          "a": "El instalove es una atracción inmediata que se convierte en amor en pocos capítulos. El slow burn retrasa ese momento y hace crecer la relación a base de muchos pasos pequeños."
+        },
+        {
+          "q": "¿Los libros slow burn son picantes?",
+          "a": "No necesariamente. Muchos slow burn, como Seis de cuervos o El circo de la noche, son suaves, y otros terminan con escenas más subidas de tono. El slow burn describe el ritmo, no el picante."
+        },
+        {
+          "q": "¿Cuánto tarda un slow burn?",
+          "a": "En un autoconclusivo, el primer beso suele llegar pasada la mitad o en el último acto. En una saga de fantasía, el romance puede tardar dos o tres libros en resolverse."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "second-chance",
+  "genre": "romance",
+  "name": {
+    "en": "Second chance",
+    "fr": "Seconde chance",
+    "es": "Segunda oportunidad"
+  },
+  "related": [
+    "friends-to-lovers",
+    "slow-burn",
+    "forced-proximity"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "Persuasion",
+        "fr": "Persuasion",
+        "es": "Persuasión"
+      },
+      "author": "Jane Austen",
+      "year": 1817,
+      "audience": "adult",
+      "why": {
+        "en": "Eight years after Anne Elliot was talked out of marrying him, Captain Wentworth comes back rich, single and still hurt.",
+        "fr": "Huit ans après qu’on a convaincu Anne Elliot de renoncer à lui, le capitaine Wentworth revient, riche, libre et toujours blessé.",
+        "es": "Ocho años después de que convencieran a Anne Elliot de rechazarlo, el capitán Wentworth vuelve rico, soltero y todavía dolido."
+      }
+    },
+    {
+      "title": {
+        "en": "The Notebook",
+        "fr": "Les Pages de notre amour",
+        "es": "El cuaderno de Noah"
+      },
+      "author": "Nicholas Sparks",
+      "year": 1996,
+      "audience": "adult",
+      "why": {
+        "en": "Noah and Allie, separated after one summer as teenagers, meet again years later when she is engaged to another man.",
+        "fr": "Séparés après un été d’adolescence, Noah et Allie se retrouvent des années plus tard, alors qu’elle est fiancée à un autre.",
+        "es": "Separados tras un verano de adolescencia, Noah y Allie se reencuentran años después, cuando ella está prometida con otro."
+      }
+    },
+    {
+      "title": {
+        "en": "It Ends with Us",
+        "fr": "Jamais plus",
+        "es": "Romper el círculo"
+      },
+      "author": "Colleen Hoover",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Atlas, Lily’s first love from her teenage years, walks back into her life in Boston just as her new relationship grows complicated.",
+        "fr": "Atlas, le premier amour de Lily, réapparaît à Boston au moment où sa nouvelle relation se complique.",
+        "es": "Atlas, el primer amor de Lily, reaparece en Boston justo cuando su nueva relación se complica."
+      }
+    },
+    {
+      "title": {
+        "en": "Love and Other Words",
+        "fr": "Love and Other Words",
+        "es": "Amor y otras palabras"
+      },
+      "author": "Christina Lauren",
+      "year": 2018,
+      "audience": "adult",
+      "why": {
+        "en": "Chapters alternate between Macy and Elliot’s teenage weekends in a shared reading nook and their chance meeting eleven years later.",
+        "fr": "Les chapitres alternent entre l’adolescence de Macy et Elliot, passée à lire côte à côte, et leurs retrouvailles par hasard onze ans plus tard.",
+        "es": "Los capítulos alternan la adolescencia de Macy y Elliot, leyendo juntos en un armario, y su reencuentro por casualidad once años después."
+      }
+    },
+    {
+      "title": {
+        "en": "Seven Days in June",
+        "fr": "Sept jours de juin",
+        "es": "Seven Days in June"
+      },
+      "author": "Tia Williams",
+      "year": 2021,
+      "audience": "adult",
+      "untranslated": [
+        "es"
+      ],
+      "why": {
+        "en": "Two novelists who shared one intense week as teenagers run into each other fifteen years later in New York’s literary scene.",
+        "fr": "Deux romanciers qui ont vécu une semaine intense à dix-sept ans se recroisent quinze ans plus tard dans le milieu littéraire new-yorkais.",
+        "es": "Dos novelistas que vivieron una semana intensa a los diecisiete años se cruzan quince años después en el mundo literario de Nueva York."
+      }
+    },
+    {
+      "title": {
+        "en": "Every Summer After",
+        "fr": "Tous nos étés",
+        "es": "Todos nuestros veranos"
+      },
+      "author": "Carley Fortune",
+      "year": 2022,
+      "audience": "adult",
+      "why": {
+        "en": "Persephone returns to the lake town where she spent six summers with Sam, six years after one night ended everything.",
+        "fr": "Persephone revient au bord du lac où elle a passé six étés avec Sam, six ans après la nuit qui a tout brisé.",
+        "es": "Persephone vuelve al pueblo del lago donde pasó seis veranos con Sam, seis años después de la noche que lo rompió todo."
+      }
+    },
+    {
+      "title": {
+        "en": "Happy Place",
+        "fr": "Happy Place",
+        "es": "Un lugar feliz"
+      },
+      "author": "Emily Henry",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "Harriet and Wyn broke up months ago but have told no one, so they pretend to be a couple for their friends’ last week in Maine.",
+        "fr": "Harriet et Wyn ont rompu il y a des mois sans le dire à personne, et jouent le couple pendant la dernière semaine entre amis dans le Maine.",
+        "es": "Harriet y Wyn rompieron hace meses sin decírselo a nadie, y fingen seguir juntos durante la última semana con sus amigos en Maine."
+      }
+    },
+    {
+      "title": {
+        "en": "Nothing Like the Movies",
+        "fr": "Nothing Like the Movies",
+        "es": "Nothing Like the Movies"
+      },
+      "author": "Lynn Painter",
+      "year": 2024,
+      "audience": "ya",
+      "untranslated": [
+        "es"
+      ],
+      "why": {
+        "en": "The sequel to Better Than the Movies picks up Liz and Wes after their relationship fell apart, now at college and far from over each other.",
+        "fr": "Suite de Better Than the Movies : Liz et Wes ont rompu, mais l’université les remet sur le chemin l’un de l’autre.",
+        "es": "Secuela de Better Than the Movies: Liz y Wes han roto, pero la universidad vuelve a cruzar sus caminos."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Second Chance Romance Books: 8 Best Reads and Meaning",
+      "description": "What second chance romance means, how it differs from friends to lovers, and 8 books where exes and first loves meet again, from Austen to Emily Henry.",
+      "h1": "Second chance romance: what it means and the best books",
+      "lede": "A second chance romance brings back together two people who already loved each other and lost it: exes, a broken engagement, a first love from years ago. The question is not whether they will fall in love, but whether what split them up can be fixed.",
+      "meaning": "<p>In a second chance romance, the relationship has a past. The couple might be divorced, separated by a bad decision at nineteen, or pulled apart by family, distance or grief. The book usually moves between <em>then</em> and <em>now</em>, so you watch them fall in love and fall apart in the same story. Common variations include the hometown return, the ex who turns up at a wedding, the married couple on the brink, and the first love who reappears a decade later.</p><p>The trope is old: Jane Austen’s <em>Persuasion</em> (1817) is still the reference, with Anne Elliot and Captain Wentworth meeting again eight years after she turned him down. Readers love it because the stakes are built in. Both people know exactly what they lost, the tension comes from history rather than misunderstanding, and the payoff is about growing up: the same two people, older, choosing each other on better terms.</p>",
+      "tips": "<p>Look for blurbs that mention an ex, a first love, a broken engagement or a return home after years away, and for dual timelines marked “then” and “now”. Second chance pairs naturally with <strong>slow burn</strong>, since old hurt takes time to undo, with <strong>forced proximity</strong> (a shared lake house or a wedding they both have to attend), and with <strong>friends to lovers</strong> when the couple were best friends before it went wrong. In Reliure, tag the books you read with this trope to see how often it shows up among your favourites of the year.</p>",
+      "faq": [
+        {
+          "q": "What is a second chance romance?",
+          "a": "It is a love story between two people who were together before, or almost were, and get another shot years later. The past breakup is central to the plot, and the book is about whether they can fix what went wrong."
+        },
+        {
+          "q": "What is the difference between second chance and friends to lovers?",
+          "a": "Friends to lovers turns a friendship into a romance for the first time. In second chance, the romance already happened and ended; the couple have to deal with that history before they can try again."
+        },
+        {
+          "q": "Are second chance romances sad?",
+          "a": "They often carry more emotional weight than other romances because the characters are dealing with old pain, but in genre romance the ending is happy. The sadness is in the backstory, not the conclusion."
+        },
+        {
+          "q": "Is second chance romance always spicy?",
+          "a": "No. The trope exists at every heat level, from closed-door books like Persuasion to explicit contemporary romance. Check the spice level of each book rather than assuming from the trope."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres seconde chance : les 8 meilleurs et définition",
+      "description": "La romance seconde chance expliquée, sa différence avec le friends to lovers, et 8 livres où ex et premiers amours se retrouvent, d’Austen à Emily Henry.",
+      "h1": "Seconde chance : définition et meilleurs livres",
+      "lede": "Une romance seconde chance réunit deux personnes qui se sont déjà aimées et se sont perdues : des ex, des fiançailles rompues, un premier amour d’il y a dix ans. La question n’est pas de savoir s’ils vont tomber amoureux, mais si ce qui les a séparés peut se réparer.",
+      "meaning": "<p>Dans une romance seconde chance, le couple a un passé. Divorce, mauvaise décision à dix-neuf ans, famille, distance ou deuil : quelque chose les a séparés. Le récit alterne souvent entre <em>avant</em> et <em>maintenant</em>, si bien que vous les voyez tomber amoureux et se perdre dans le même livre. Les variantes classiques : le retour dans la ville natale, l’ex qui réapparaît à un mariage, le couple marié au bord de la rupture, le premier amour qui ressurgit dix ans plus tard.</p><p>Le trope ne date pas d’hier : <em>Persuasion</em> de Jane Austen (1817) reste la référence, avec Anne Elliot et le capitaine Wentworth qui se retrouvent huit ans après qu’elle l’a éconduit. Les lecteurs l’aiment parce que l’enjeu est déjà là. Les deux savent exactement ce qu’ils ont perdu, la tension naît de leur histoire plutôt que d’un malentendu, et le dénouement parle de maturité : les mêmes personnes, plus âgées, qui se choisissent enfin dans de meilleures conditions.</p>",
+      "tips": "<p>Repérez les résumés qui parlent d’un ex, d’un premier amour, de fiançailles rompues ou d’un retour au pays après des années, ainsi que les récits en deux temps, « avant » et « maintenant ». La seconde chance se marie bien avec le <strong>slow burn</strong>, parce qu’une vieille blessure prend du temps à guérir, avec la <strong>forced proximity</strong> (un chalet partagé, un mariage auquel les deux doivent assister), et avec le <strong>friends to lovers</strong> quand ils étaient meilleurs amis avant que tout dérape. Dans Reliure, ajoutez ce trope à vos lectures pour voir s’il fait partie de vos favoris de l’année.</p>",
+      "faq": [
+        {
+          "q": "Qu’est-ce qu’une romance seconde chance ?",
+          "a": "C’est une histoire d’amour entre deux personnes qui ont déjà été ensemble, ou presque, et qui ont une nouvelle occasion des années plus tard. La rupture passée est au cœur de l’intrigue."
+        },
+        {
+          "q": "Quelle différence entre seconde chance et friends to lovers ?",
+          "a": "Le friends to lovers transforme une amitié en romance pour la première fois. Dans la seconde chance, l’histoire d’amour a déjà eu lieu et s’est terminée : le couple doit affronter ce passé avant de réessayer."
+        },
+        {
+          "q": "Les romances seconde chance sont-elles tristes ?",
+          "a": "Elles sont souvent plus chargées en émotion, car les personnages portent une vieille douleur, mais en romance la fin est heureuse. La tristesse est dans le passé, pas dans la conclusion."
+        },
+        {
+          "q": "La seconde chance est-elle toujours spicy ?",
+          "a": "Non. Le trope existe à tous les niveaux, de la porte fermée de Persuasion à la romance contemporaine très explicite. Vérifiez le niveau de spice de chaque livre plutôt que de vous fier au trope."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros de segunda oportunidad: los 8 mejores y qué es",
+      "description": "Qué es el tropo de segunda oportunidad, cómo se distingue del friends to lovers y 8 libros donde dos ex o dos primeros amores se reencuentran.",
+      "h1": "Segunda oportunidad: qué significa y los mejores libros",
+      "lede": "Una historia de segunda oportunidad vuelve a juntar a dos personas que ya se quisieron y se perdieron: ex, un compromiso roto, un primer amor de hace diez años. La pregunta no es si se enamorarán, sino si lo que los separó tiene arreglo.",
+      "meaning": "<p>En una historia de segunda oportunidad, la pareja tiene pasado. Un divorcio, una mala decisión a los diecinueve, la familia, la distancia o un duelo los separó. El libro suele alternar entre el <em>antes</em> y el <em>ahora</em>, así que ves cómo se enamoran y cómo se rompen en la misma historia. Las variantes más comunes: la vuelta al pueblo natal, el ex que aparece en una boda, el matrimonio al borde de la ruptura y el primer amor que reaparece una década después.</p><p>El tropo viene de lejos: <em>Persuasión</em> de Jane Austen (1817) sigue siendo la referencia, con Anne Elliot y el capitán Wentworth reencontrándose ocho años después de que ella lo rechazara. Gusta tanto porque lo que está en juego ya viene dado. Los dos saben exactamente lo que perdieron, la tensión nace de su historia y no de un malentendido, y el final habla de madurar: las mismas personas, mayores, eligiéndose por fin en mejores condiciones.</p>",
+      "tips": "<p>Busca sinopsis que hablen de un ex, un primer amor, un compromiso roto o una vuelta a casa tras años fuera, y libros con dos líneas temporales, «antes» y «ahora». La segunda oportunidad combina muy bien con el <strong>slow burn</strong>, porque una herida antigua tarda en cerrarse, con la <strong>forced proximity</strong> (una casa del lago compartida, una boda a la que ambos tienen que ir) y con el <strong>friends to lovers</strong> cuando eran mejores amigos antes de que todo se torciera. En Reliure, etiqueta tus lecturas con este tropo para ver si está entre tus favoritos del año.</p>",
+      "faq": [
+        {
+          "q": "¿Qué es una historia de segunda oportunidad?",
+          "a": "Es una historia de amor entre dos personas que ya estuvieron juntas, o casi, y tienen otra ocasión años después. La ruptura del pasado es el centro de la trama."
+        },
+        {
+          "q": "¿Qué diferencia hay entre segunda oportunidad y friends to lovers?",
+          "a": "El friends to lovers convierte una amistad en romance por primera vez. En la segunda oportunidad, el romance ya ocurrió y terminó: la pareja tiene que enfrentarse a ese pasado antes de volver a intentarlo."
+        },
+        {
+          "q": "¿Son tristes las historias de segunda oportunidad?",
+          "a": "Suelen tener más carga emocional porque los personajes arrastran un dolor antiguo, pero en la novela romántica el final es feliz. La tristeza está en el pasado, no en el desenlace."
+        },
+        {
+          "q": "¿La segunda oportunidad siempre es spicy?",
+          "a": "No. El tropo existe en todos los niveles, desde la puerta cerrada de Persuasión hasta la romántica contemporánea más explícita. Mira el nivel de spice de cada libro en vez de deducirlo del tropo."
+        }
+      ]
+    }
+  }
+}

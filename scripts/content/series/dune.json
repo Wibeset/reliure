@@ -1,0 +1,194 @@
+{
+  "slug": "dune",
+  "author": "Frank Herbert",
+  "group": "classics",
+  "status": "complete",
+  "source": {
+    "url": "https://dunenovels.com/original-dune-series/",
+    "label": {
+      "en": "Official Dune novels website",
+      "fr": "Site officiel des romans Dune",
+      "es": "Web oficial de las novelas de Dune"
+    }
+  },
+  "name": {
+    "en": "Dune",
+    "fr": "Le Cycle de Dune",
+    "es": "Las crónicas de Dune"
+  },
+  "short": null,
+  "tropes": [
+    "chosen-one",
+    "court-intrigue",
+    "morally-grey"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1965,
+      "kind": "novel",
+      "title": {
+        "en": "Dune",
+        "fr": "Dune",
+        "es": "Dune"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1969,
+      "kind": "novel",
+      "title": {
+        "en": "Dune Messiah",
+        "fr": "Le Messie de Dune",
+        "es": "El mesías de Dune"
+      },
+      "note": {
+        "en": "Short and essential: it reframes the ending of Dune.",
+        "fr": "Court mais essentiel : il éclaire autrement la fin de Dune.",
+        "es": "Breve pero esencial: replantea el final de Dune."
+      }
+    },
+    {
+      "number": "3",
+      "year": 1976,
+      "kind": "novel",
+      "title": {
+        "en": "Children of Dune",
+        "fr": "Les Enfants de Dune",
+        "es": "Hijos de Dune"
+      }
+    },
+    {
+      "number": "4",
+      "year": 1981,
+      "kind": "novel",
+      "title": {
+        "en": "God Emperor of Dune",
+        "fr": "L’Empereur-Dieu de Dune",
+        "es": "Dios emperador de Dune"
+      },
+      "note": {
+        "en": "Jumps about 3,500 years ahead.",
+        "fr": "Fait un bond d’environ 3 500 ans.",
+        "es": "Da un salto de unos 3.500 años."
+      }
+    },
+    {
+      "number": "5",
+      "year": 1984,
+      "kind": "novel",
+      "title": {
+        "en": "Heretics of Dune",
+        "fr": "Les Hérétiques de Dune",
+        "es": "Herejes de Dune"
+      }
+    },
+    {
+      "number": "6",
+      "year": 1985,
+      "kind": "novel",
+      "title": {
+        "en": "Chapterhouse: Dune",
+        "fr": "La Maison des mères",
+        "es": "Casa capitular"
+      },
+      "note": {
+        "en": "Frank Herbert’s last Dune novel; it ends on an open question.",
+        "fr": "Le dernier Dune de Frank Herbert ; il se termine sur une question ouverte.",
+        "es": "La última novela de Dune de Frank Herbert; termina de forma abierta."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Dune Books in Order: Frank Herbert’s 6 Novels",
+      "description": "Dune reading order: Frank Herbert’s 6 novels in order, from Dune (1965) to Chapterhouse: Dune (1985), and how the later Brian Herbert books fit in.",
+      "h1": "Dune reading order",
+      "lede": "Frank Herbert wrote six Dune novels, read in publication order: start with Dune (1965), continue with Dune Messiah and Children of Dune, and finish with Chapterhouse: Dune (1985). Many readers stop after the first three, which form a complete arc.",
+      "about": "<p>Frank Herbert’s <em>Dune</em> is a landmark of science fiction, often read alongside epic fantasy for its feudal politics and prophecy. Young Paul Atreides moves with his family to Arrakis, a desert planet and the only source of the spice melange, the most valuable substance in the universe. His noble house has been handed the planet by the emperor, and the rival Harkonnens want it back. The novel mixes court intrigue, ecology, religion and war, and is written for adults.</p><p>The six novels came out between 1965 and 1985. The first three follow Paul and his family; the last three move thousands of years into the future. Denis Villeneuve adapted the first novel as two films, <em>Dune</em> (2021) and <em>Dune: Part Two</em> (2024), and <em>Dune: Part Three</em>, based on <em>Dune Messiah</em>, is set for release in December 2026.</p>",
+      "advice": "<p>Read the six books in publication order; Herbert’s timeline runs straight from one to the next. <em>Dune Messiah</em> is short but important: it reframes Paul’s story and should not be skipped. <em>Children of Dune</em> completes that first arc. <em>God Emperor of Dune</em> jumps about 3,500 years ahead and is more philosophical, and <em>Heretics of Dune</em> and <em>Chapterhouse: Dune</em> move further still. Herbert died in 1986, before writing a seventh novel, so the original series ends on an open question.</p><p>From 1999, his son Brian Herbert and Kevin J. Anderson published many more Dune books: prequels set before the original series and two sequels, <em>Hunters of Dune</em> (2006) and <em>Sandworms of Dune</em> (2007), which they say draw on Frank Herbert’s notes for a seventh book. They are optional, written in a different style, and best read only after the six original novels.</p>",
+      "faq": [
+        {
+          "q": "How many Dune books did Frank Herbert write?",
+          "a": "Six: Dune, Dune Messiah, Children of Dune, God Emperor of Dune, Heretics of Dune and Chapterhouse: Dune, published between 1965 and 1985."
+        },
+        {
+          "q": "Can I stop after the first Dune book?",
+          "a": "Dune stands on its own, but Dune Messiah shows how Herbert meant Paul’s story to be read. Many readers continue at least through Children of Dune."
+        },
+        {
+          "q": "Do I need to read the Brian Herbert and Kevin J. Anderson books?",
+          "a": "No. They are later additions by other authors; read them only if you want more after the six original novels."
+        },
+        {
+          "q": "Is Dune finished?",
+          "a": "Frank Herbert’s series ends with Chapterhouse: Dune (1985) on an open note, since he died before writing a seventh book. Hunters of Dune and Sandworms of Dune offer one continuation."
+        },
+        {
+          "q": "Which book is Dune: Part Three based on?",
+          "a": "On Dune Messiah, the second novel. Dune and Dune: Part Two together adapt the first book."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture de Dune : les 6 romans de Frank Herbert",
+      "description": "Ordre de lecture de Dune : les 6 romans de Frank Herbert, de Dune (1965) à La Maison des mères (1985), et les suites de Brian Herbert.",
+      "h1": "Ordre de lecture du Cycle de Dune",
+      "lede": "Frank Herbert a écrit six romans de Dune, à lire dans l’ordre de parution : commencez par Dune (1965), continuez avec Le Messie de Dune et Les Enfants de Dune, et terminez par La Maison des mères (1985). Beaucoup de lecteurs s’arrêtent après les trois premiers, qui forment un arc complet.",
+      "about": "<p><em>Dune</em> de Frank Herbert est un monument de la science-fiction, souvent lu aux côtés de la fantasy épique pour sa politique féodale et ses prophéties. Le jeune Paul Atréides s’installe avec sa famille sur Arrakis, une planète désertique et seule source de l’épice, la substance la plus précieuse de l’univers. L’empereur vient de confier la planète à sa maison, et les Harkonnen, leurs rivaux, comptent bien la reprendre. Le roman mêle intrigues de cour, écologie, religion et guerre ; il s’adresse aux adultes.</p><p>Les six romans sont parus entre 1965 et 1985 ; en France, ils sont disponibles chez Pocket. Les trois premiers suivent Paul et sa famille, les trois suivants se déroulent des milliers d’années plus tard. Denis Villeneuve a adapté le premier roman en deux films, <em>Dune</em> (2021) et <em>Dune : Deuxième partie</em> (2024) ; un troisième film, tiré du <em>Messie de Dune</em>, doit sortir en décembre 2026.</p>",
+      "advice": "<p>Lisez les six livres dans l’ordre de parution : la chronologie de Herbert suit le même ordre. <em>Le Messie de Dune</em> est court mais important, car il éclaire autrement l’histoire de Paul : ne le sautez pas. <em>Les Enfants de Dune</em> conclut ce premier arc. <em>L’Empereur-Dieu de Dune</em> fait un bond d’environ 3 500 ans et prend un tour plus philosophique, et <em>Les Hérétiques de Dune</em> et <em>La Maison des mères</em> vont encore plus loin. Herbert est mort en 1986 sans écrire de septième roman : le cycle d’origine reste ouvert.</p><p>À partir de 1999, son fils Brian Herbert et Kevin J. Anderson ont publié de nombreux autres livres de Dune : des préquelles et deux suites, <em>Hunters of Dune</em> (2006) et <em>Sandworms of Dune</em> (2007), présentées comme tirées des notes de Frank Herbert pour un septième livre. Elles sont facultatives, d’un style différent, et à garder pour après les six romans d’origine.</p>",
+      "faq": [
+        {
+          "q": "Combien de romans de Dune Frank Herbert a-t-il écrits ?",
+          "a": "Six : Dune, Le Messie de Dune, Les Enfants de Dune, L’Empereur-Dieu de Dune, Les Hérétiques de Dune et La Maison des mères, parus entre 1965 et 1985."
+        },
+        {
+          "q": "Peut-on s’arrêter après le premier Dune ?",
+          "a": "Dune se suffit à lui-même, mais Le Messie de Dune montre comment Herbert voulait qu’on lise l’histoire de Paul. Beaucoup de lecteurs vont au moins jusqu’aux Enfants de Dune."
+        },
+        {
+          "q": "Faut-il lire les livres de Brian Herbert et Kevin J. Anderson ?",
+          "a": "Non. Ce sont des ajouts plus tardifs d’autres auteurs ; lisez-les seulement si vous en voulez plus après les six romans d’origine."
+        },
+        {
+          "q": "Le Cycle de Dune est-il terminé ?",
+          "a": "Le cycle de Frank Herbert s’arrête sur une fin ouverte avec La Maison des mères (1985), car il est mort avant d’écrire un septième livre. Les suites de Brian Herbert et Kevin J. Anderson en proposent une conclusion."
+        },
+        {
+          "q": "De quel livre s’inspire le troisième film Dune ?",
+          "a": "Du Messie de Dune, le deuxième roman. Les deux premiers films adaptent ensemble le premier livre."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Dune: las 6 novelas de Frank Herbert",
+      "description": "Orden de lectura de Dune: las 6 novelas de Frank Herbert en orden, de Dune (1965) a Casa capitular (1985), y dónde encajan los libros de Brian Herbert.",
+      "h1": "Orden de lectura de Las crónicas de Dune",
+      "lede": "Frank Herbert escribió seis novelas de Dune, que se leen en orden de publicación: empieza por Dune (1965), sigue con El mesías de Dune e Hijos de Dune y termina con Casa capitular (1985). Muchos lectores se quedan en las tres primeras, que forman un arco completo.",
+      "about": "<p><em>Dune</em>, de Frank Herbert, es un clásico de la ciencia ficción que también leen muchos aficionados a la fantasía épica por su política feudal y sus profecías. El joven Paul Atreides se traslada con su familia a Arrakis, un planeta desértico y la única fuente de la especia, la sustancia más valiosa del universo. El emperador acaba de entregar el planeta a su casa, y los Harkonnen, sus rivales, quieren recuperarlo. La novela mezcla intriga palaciega, ecología, religión y guerra, y está escrita para adultos.</p><p>Las seis novelas se publicaron entre 1965 y 1985; en español las edita Debolsillo. Las tres primeras siguen a Paul y su familia, y las tres últimas saltan miles de años hacia el futuro. Denis Villeneuve adaptó la primera novela en dos películas, <em>Dune</em> (2021) y <em>Dune: Parte dos</em> (2024), y una tercera, basada en <em>El mesías de Dune</em>, tiene su estreno previsto en diciembre de 2026.</p>",
+      "advice": "<p>Lee los seis libros en orden de publicación: la cronología de Herbert avanza en el mismo orden. <em>El mesías de Dune</em> es breve pero importante, porque cambia la forma de entender la historia de Paul: no te lo saltes. <em>Hijos de Dune</em> cierra ese primer arco. <em>Dios emperador de Dune</em> salta unos 3.500 años y es más filosófico, y <em>Herejes de Dune</em> y <em>Casa capitular</em> van todavía más lejos. Herbert murió en 1986 sin escribir una séptima novela, así que la serie original queda abierta.</p><p>Desde 1999, su hijo Brian Herbert y Kevin J. Anderson han publicado muchos más libros de Dune: precuelas y dos secuelas, <em>Cazadores de Dune</em> (2006) y <em>Gusanos de arena de Dune</em> (2007), que según ellos se basan en las notas de Frank Herbert para un séptimo libro. Son opcionales, tienen otro estilo y conviene dejarlos para después de las seis novelas originales.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros de Dune escribió Frank Herbert?",
+          "a": "Seis: Dune, El mesías de Dune, Hijos de Dune, Dios emperador de Dune, Herejes de Dune y Casa capitular, publicados entre 1965 y 1985."
+        },
+        {
+          "q": "¿Puedo leer solo el primer Dune?",
+          "a": "Dune se sostiene solo, pero El mesías de Dune muestra cómo quería Herbert que se entendiera la historia de Paul. Muchos lectores siguen al menos hasta Hijos de Dune."
+        },
+        {
+          "q": "¿Hay que leer los libros de Brian Herbert y Kevin J. Anderson?",
+          "a": "No. Son añadidos posteriores de otros autores; léelos solo si quieres más después de las seis novelas originales."
+        },
+        {
+          "q": "¿Está terminada la saga de Dune?",
+          "a": "La serie de Frank Herbert termina de forma abierta con Casa capitular (1985), porque murió antes de escribir un séptimo libro. Las secuelas de Brian Herbert y Kevin J. Anderson proponen una conclusión."
+        },
+        {
+          "q": "¿En qué libro se basa la tercera película de Dune?",
+          "a": "En El mesías de Dune, la segunda novela. Las dos primeras películas adaptan juntas el primer libro."
+        }
+      ]
+    }
+  }
+}

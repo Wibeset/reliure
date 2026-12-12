@@ -1,0 +1,194 @@
+{
+  "slug": "harry-potter",
+  "author": "J.K. Rowling",
+  "group": "fantasy",
+  "status": "complete",
+  "source": {
+    "url": "https://www.harrypotter.com/discover/books",
+    "label": {
+      "en": "Official Harry Potter website",
+      "fr": "Site officiel de Harry Potter",
+      "es": "Web oficial de Harry Potter"
+    }
+  },
+  "name": {
+    "en": "Harry Potter",
+    "fr": "Harry Potter",
+    "es": "Harry Potter"
+  },
+  "short": null,
+  "tropes": [
+    "chosen-one",
+    "magic-school",
+    "found-family"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1997,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Philosopher’s Stone",
+        "fr": "Harry Potter à l’école des sorciers",
+        "es": "Harry Potter y la piedra filosofal"
+      },
+      "note": {
+        "en": "Published in the US as Harry Potter and the Sorcerer’s Stone.",
+        "fr": "Publié aux États-Unis sous le titre Harry Potter and the Sorcerer’s Stone.",
+        "es": "En Estados Unidos se publicó como Harry Potter and the Sorcerer’s Stone."
+      }
+    },
+    {
+      "number": "2",
+      "year": 1998,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Chamber of Secrets",
+        "fr": "Harry Potter et la Chambre des secrets",
+        "es": "Harry Potter y la cámara secreta"
+      }
+    },
+    {
+      "number": "3",
+      "year": 1999,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Prisoner of Azkaban",
+        "fr": "Harry Potter et le Prisonnier d’Azkaban",
+        "es": "Harry Potter y el prisionero de Azkaban"
+      }
+    },
+    {
+      "number": "4",
+      "year": 2000,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Goblet of Fire",
+        "fr": "Harry Potter et la Coupe de feu",
+        "es": "Harry Potter y el cáliz de fuego"
+      }
+    },
+    {
+      "number": "5",
+      "year": 2003,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Order of the Phoenix",
+        "fr": "Harry Potter et l’Ordre du phénix",
+        "es": "Harry Potter y la Orden del Fénix"
+      }
+    },
+    {
+      "number": "6",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Half-Blood Prince",
+        "fr": "Harry Potter et le Prince de sang-mêlé",
+        "es": "Harry Potter y el misterio del príncipe"
+      }
+    },
+    {
+      "number": "7",
+      "year": 2007,
+      "kind": "novel",
+      "title": {
+        "en": "Harry Potter and the Deathly Hallows",
+        "fr": "Harry Potter et les Reliques de la Mort",
+        "es": "Harry Potter y las Reliquias de la Muerte"
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Harry Potter Reading Order: All 7 Books in Order",
+      "description": "The 7 Harry Potter books in order, from Philosopher’s Stone (1997) to Deathly Hallows (2007), plus where Cursed Child and the companion books fit.",
+      "h1": "Harry Potter reading order",
+      "lede": "There are seven Harry Potter novels, published between 1997 and 2007. Read them in publication order, starting with Harry Potter and the Philosopher’s Stone (Sorcerer’s Stone in the US); the story is told in order, so there is no separate chronological order.",
+      "about": "<p>Harry Potter has grown up unwanted in his aunt and uncle’s house, sleeping in the cupboard under the stairs. On his eleventh birthday he learns that he is a wizard, that his parents were too, and that he has a place at Hogwarts School of Witchcraft and Wizardry. Each novel covers one school year, and the books get longer and darker as Harry and his readers grow up.</p><p>The first book came out in the UK from Bloomsbury in 1997 and in the US from Scholastic in 1998; the seventh and last followed in 2007. The early books suit readers from about eight, while the later ones are read just as widely by teenagers and adults.</p>",
+      "advice": "<p>The seven novels are the whole main story: read them from 1 to 7. <em>Harry Potter and the Cursed Child</em> (2016) is not a novel but the script of a two-part stage play, based on a story by J.K. Rowling, John Tiffany and Jack Thorne and written by Thorne. It is set nineteen years after <em>Deathly Hallows</em>, so read it last, if at all.</p><p>The three short companion books written as objects from Harry’s world, <em>Fantastic Beasts and Where to Find Them</em> and <em>Quidditch Through the Ages</em> (both 2001) and <em>The Tales of Beedle the Bard</em> (2008), are optional and can be read at any time; <em>Beedle the Bard</em> means more once you have finished <em>Deathly Hallows</em>. The series is complete and no new novel has been announced.</p>",
+      "faq": [
+        {
+          "q": "How many Harry Potter books are there?",
+          "a": "There are seven Harry Potter novels, from Harry Potter and the Philosopher’s Stone (1997) to Harry Potter and the Deathly Hallows (2007). Harry Potter and the Cursed Child is a play script, not an eighth novel."
+        },
+        {
+          "q": "What order should I read Harry Potter in?",
+          "a": "In publication order, from book 1 to book 7. Each book covers one school year, so publication order and chronological order are the same."
+        },
+        {
+          "q": "Is Philosopher’s Stone the same book as Sorcerer’s Stone?",
+          "a": "Yes. The first book was renamed Harry Potter and the Sorcerer’s Stone for its US edition; the story is the same."
+        },
+        {
+          "q": "Should I read Harry Potter and the Cursed Child?",
+          "a": "It is optional. It is the script of a stage play set nineteen years after Deathly Hallows, so read it only after all seven novels."
+        },
+        {
+          "q": "What age are the Harry Potter books for?",
+          "a": "The first books are usually recommended from about age eight. The later books are longer and darker, with more violence and death, and many parents wait a little before handing over books 5 to 7."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Harry Potter : les 7 tomes dans l’ordre",
+      "description": "Les 7 tomes de Harry Potter dans l’ordre, de À l’école des sorciers (1997) aux Reliques de la Mort (2007), et la place de L’Enfant maudit.",
+      "h1": "Ordre de lecture de Harry Potter",
+      "lede": "La série Harry Potter compte sept romans, parus en anglais entre 1997 et 2007. Lisez-les dans l’ordre de parution, en commençant par Harry Potter à l’école des sorciers : l’histoire suit l’ordre chronologique, il n’y a donc pas d’autre ordre à connaître.",
+      "about": "<p>Harry Potter grandit mal aimé chez son oncle et sa tante, qui le font dormir dans le placard sous l’escalier. Le jour de ses onze ans, il apprend qu’il est sorcier, comme l’étaient ses parents, et qu’une place l’attend à Poudlard, l’école de sorcellerie. Chaque roman raconte une année scolaire, et les livres deviennent plus longs et plus sombres à mesure que Harry, et ses lecteurs, grandissent.</p><p>Le premier tome paraît en 1997 au Royaume-Uni, puis en 1998 en français chez Gallimard Jeunesse, dans la traduction de Jean-François Ménard ; le septième et dernier sort en 2007. Les premiers tomes conviennent dès 8 ou 9 ans, les derniers sont lus autant par les ados que par les adultes.</p>",
+      "advice": "<p>Les sept romans forment toute l’histoire principale : lisez-les du tome 1 au tome 7. <em>Harry Potter et l’Enfant maudit</em> (2016) n’est pas un roman mais le texte d’une pièce de théâtre en deux parties, écrite par Jack Thorne d’après une histoire de J.K. Rowling, John Tiffany et Jack Thorne. L’action se déroule dix-neuf ans après <em>Les Reliques de la Mort</em> : lisez-la en dernier, si elle vous tente.</p><p>Les trois petits livres présentés comme des ouvrages du monde des sorciers, <em>Les Animaux fantastiques</em> et <em>Le Quidditch à travers les âges</em> (2001) ainsi que <em>Les Contes de Beedle le Barde</em> (2008), sont facultatifs et se lisent quand vous voulez ; <em>Les Contes de Beedle le Barde</em> prennent plus de sens une fois <em>Les Reliques de la Mort</em> terminé. La série est complète et aucun nouveau roman n’a été annoncé.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de tomes dans Harry Potter ?",
+          "a": "Il y a sept romans, de Harry Potter à l’école des sorciers (1997) à Harry Potter et les Reliques de la Mort (2007). Harry Potter et l’Enfant maudit est une pièce de théâtre, pas un huitième tome."
+        },
+        {
+          "q": "Dans quel ordre lire Harry Potter ?",
+          "a": "Dans l’ordre de parution, du tome 1 au tome 7. Chaque tome correspond à une année à Poudlard, donc l’ordre de parution et l’ordre chronologique sont identiques."
+        },
+        {
+          "q": "Faut-il lire Harry Potter et l’Enfant maudit ?",
+          "a": "C’est facultatif. C’est le texte d’une pièce de théâtre qui se passe dix-neuf ans après Les Reliques de la Mort : lisez-le seulement après les sept romans."
+        },
+        {
+          "q": "À partir de quel âge lire Harry Potter ?",
+          "a": "Les premiers tomes se lisent généralement dès 8 ou 9 ans. Les suivants sont plus longs et plus sombres, avec davantage de violence et de morts, et beaucoup de parents attendent un peu avant les tomes 5 à 7."
+        },
+        {
+          "q": "Y a-t-il une série télé Harry Potter ?",
+          "a": "Oui. Après les huit films sortis de 2001 à 2011, HBO adapte les romans en série, à raison d’un livre par saison."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Harry Potter: los 7 libros en orden",
+      "description": "Los 7 libros de Harry Potter en orden, de La piedra filosofal (1997) a Las Reliquias de la Muerte (2007), y dónde encaja El legado maldito.",
+      "h1": "Orden de lectura de Harry Potter",
+      "lede": "Harry Potter tiene siete novelas, publicadas en inglés entre 1997 y 2007. Léelas en orden de publicación, empezando por Harry Potter y la piedra filosofal: la historia avanza en orden cronológico, así que no hay otro orden que tener en cuenta.",
+      "about": "<p>Harry Potter crece sin cariño en casa de sus tíos, que lo hacen dormir en la alacena debajo de la escalera. El día que cumple once años descubre que es mago, como lo eran sus padres, y que tiene plaza en Hogwarts, el Colegio de Magia y Hechicería. Cada novela abarca un curso escolar, y los libros se vuelven más largos y oscuros a medida que Harry, y sus lectores, crecen.</p><p>El primer libro se publicó en el Reino Unido en 1997 y en español en 1999, en Salamandra; el séptimo y último llegó en 2007. Los primeros tomos son aptos desde unos 8 años, y los últimos los leen tanto adolescentes como adultos.</p>",
+      "advice": "<p>Las siete novelas son toda la historia principal: léelas del 1 al 7. <em>Harry Potter y el legado maldito</em> (2016) no es una novela, sino el guion de una obra de teatro en dos partes, escrita por Jack Thorne a partir de una historia de J.K. Rowling, John Tiffany y Jack Thorne. Transcurre diecinueve años después de <em>Las Reliquias de la Muerte</em>, así que, si te apetece, déjala para el final.</p><p>Los tres libros breves escritos como objetos del mundo mágico, <em>Animales fantásticos y dónde encontrarlos</em> y <em>Quidditch a través de los tiempos</em> (ambos de 2001) y <em>Los cuentos de Beedle el Bardo</em> (2008), son opcionales y se pueden leer en cualquier momento; <em>Los cuentos de Beedle el Bardo</em> se disfrutan más después de <em>Las Reliquias de la Muerte</em>. La serie está terminada y no se ha anunciado ninguna novela nueva.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Harry Potter?",
+          "a": "Siete novelas, de Harry Potter y la piedra filosofal (1997) a Harry Potter y las Reliquias de la Muerte (2007). Harry Potter y el legado maldito es una obra de teatro, no un octavo libro."
+        },
+        {
+          "q": "¿En qué orden leer Harry Potter?",
+          "a": "En orden de publicación, del 1 al 7. Cada libro corresponde a un curso en Hogwarts, así que el orden de publicación y el cronológico son el mismo."
+        },
+        {
+          "q": "¿Hay que leer Harry Potter y el legado maldito?",
+          "a": "Es opcional. Es el guion de una obra de teatro ambientada diecinueve años después de Las Reliquias de la Muerte, así que léelo solo después de las siete novelas."
+        },
+        {
+          "q": "¿Para qué edad son los libros de Harry Potter?",
+          "a": "Los primeros suelen recomendarse a partir de unos 8 años. Los siguientes son más largos y oscuros, con más violencia y muertes, y muchos padres esperan un poco antes de los libros 5 a 7."
+        },
+        {
+          "q": "¿Hay una serie de Harry Potter?",
+          "a": "Sí. Después de las ocho películas estrenadas entre 2001 y 2011, HBO está adaptando las novelas en una serie, con un libro por temporada."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "enemies-to-lovers": {
+    "name": {
+      "en": "Enemies to lovers",
+      "fr": "Enemies to lovers",
+      "es": "Enemies to lovers"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Two characters who start out as rivals or open enemies gradually fall in love.",
+      "fr": "Deux personnages qui commencent comme rivaux ou ennemis déclarés finissent peu à peu par tomber amoureux.",
+      "es": "Dos personajes que empiezan siendo rivales o enemigos declarados acaban enamorándose poco a poco."
+    }
+  },
+  "friends-to-lovers": {
+    "name": {
+      "en": "Friends to lovers",
+      "fr": "Friends to lovers",
+      "es": "Friends to lovers"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Two close friends realise that what they feel for each other has become romantic love.",
+      "fr": "Deux amis proches comprennent que ce qu’ils ressentent l’un pour l’autre est devenu de l’amour.",
+      "es": "Dos amigos íntimos se dan cuenta de que lo que sienten el uno por el otro se ha convertido en amor."
+    }
+  },
+  "slow-burn": {
+    "name": {
+      "en": "Slow burn",
+      "fr": "Slow burn",
+      "es": "Slow burn"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "The romance builds very gradually, with the couple getting together only late in the book or the series.",
+      "fr": "La romance se construit très lentement, et le couple ne se forme que tard dans le livre ou la série.",
+      "es": "El romance se construye muy poco a poco y la pareja no se forma hasta muy avanzado el libro o la saga."
+    }
+  },
+  "forced-proximity": {
+    "name": {
+      "en": "Forced proximity",
+      "fr": "Forced proximity",
+      "es": "Forced proximity"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Circumstances such as a shared flat, a road trip or a storm keep two characters physically close until feelings follow.",
+      "fr": "Une colocation, un road trip ou une tempête obligent deux personnages à rester proches jusqu’à ce que les sentiments suivent.",
+      "es": "Un piso compartido, un viaje o una tormenta obligan a dos personajes a estar cerca hasta que llegan los sentimientos."
+    }
+  },
+  "fake-dating": {
+    "name": {
+      "en": "Fake dating",
+      "fr": "Fake dating",
+      "es": "Fake dating"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Two characters pretend to be a couple for practical reasons, and the pretence slowly becomes real.",
+      "fr": "Deux personnages font semblant d’être en couple pour des raisons pratiques, et la comédie devient peu à peu réelle.",
+      "es": "Dos personajes fingen ser pareja por motivos prácticos y la farsa se va volviendo real."
+    }
+  },
+  "grumpy-sunshine": {
+    "name": {
+      "en": "Grumpy × sunshine",
+      "fr": "Grumpy × sunshine",
+      "es": "Grumpy × sunshine"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "A gruff, closed-off character falls for a warm, cheerful one who softens them.",
+      "fr": "Un personnage bourru et fermé tombe amoureux d’un personnage chaleureux et solaire qui l’adoucit.",
+      "es": "Un personaje gruñón y cerrado se enamora de otro cálido y alegre que lo ablanda."
+    }
+  },
+  "second-chance": {
+    "name": {
+      "en": "Second chance",
+      "fr": "Seconde chance",
+      "es": "Segunda oportunidad"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Two people who loved each other and lost it, such as exes or first loves, get another chance years later.",
+      "fr": "Deux personnes qui se sont aimées et perdues, ex ou premiers amours, ont une nouvelle chance des années plus tard.",
+      "es": "Dos personas que se quisieron y se perdieron, como ex o primeros amores, tienen otra oportunidad años después."
+    }
+  },
+  "only-one-bed": {
+    "name": {
+      "en": "Only one bed",
+      "fr": "Only one bed",
+      "es": "Only one bed"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "Two characters who are not yet a couple are forced to share a single bed, often in a hotel, an inn or a snowed-in cabin.",
+      "fr": "Deux personnages qui ne sont pas encore en couple doivent partager un seul lit, souvent à l’hôtel, dans une auberge ou un chalet enneigé.",
+      "es": "Dos personajes que aún no son pareja tienen que compartir una sola cama, a menudo en un hotel, una posada o una cabaña nevada."
+    }
+  },
+  "he-falls-first": {
+    "name": {
+      "en": "He falls first",
+      "fr": "He falls first",
+      "es": "He falls first"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "The hero falls in love before the heroine does and spends the story waiting, pining or winning her over.",
+      "fr": "Le héros tombe amoureux avant l’héroïne et passe l’histoire à attendre, se languir ou la conquérir.",
+      "es": "El protagonista se enamora antes que ella y pasa la historia esperando, suspirando o intentando conquistarla."
+    }
+  },
+  "love-triangle": {
+    "name": {
+      "en": "Love triangle",
+      "fr": "Triangle amoureux",
+      "es": "Triángulo amoroso"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "One character is torn between two potential partners, or two characters compete for the same person.",
+      "fr": "Un personnage hésite entre deux partenaires possibles, ou deux personnages se disputent la même personne.",
+      "es": "Un personaje duda entre dos posibles parejas, o dos personajes compiten por la misma persona."
+    }
+  },
+  "touch-her-and-die": {
+    "name": {
+      "en": "Touch her and die",
+      "fr": "Touch her and die",
+      "es": "Touch her and die"
+    },
+    "genre": "romance",
+    "definition": {
+      "en": "A fiercely protective love interest makes it clear that anyone who threatens or touches the heroine will pay for it.",
+      "fr": "Un love interest farouchement protecteur fait comprendre que quiconque menace ou touche l’héroïne le paiera cher.",
+      "es": "Un interés amoroso ferozmente protector deja claro que quien amenace o toque a la protagonista lo pagará caro."
+    }
+  },
+  "found-family": {
+    "name": {
+      "en": "Found family",
+      "fr": "Found family",
+      "es": "Found family"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "Characters with no blood ties, often outcasts, build a family of their own through loyalty and shared hardship.",
+      "fr": "Des personnages sans lien de sang, souvent des marginaux, se construisent une famille par la loyauté et les épreuves partagées.",
+      "es": "Personajes sin lazos de sangre, a menudo marginados, construyen su propia familia a base de lealtad y penurias compartidas."
+    }
+  },
+  "morally-grey": {
+    "name": {
+      "en": "Morally grey",
+      "fr": "Morally grey",
+      "es": "Morally grey"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "A character who is neither clearly good nor clearly evil does questionable things for reasons the story asks you to understand.",
+      "fr": "Un personnage ni vraiment bon ni vraiment mauvais commet des actes discutables pour des raisons que le récit vous invite à comprendre.",
+      "es": "Un personaje que no es claramente bueno ni malo hace cosas cuestionables por motivos que la historia te pide entender."
+    }
+  },
+  "chosen-one": {
+    "name": {
+      "en": "Chosen one",
+      "fr": "Élu·e",
+      "es": "Elegido/a"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "An ordinary character discovers they are destined, by prophecy, bloodline or power, to save or change their world.",
+      "fr": "Un personnage ordinaire découvre qu’il est destiné, par une prophétie, sa lignée ou un pouvoir, à sauver ou changer son monde.",
+      "es": "Un personaje corriente descubre que está destinado, por una profecía, su linaje o un poder, a salvar o cambiar su mundo."
+    }
+  },
+  "magic-school": {
+    "name": {
+      "en": "Magic school",
+      "fr": "École de magie",
+      "es": "Escuela de magia"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "The story takes place largely at a school or academy where students learn magic, with classes, rivalries and exams.",
+      "fr": "L’histoire se déroule en grande partie dans une école ou une académie où l’on apprend la magie, entre cours, rivalités et examens.",
+      "es": "La historia transcurre sobre todo en una escuela o academia donde se aprende magia, entre clases, rivalidades y exámenes."
+    }
+  },
+  "court-intrigue": {
+    "name": {
+      "en": "Court intrigue",
+      "fr": "Intrigues de cour",
+      "es": "Intrigas palaciegas"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "Characters scheme, forge alliances and betray each other in a royal or noble court where power is won with words as much as swords.",
+      "fr": "Les personnages complotent, s’allient et se trahissent dans une cour royale ou noble où le pouvoir se gagne autant par les mots que par l’épée.",
+      "es": "Los personajes conspiran, pactan y se traicionan en una corte real o noble donde el poder se gana tanto con palabras como con espadas."
+    }
+  },
+  "heist": {
+    "name": {
+      "en": "Heist",
+      "fr": "Heist",
+      "es": "Heist"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "A crew of specialists plans and pulls off an elaborate theft or con, usually against impossible odds.",
+      "fr": "Une équipe de spécialistes prépare et réalise un vol ou une arnaque spectaculaire, généralement contre toute attente.",
+      "es": "Un equipo de especialistas planea y ejecuta un robo o un golpe elaborado, casi siempre contra todo pronóstico."
+    }
+  },
+  "fae": {
+    "name": {
+      "en": "Fae",
+      "fr": "Fae",
+      "es": "Fae"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "The story features faeries, beautiful and dangerous immortals bound by bargains and unable to lie, and often their courts.",
+      "fr": "L’histoire met en scène des fae, immortels beaux et dangereux, liés par des marchés et incapables de mentir, et souvent leurs cours.",
+      "es": "La historia gira en torno a las fae, inmortales bellos y peligrosos, atados por pactos e incapaces de mentir, y a menudo a sus cortes."
+    }
+  },
+  "dragons": {
+    "name": {
+      "en": "Dragons",
+      "fr": "Dragons",
+      "es": "Dragones"
+    },
+    "genre": "fantasy",
+    "definition": {
+      "en": "Dragons are central to the story, as monsters, ancient powers or companions bonded to a rider.",
+      "fr": "Les dragons occupent une place centrale dans l’histoire, comme monstres, puissances anciennes ou compagnons liés à un cavalier.",
+      "es": "Los dragones son centrales en la historia, como monstruos, poderes antiguos o compañeros unidos a un jinete."
+    }
+  },
+  "unreliable-narrator": {
+    "name": {
+      "en": "Unreliable narrator",
+      "fr": "Narrateur peu fiable",
+      "es": "Narrador poco fiable"
+    },
+    "genre": "thriller",
+    "definition": {
+      "en": "The person telling the story lies, hides things or misunderstands them, so the reader cannot fully trust their account.",
+      "fr": "La personne qui raconte l’histoire ment, cache des choses ou se trompe, si bien que le lecteur ne peut pas se fier entièrement à son récit.",
+      "es": "Quien cuenta la historia miente, oculta cosas o las malinterpreta, así que no puedes fiarte del todo de su relato."
+    }
+  },
+  "locked-room": {
+    "name": {
+      "en": "Locked room",
+      "fr": "Huis clos",
+      "es": "Misterio a puerta cerrada"
+    },
+    "genre": "thriller",
+    "definition": {
+      "en": "A crime takes place in a sealed or isolated setting, so the culprit must be one of a small group of people present.",
+      "fr": "Un crime a lieu dans un lieu clos ou isolé, si bien que le coupable se trouve forcément parmi un petit groupe de personnes présentes.",
+      "es": "Un crimen ocurre en un lugar cerrado o aislado, así que el culpable tiene que estar entre un pequeño grupo de personas presentes."
+    }
+  },
+  "final-twist": {
+    "name": {
+      "en": "Final twist",
+      "fr": "Twist final",
+      "es": "Giro final"
+    },
+    "genre": "thriller",
+    "definition": {
+      "en": "A revelation near the end overturns what the reader believed and recasts the whole story.",
+      "fr": "Une révélation proche de la fin renverse ce que le lecteur croyait et éclaire toute l’histoire d’un jour nouveau.",
+      "es": "Una revelación cerca del final echa por tierra lo que creías y cambia el sentido de toda la historia."
+    }
+  },
+  "double-life": {
+    "name": {
+      "en": "Double life",
+      "fr": "Double vie",
+      "es": "Doble vida"
+    },
+    "genre": "thriller",
+    "definition": {
+      "en": "A character hides a second identity or a secret existence from the people closest to them.",
+      "fr": "Un personnage cache une seconde identité ou une existence secrète à ses proches.",
+      "es": "Un personaje oculta una segunda identidad o una vida secreta a las personas más cercanas."
+    }
+  },
+  "small-town-secrets": {
+    "name": {
+      "en": "Small town secrets",
+      "fr": "Petite ville, gros secrets",
+      "es": "Pueblo pequeño, grandes secretos"
+    },
+    "genre": "thriller",
+    "definition": {
+      "en": "A crime or disappearance in a close-knit small town brings buried secrets and old grudges to the surface.",
+      "fr": "Un crime ou une disparition dans une petite ville où tout le monde se connaît fait remonter secrets enfouis et vieilles rancunes.",
+      "es": "Un crimen o una desaparición en un pueblo donde todos se conocen saca a la luz secretos enterrados y viejos rencores."
+    }
+  }
+}

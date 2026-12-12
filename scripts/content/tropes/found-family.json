@@ -1,0 +1,216 @@
+{
+  "id": "found-family",
+  "genre": "fantasy",
+  "name": {
+    "en": "Found family",
+    "fr": "Found family",
+    "es": "Found family"
+  },
+  "related": [
+    "heist",
+    "chosen-one",
+    "morally-grey"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Fellowship of the Ring",
+        "fr": "La Fraternité de l’Anneau",
+        "es": "La Comunidad del Anillo"
+      },
+      "author": "J. R. R. Tolkien",
+      "year": 1954,
+      "audience": "adult",
+      "why": {
+        "en": "Nine travellers from peoples who distrust each other set out to destroy the Ring, and the company becomes a family along the way.",
+        "fr": "Neuf voyageurs issus de peuples qui se méfient les uns des autres partent détruire l’Anneau, et la compagnie devient une famille en chemin.",
+        "es": "Nueve viajeros de pueblos que desconfían entre sí parten a destruir el Anillo, y la compañía se convierte en una familia por el camino."
+      }
+    },
+    {
+      "title": {
+        "en": "The Lightning Thief",
+        "fr": "Le Voleur de foudre",
+        "es": "El ladrón del rayo"
+      },
+      "author": "Rick Riordan",
+      "year": 2005,
+      "audience": "ya",
+      "why": {
+        "en": "Percy, a demigod who never fit in anywhere, finds friends and a home among the other half-bloods at camp.",
+        "fr": "Percy, un demi-dieu qui ne trouvait sa place nulle part, se fait des amis et un foyer parmi les autres sang-mêlé de la colonie.",
+        "es": "Percy, un semidiós que nunca encajó en ningún sitio, encuentra amigos y un hogar entre los otros mestizos del campamento."
+      }
+    },
+    {
+      "title": {
+        "en": "The Lies of Locke Lamora",
+        "fr": "Les Mensonges de Locke Lamora",
+        "es": "Las mentiras de Locke Lamora"
+      },
+      "author": "Scott Lynch",
+      "year": 2006,
+      "audience": "adult",
+      "why": {
+        "en": "Locke and his fellow con artists, raised together by a thieving priest, are brothers in everything but blood.",
+        "fr": "Locke et ses complices escrocs, élevés ensemble par un prêtre voleur, sont frères en tout sauf par le sang.",
+        "es": "Locke y sus compañeros estafadores, criados juntos por un sacerdote ladrón, son hermanos en todo menos en la sangre."
+      }
+    },
+    {
+      "title": {
+        "en": "The Raven Boys",
+        "fr": "La Prophétie de Glendower",
+        "es": "La profecía del cuervo"
+      },
+      "author": "Maggie Stiefvater",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "Blue, from a family of psychics, falls in with four boys from an elite school who are hunting for a sleeping Welsh king.",
+        "fr": "Blue, issue d’une famille de voyantes, se lie à quatre garçons d’un lycée privé partis à la recherche d’un roi gallois endormi.",
+        "es": "Blue, de una familia de videntes, se une a cuatro chicos de un colegio de élite que buscan a un rey galés dormido."
+      }
+    },
+    {
+      "title": {
+        "en": "The Long Way to a Small, Angry Planet",
+        "fr": "L’Espace d’un an",
+        "es": "El largo viaje a un pequeño planeta iracundo"
+      },
+      "author": "Becky Chambers",
+      "year": 2014,
+      "audience": "adult",
+      "why": {
+        "en": "Rosemary joins the mismatched crew of a tunnelling ship, and a long job in deep space turns colleagues of several species into a family.",
+        "fr": "Rosemary rejoint l’équipage disparate d’un vaisseau tunnelier, et une longue mission transforme des collègues de plusieurs espèces en famille.",
+        "es": "Rosemary se une a la variopinta tripulación de una nave tunelera, y un largo encargo convierte a colegas de varias especies en familia."
+      }
+    },
+    {
+      "title": {
+        "en": "Six of Crows",
+        "fr": "Six of Crows",
+        "es": "Seis de cuervos"
+      },
+      "author": "Leigh Bardugo",
+      "year": 2015,
+      "audience": "ya",
+      "why": {
+        "en": "Six outcasts from Ketterdam’s underworld team up for an impossible heist and end up fiercely loyal to one another.",
+        "fr": "Six marginaux des bas-fonds de Ketterdam s’associent pour un casse impossible et finissent par se vouer une loyauté farouche.",
+        "es": "Seis marginados de los bajos fondos de Ketterdam se unen para un golpe imposible y acaban siendo ferozmente leales entre sí."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Mist and Fury",
+        "fr": "Un palais de colère et de brume",
+        "es": "Una corte de niebla y furia"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Feyre is welcomed into the Night Court’s inner circle, a band of friends bound by centuries of loyalty.",
+        "fr": "Feyre est accueillie dans le cercle intime de la Cour de la Nuit, une bande d’amis liés par des siècles de loyauté.",
+        "es": "Feyre es acogida en el círculo íntimo de la Corte Noche, un grupo de amigos unidos por siglos de lealtad."
+      }
+    },
+    {
+      "title": {
+        "en": "The House in the Cerulean Sea",
+        "fr": "La Maison au milieu de la mer céruléenne",
+        "es": "La casa en el mar más azul"
+      },
+      "author": "TJ Klune",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "A by-the-book caseworker is sent to inspect an island orphanage for magical children and slowly becomes part of the household.",
+        "fr": "Un fonctionnaire scrupuleux est envoyé inspecter un orphelinat insulaire pour enfants magiques, et finit peu à peu par en faire partie.",
+        "es": "Un funcionario muy estricto es enviado a inspeccionar un orfanato de niños mágicos en una isla y, poco a poco, pasa a formar parte de la casa."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Found Family Books: 8 Best Fantasy Reads and Meaning",
+      "description": "What the found family trope means, why readers love it, and 8 fantasy and sci-fi books about chosen families, from Tolkien to Six of Crows.",
+      "h1": "Found family: what it means and the best books",
+      "lede": "Found family is the trope where characters who are not related by blood, often outcasts or loners, build a family of their own through loyalty and shared hardship. The bond they choose ends up mattering more than the one they were born into.",
+      "meaning": "<p>Found families come in many shapes: a crew of thieves, a ship’s company, a quest party, an orphanage, a band of friends at a magical court. The members are usually people the world has failed in some way, and the story is about them learning to trust, to stay, and to be cared for. The trope runs from cosy, low-stakes fantasy, where the family is the whole point, to dark heist and war stories, where loyalty is tested under pressure.</p><p>It has deep roots: Tolkien’s Fellowship, Peter Pan’s Lost Boys and countless adventuring parties all build families out of strangers. The phrase itself spread through fandom and then BookTok, where it is now one of the most requested tropes. Readers love it because it is hopeful without being naive: it says that belonging can be made, not just inherited, and that the people who choose you are your people.</p>",
+      "tips": "<p>Look for blurbs about crews, gangs, misfits, ragtag groups or someone finally finding where they belong; ensemble casts with several points of view are a strong sign. Found family is the heart of most <strong>heist</strong> stories, often gathers around a <strong>chosen one</strong> who cannot carry the burden alone, and pairs well with <strong>morally grey</strong> characters whose softness only shows with their own people. In Reliure, tag books with this trope to see how much of your year it accounts for.</p>",
+      "faq": [
+        {
+          "q": "What does found family mean in books?",
+          "a": "It means a group of characters who are not related become a family by choice, through loyalty, care and shared experience. The bond is usually as important to the story as the main plot."
+        },
+        {
+          "q": "Is found family only a fantasy trope?",
+          "a": "No. It is especially common in fantasy and science fiction, where crews and quest parties are natural, but it also appears in contemporary fiction, romance and literary novels."
+        },
+        {
+          "q": "What is the difference between found family and friendship?",
+          "a": "Found family goes further than friendship: the characters take on the roles and obligations of family, such as protecting, raising or living with each other, often because their real families are absent or harmful."
+        },
+        {
+          "q": "What are good found family books for adults?",
+          "a": "The Lies of Locke Lamora, The Long Way to a Small, Angry Planet and The House in the Cerulean Sea are three very different adult options: a con-artist crew, a spaceship crew and a cosy orphanage."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres found family : les 8 meilleurs et définition",
+      "description": "Ce que signifie le trope found family, pourquoi on l’adore, et 8 livres de fantasy et de SF sur les familles choisies, de Tolkien à Six of Crows.",
+      "h1": "Found family : définition et meilleurs livres",
+      "lede": "La found family (« famille trouvée » ou « famille choisie ») est le trope où des personnages sans lien de sang, souvent des marginaux ou des solitaires, se construisent une famille par la loyauté et les épreuves partagées. Le lien choisi finit par compter plus que celui de la naissance.",
+      "meaning": "<p>La found family prend mille formes : une bande de voleurs, l’équipage d’un vaisseau, une compagnie en quête, un orphelinat, un groupe d’amis dans une cour magique. Ses membres sont généralement des personnes que le monde a laissées tomber, et l’histoire raconte comment elles apprennent à faire confiance, à rester, à se laisser aimer. Le trope va de la fantasy douillette, où la famille est le sujet même du livre, aux récits de casse ou de guerre, où la loyauté est mise à rude épreuve.</p><p>Ses racines sont anciennes : la Fraternité de Tolkien, les Enfants perdus de Peter Pan et d’innombrables groupes d’aventuriers forment des familles à partir d’inconnus. L’expression s’est répandue dans les fandoms, puis sur BookTok, où c’est aujourd’hui l’un des tropes les plus demandés. Les lecteurs l’aiment parce qu’il est optimiste sans être naïf : l’appartenance se construit, elle ne s’hérite pas seulement, et les gens qui vous choisissent sont les vôtres.</p>",
+      "tips": "<p>Repérez les résumés qui parlent d’équipage, de bande, de marginaux ou de quelqu’un qui trouve enfin sa place ; les récits choraux à plusieurs points de vue sont un bon indice. La found family est le cœur de la plupart des histoires de <strong>heist</strong>, se forme souvent autour d’un <strong>élu·e</strong> qui ne peut pas porter seul son fardeau, et s’accorde bien avec les personnages <strong>morally grey</strong>, dont la tendresse ne se révèle qu’avec les leurs. Dans Reliure, taguez vos lectures avec ce trope pour voir la place qu’il prend dans votre année.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire found family ?",
+          "a": "L’expression désigne un groupe de personnages sans lien de parenté qui deviennent une famille par choix, grâce à la loyauté, au soin et aux épreuves partagées. Ce lien compte souvent autant que l’intrigue principale."
+        },
+        {
+          "q": "La found family est-elle propre à la fantasy ?",
+          "a": "Non. Elle est très fréquente en fantasy et en science-fiction, où équipages et compagnies s’y prêtent naturellement, mais on la trouve aussi en littérature contemporaine, en romance et en littérature blanche."
+        },
+        {
+          "q": "Quelle différence entre found family et amitié ?",
+          "a": "La found family va plus loin que l’amitié : les personnages endossent les rôles et les devoirs d’une famille, se protègent, s’élèvent ou vivent ensemble, souvent parce que leur vraie famille est absente ou toxique."
+        },
+        {
+          "q": "Quels livres found family pour adultes ?",
+          "a": "Les Mensonges de Locke Lamora, L’Espace d’un an et La Maison au milieu de la mer céruléenne offrent trois ambiances très différentes : une bande d’escrocs, un équipage spatial et un orphelinat chaleureux."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros found family: los 8 mejores y qué significa",
+      "description": "Qué significa el tropo found family, por qué encanta y 8 libros de fantasía y ciencia ficción sobre familias elegidas, de Tolkien a Six of Crows.",
+      "h1": "Found family: qué significa y los mejores libros",
+      "lede": "Found family («familia encontrada» o «familia elegida») es el tropo en el que personajes sin lazos de sangre, a menudo marginados o solitarios, construyen su propia familia a base de lealtad y penurias compartidas. El vínculo que eligen acaba importando más que el de nacimiento.",
+      "meaning": "<p>La found family adopta muchas formas: una banda de ladrones, la tripulación de una nave, una compañía en plena misión, un orfanato, un grupo de amigos en una corte mágica. Sus miembros suelen ser personas a las que el mundo ha fallado, y la historia trata de cómo aprenden a confiar, a quedarse y a dejarse querer. El tropo va de la fantasía acogedora, donde la familia es el tema central, a las historias de golpes y de guerra, donde la lealtad se pone a prueba.</p><p>Sus raíces son antiguas: la Comunidad de Tolkien, los Niños Perdidos de Peter Pan e innumerables grupos de aventureros forman familias a partir de desconocidos. La expresión se extendió en los fandoms y luego en BookTok, donde hoy es uno de los tropos más pedidos. Gusta porque es esperanzador sin ser ingenuo: dice que la pertenencia se construye, no solo se hereda, y que la gente que te elige es tu gente.</p>",
+      "tips": "<p>Busca sinopsis que hablen de tripulaciones, bandas, inadaptados o alguien que por fin encuentra su sitio; los repartos corales con varios puntos de vista son una buena pista. La found family es el corazón de casi todas las historias de <strong>heist</strong>, suele formarse alrededor de un <strong>elegido/a</strong> que no puede cargar solo con su destino y combina muy bien con los personajes <strong>morally grey</strong>, que solo muestran su ternura con los suyos. En Reliure, etiqueta tus lecturas con este tropo para ver cuánto pesa en tu año.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa found family en los libros?",
+          "a": "Significa que un grupo de personajes sin parentesco se convierte en familia por elección, a través de la lealtad, el cuidado y las experiencias compartidas. Ese vínculo suele importar tanto como la trama principal."
+        },
+        {
+          "q": "¿La found family es solo un tropo de fantasía?",
+          "a": "No. Es muy habitual en fantasía y ciencia ficción, donde tripulaciones y compañías encajan de forma natural, pero también aparece en ficción contemporánea, novela romántica y literaria."
+        },
+        {
+          "q": "¿Qué diferencia hay entre found family y amistad?",
+          "a": "La found family va más allá de la amistad: los personajes asumen los papeles y las obligaciones de una familia, se protegen, se crían o viven juntos, a menudo porque su familia real está ausente o les hace daño."
+        },
+        {
+          "q": "¿Qué libros found family hay para adultos?",
+          "a": "Las mentiras de Locke Lamora, El largo viaje a un pequeño planeta iracundo y La casa en el mar más azul ofrecen tres tonos muy distintos: una banda de estafadores, una tripulación espacial y un orfanato entrañable."
+        }
+      ]
+    }
+  }
+}

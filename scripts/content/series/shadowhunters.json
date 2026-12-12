@@ -1,0 +1,423 @@
+{
+  "slug": "shadowhunters",
+  "author": "Cassandra Clare",
+  "group": "young-adult",
+  "status": "ongoing",
+  "source": {
+    "url": "https://cassandraclare.com/exploring-the-shadowhunter-chronicles/",
+    "label": {
+      "en": "Cassandra Clare’s website",
+      "fr": "Site de Cassandra Clare",
+      "es": "Web de Cassandra Clare"
+    }
+  },
+  "name": {
+    "en": "The Shadowhunter Chronicles",
+    "fr": "Shadowhunters (La Cité des ténèbres)",
+    "es": "Cazadores de sombras"
+  },
+  "short": null,
+  "tropes": [
+    "found-family",
+    "love-triangle",
+    "fae",
+    "chosen-one"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2007,
+      "kind": "novel",
+      "title": {
+        "en": "City of Bones",
+        "fr": "La Cité des ténèbres",
+        "es": "Ciudad de hueso"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 1.",
+        "fr": "The Mortal Instruments, tome 1 (aussi paru sous le titre La Coupe mortelle).",
+        "es": "Cazadores de sombras, libro 1."
+      }
+    },
+    {
+      "number": "2",
+      "year": 2008,
+      "kind": "novel",
+      "title": {
+        "en": "City of Ashes",
+        "fr": "La Cité des cendres",
+        "es": "Ciudad de ceniza"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 2.",
+        "fr": "The Mortal Instruments, tome 2.",
+        "es": "Cazadores de sombras, libro 2."
+      }
+    },
+    {
+      "number": "3",
+      "year": 2009,
+      "kind": "novel",
+      "title": {
+        "en": "City of Glass",
+        "fr": "La Cité de verre",
+        "es": "Ciudad de cristal"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 3.",
+        "fr": "The Mortal Instruments, tome 3.",
+        "es": "Cazadores de sombras, libro 3."
+      }
+    },
+    {
+      "number": "4",
+      "year": 2010,
+      "kind": "novel",
+      "title": {
+        "en": "Clockwork Angel",
+        "fr": "L’Ange mécanique",
+        "es": "Ángel mecánico"
+      },
+      "note": {
+        "en": "The Infernal Devices, book 1.",
+        "fr": "Les Origines, tome 1.",
+        "es": "Los orígenes, libro 1."
+      }
+    },
+    {
+      "number": "5",
+      "year": 2011,
+      "kind": "novel",
+      "title": {
+        "en": "City of Fallen Angels",
+        "fr": "La Cité des anges déchus",
+        "es": "Ciudad de los ángeles caídos"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 4.",
+        "fr": "The Mortal Instruments, tome 4.",
+        "es": "Cazadores de sombras, libro 4."
+      }
+    },
+    {
+      "number": "6",
+      "year": 2011,
+      "kind": "novel",
+      "title": {
+        "en": "Clockwork Prince",
+        "fr": "Le Prince mécanique",
+        "es": "Príncipe mecánico"
+      },
+      "note": {
+        "en": "The Infernal Devices, book 2.",
+        "fr": "Les Origines, tome 2.",
+        "es": "Los orígenes, libro 2."
+      }
+    },
+    {
+      "number": "7",
+      "year": 2012,
+      "kind": "novel",
+      "title": {
+        "en": "City of Lost Souls",
+        "fr": "La Cité des âmes perdues",
+        "es": "Ciudad de las almas perdidas"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 5.",
+        "fr": "The Mortal Instruments, tome 5.",
+        "es": "Cazadores de sombras, libro 5."
+      }
+    },
+    {
+      "number": "8",
+      "year": 2013,
+      "kind": "novel",
+      "title": {
+        "en": "Clockwork Princess",
+        "fr": "La Princesse mécanique",
+        "es": "Princesa mecánica"
+      },
+      "note": {
+        "en": "The Infernal Devices, book 3.",
+        "fr": "Les Origines, tome 3.",
+        "es": "Los orígenes, libro 3."
+      }
+    },
+    {
+      "number": "9",
+      "year": 2014,
+      "kind": "novel",
+      "title": {
+        "en": "City of Heavenly Fire",
+        "fr": "La Cité du feu sacré",
+        "es": "Ciudad del fuego celestial"
+      },
+      "note": {
+        "en": "The Mortal Instruments, book 6.",
+        "fr": "The Mortal Instruments, tome 6.",
+        "es": "Cazadores de sombras, libro 6."
+      }
+    },
+    {
+      "number": "10",
+      "year": 2016,
+      "kind": "novel",
+      "title": {
+        "en": "Lady Midnight",
+        "fr": "La Princesse de la nuit",
+        "es": "Lady Midnight"
+      },
+      "note": {
+        "en": "The Dark Artifices, book 1.",
+        "fr": "Renaissance, tome 1.",
+        "es": "Renacimiento, libro 1."
+      }
+    },
+    {
+      "number": "11",
+      "year": 2017,
+      "kind": "novel",
+      "title": {
+        "en": "Lord of Shadows",
+        "fr": "Le Prince des ténèbres",
+        "es": "El señor de las sombras"
+      },
+      "note": {
+        "en": "The Dark Artifices, book 2.",
+        "fr": "Renaissance, tome 2.",
+        "es": "Renacimiento, libro 2."
+      }
+    },
+    {
+      "number": "12",
+      "year": 2018,
+      "kind": "novel",
+      "title": {
+        "en": "Queen of Air and Darkness",
+        "fr": "La Reine de l’air et des ombres",
+        "es": "La reina del aire y la oscuridad"
+      },
+      "note": {
+        "en": "The Dark Artifices, book 3.",
+        "fr": "Renaissance, tome 3, publié en français en deux parties.",
+        "es": "Renacimiento, libro 3."
+      }
+    },
+    {
+      "number": "13",
+      "year": 2019,
+      "kind": "novel",
+      "title": {
+        "en": "The Red Scrolls of Magic",
+        "fr": "Les Parchemins rouges",
+        "es": "Los manuscritos rojos de la magia"
+      },
+      "note": {
+        "en": "The Eldest Curses, book 1, with Wesley Chu.",
+        "fr": "La Malédiction des anciens, tome 1, avec Wesley Chu.",
+        "es": "Las maldiciones ancestrales, libro 1, con Wesley Chu."
+      }
+    },
+    {
+      "number": "14",
+      "year": 2020,
+      "kind": "novel",
+      "title": {
+        "en": "Chain of Gold",
+        "fr": "La Chaîne d’or",
+        "es": "La cadena de oro"
+      },
+      "note": {
+        "en": "The Last Hours, book 1.",
+        "fr": "Les Dernières Heures, tome 1.",
+        "es": "Las últimas horas, libro 1."
+      }
+    },
+    {
+      "number": "15",
+      "year": 2020,
+      "kind": "novel",
+      "title": {
+        "en": "The Lost Book of the White",
+        "fr": "Le Livre blanc",
+        "es": "El libro perdido"
+      },
+      "note": {
+        "en": "The Eldest Curses, book 2, with Wesley Chu.",
+        "fr": "La Malédiction des anciens, tome 2, avec Wesley Chu.",
+        "es": "Las maldiciones ancestrales, libro 2, con Wesley Chu."
+      }
+    },
+    {
+      "number": "16",
+      "year": 2021,
+      "kind": "novel",
+      "title": {
+        "en": "Chain of Iron",
+        "fr": "La Chaîne de fer",
+        "es": "La cadena de hierro"
+      },
+      "note": {
+        "en": "The Last Hours, book 2.",
+        "fr": "Les Dernières Heures, tome 2.",
+        "es": "Las últimas horas, libro 2."
+      }
+    },
+    {
+      "number": "17",
+      "year": 2023,
+      "kind": "novel",
+      "title": {
+        "en": "Chain of Thorns",
+        "fr": "La Chaîne d’épines",
+        "es": "La cadena de espinas"
+      },
+      "note": {
+        "en": "The Last Hours, book 3.",
+        "fr": "Les Dernières Heures, tome 3.",
+        "es": "Las últimas horas, libro 3."
+      }
+    },
+    {
+      "number": "18",
+      "year": 2026,
+      "kind": "novel",
+      "title": {
+        "en": "The Last King of Faerie",
+        "fr": "The Last King of Faerie",
+        "es": "The Last King of Faerie"
+      },
+      "untranslated": [
+        "fr",
+        "es"
+      ],
+      "note": {
+        "en": "The Wicked Powers, book 1.",
+        "fr": "The Wicked Powers, tome 1, pas encore traduit en français.",
+        "es": "The Wicked Powers, libro 1, aún sin traducción al español."
+      }
+    }
+  ],
+  "other_orders": [
+    {
+      "name": {
+        "en": "Chronological order",
+        "fr": "Ordre chronologique",
+        "es": "Orden cronológico"
+      },
+      "titles": [
+        "Clockwork Angel",
+        "Clockwork Prince",
+        "Clockwork Princess",
+        "Chain of Gold",
+        "Chain of Iron",
+        "Chain of Thorns",
+        "City of Bones",
+        "City of Ashes",
+        "City of Glass",
+        "The Red Scrolls of Magic",
+        "City of Fallen Angels",
+        "City of Lost Souls",
+        "City of Heavenly Fire",
+        "The Lost Book of the White",
+        "Lady Midnight",
+        "Lord of Shadows",
+        "Queen of Air and Darkness",
+        "The Last King of Faerie"
+      ]
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Shadowhunters Reading Order: All 18 Novels in Order",
+      "description": "All 18 Shadowhunter Chronicles novels in publication order, from City of Bones (2007) to The Last King of Faerie (2026), plus the chronological order.",
+      "h1": "Shadowhunter Chronicles reading order",
+      "lede": "The Shadowhunter Chronicles has 18 novels so far (2007–2026), spread over six series. Cassandra Clare lists them in publication order, and that is the best way in: start with City of Bones, the first book of The Mortal Instruments.",
+      "about": "<p>Fifteen-year-old Clary Fray goes to a New York nightclub and sees three teenagers kill a boy, but no one else can see them, and the body vanishes. They are Shadowhunters, half-angel warriors who hunt demons in secret, and Clary soon learns she is more connected to their world than she thought.</p><p><em>City of Bones</em> came out in 2007, and Cassandra Clare has kept expanding the same world since: <em>The Mortal Instruments</em> (six books, set in present-day New York), <em>The Infernal Devices</em> (three, Victorian London), <em>The Dark Artifices</em> (three, Los Angeles), <em>The Last Hours</em> (three, Edwardian London), <em>The Eldest Curses</em> (two so far, with Wesley Chu) and <em>The Wicked Powers</em>, the final trilogy. They are young adult urban fantasy, with romance at the center.</p>",
+      "advice": "<p>Publication order interleaves <em>The Infernal Devices</em> with the last three <em>Mortal Instruments</em> books. That is how Clare wrote them, and each series reveals things that pay off in the other, so it is worth following. <em>The Red Scrolls of Magic</em> follows Magnus Bane and Alec Lightwood just after <em>City of Glass</em>, and <em>The Lost Book of the White</em> is set between <em>City of Heavenly Fire</em> and <em>Lady Midnight</em>; both read best after <em>The Mortal Instruments</em>. The short story collections, <em>The Bane Chronicles</em> (2014), <em>Tales from the Shadowhunter Academy</em> (2016) and <em>Ghosts of the Shadow Market</em> (2019), are optional and best read after the series they draw on. The chronological order below is for rereads: it spoils twists that the publication order sets up.</p><p>The series is not finished. <em>The Last King of Faerie</em>, first book of <em>The Wicked Powers</em>, came out on November 3, 2026; Clare’s website lists <em>The Last Prince of Hell</em> for fall 2027, as an estimate, and a third book, <em>The Last Shadowhunter</em>, without a date. A third Eldest Curses book, <em>The Black Volume of the Dead</em>, has no date either.</p>",
+      "faq": [
+        {
+          "q": "How many Shadowhunter books are there?",
+          "a": "There are 18 Shadowhunter Chronicles novels as of December 2026, plus three short story collections and The Shadowhunter’s Codex. Two more Wicked Powers books and a third Eldest Curses book are planned."
+        },
+        {
+          "q": "Which Shadowhunter book should I start with?",
+          "a": "City of Bones, the first book of The Mortal Instruments. Clare’s website marks a few other books that also work as a way in, but publication order gives the best experience."
+        },
+        {
+          "q": "Should I read The Infernal Devices before The Mortal Instruments?",
+          "a": "Not all of it. In publication order, you read City of Bones, City of Ashes and City of Glass first, then alternate the two series. The Infernal Devices is set earlier but reveals more if you already know The Mortal Instruments."
+        },
+        {
+          "q": "Is the Shadowhunter series finished?",
+          "a": "No. The Wicked Powers, announced as the final trilogy, began with The Last King of Faerie in November 2026, and the second book is planned for fall 2027."
+        },
+        {
+          "q": "Are the Shadowhunter books adapted for TV?",
+          "a": "City of Bones was made into a film in 2013, and Freeform’s Shadowhunters series adapted The Mortal Instruments over three seasons, from 2016 to 2019."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Shadowhunters : les 18 romans dans l’ordre",
+      "description": "Les 18 romans Shadowhunters dans l’ordre de parution, de La Cité des ténèbres (2007) à The Last King of Faerie (2026), avec l’ordre chronologique.",
+      "h1": "Ordre de lecture des Shadowhunters",
+      "lede": "L’univers Shadowhunters de Cassandra Clare compte 18 romans à ce jour (2007-2026), répartis en six séries. L’autrice les présente dans l’ordre de parution, et c’est le meilleur ordre : commencez par La Cité des ténèbres, premier tome de The Mortal Instruments.",
+      "about": "<p>Clary Fray, quinze ans, voit trois adolescents tuer un garçon dans une boîte de nuit de New York, mais personne d’autre ne les voit, et le corps disparaît. Ce sont des Shadowhunters, des guerriers mi-anges qui chassent les démons en secret, et Clary découvre vite qu’elle est plus liée à leur monde qu’elle ne le pensait.</p><p>Le premier tome paraît en 2007 (en français chez Pocket Jeunesse), et Cassandra Clare n’a cessé d’agrandir cet univers depuis : <em>The Mortal Instruments</em> (six tomes, à New York de nos jours), <em>Les Origines</em> (trois, dans le Londres victorien), <em>Renaissance</em> (trois, à Los Angeles), <em>Les Dernières Heures</em> (trois, dans le Londres de 1903), <em>La Malédiction des anciens</em> (deux pour l’instant, avec Wesley Chu) et <em>The Wicked Powers</em>, la trilogie finale. C’est de la fantasy urbaine young adult, avec une large place pour la romance.</p>",
+      "advice": "<p>L’ordre de parution intercale <em>Les Origines</em> entre les trois derniers tomes de <em>The Mortal Instruments</em>. C’est ainsi que Clare les a écrits, et chaque série éclaire l’autre : cela vaut la peine de le suivre. <em>Les Parchemins rouges</em> suivent Magnus Bane et Alec Lightwood juste après <em>La Cité de verre</em>, et <em>Le Livre blanc</em> se situe entre <em>La Cité du feu sacré</em> et <em>La Princesse de la nuit</em> : les deux se lisent mieux après <em>The Mortal Instruments</em>. Les recueils de nouvelles, <em>Les Chroniques de Bane</em> (2014), <em>Tales from the Shadowhunter Academy</em> (2016) et <em>Ghosts of the Shadow Market</em> (2019), sont facultatifs et à lire après les séries dont ils s’inspirent. L’ordre chronologique ci-dessous est plutôt pour une relecture : il gâche des révélations que l’ordre de parution prépare.</p><p>La saga n’est pas terminée. <em>The Last King of Faerie</em>, premier tome de <em>The Wicked Powers</em>, est paru en anglais le 3 novembre 2026 ; nous n’avons pas trouvé de date de traduction française. Le site de Clare annonce <em>The Last Prince of Hell</em> pour l’automne 2027, date estimative, et un troisième tome, <em>The Last Shadowhunter</em>, sans date. Le troisième tome de <em>La Malédiction des anciens</em>, <em>The Black Volume of the Dead</em>, n’a pas de date non plus.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de livres Shadowhunters ?",
+          "a": "On compte 18 romans en décembre 2026, plus trois recueils de nouvelles et le Codex. Deux autres tomes de The Wicked Powers et un troisième tome de La Malédiction des anciens sont prévus."
+        },
+        {
+          "q": "Par quel livre Shadowhunters commencer ?",
+          "a": "Par La Cité des ténèbres, premier tome de The Mortal Instruments. Le site de Clare signale quelques autres livres par lesquels on peut entrer dans l’univers, mais l’ordre de parution reste le plus satisfaisant."
+        },
+        {
+          "q": "Faut-il lire Les Origines avant The Mortal Instruments ?",
+          "a": "Pas en entier. Dans l’ordre de parution, on lit d’abord La Cité des ténèbres, La Cité des cendres et La Cité de verre, puis on alterne les deux séries. Les Origines se passent plus tôt, mais elles en révèlent davantage quand on connaît déjà The Mortal Instruments."
+        },
+        {
+          "q": "La saga Shadowhunters est-elle terminée ?",
+          "a": "Non. The Wicked Powers, présentée comme la trilogie finale, a commencé avec The Last King of Faerie en novembre 2026 (en anglais), et le deuxième tome est prévu pour l’automne 2027."
+        },
+        {
+          "q": "Les Shadowhunters ont-ils été adaptés à l’écran ?",
+          "a": "La Cité des ténèbres a été adapté au cinéma en 2013 (The Mortal Instruments : La Cité des ténèbres), et la série Shadowhunters a adapté The Mortal Instruments en trois saisons, de 2016 à 2019."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Cazadores de sombras: las 18 novelas",
+      "description": "Las 18 novelas de Cazadores de sombras en orden de publicación, de Ciudad de hueso (2007) a The Last King of Faerie (2026), y el orden cronológico.",
+      "h1": "Orden de lectura de Cazadores de sombras",
+      "lede": "Cazadores de sombras tiene 18 novelas hasta ahora (2007-2026), repartidas en seis series. Cassandra Clare las presenta en orden de publicación, y es la mejor forma de leerlas: empieza por Ciudad de hueso, el primer libro de Los instrumentos mortales.",
+      "about": "<p>Clary Fray, de quince años, ve en una discoteca de Nueva York cómo tres adolescentes matan a un chico, pero nadie más puede verlos y el cuerpo desaparece. Son cazadores de sombras, guerreros con sangre de ángel que cazan demonios en secreto, y Clary pronto descubre que está más ligada a su mundo de lo que creía.</p><p><em>Ciudad de hueso</em> se publicó en 2007 (en español, en Destino), y desde entonces Cassandra Clare no ha dejado de ampliar este mundo: <em>Los instrumentos mortales</em> (seis libros, en el Nueva York actual), <em>Los orígenes</em> (tres, en el Londres victoriano), <em>Renacimiento</em> (tres, en Los Ángeles), <em>Las últimas horas</em> (tres, en el Londres de 1903), <em>Las maldiciones ancestrales</em> (dos por ahora, con Wesley Chu) y <em>The Wicked Powers</em>, la trilogía final. Es fantasía urbana juvenil, con el romance muy presente.</p>",
+      "advice": "<p>El orden de publicación intercala <em>Los orígenes</em> con los tres últimos libros de <em>Los instrumentos mortales</em>. Así los escribió Clare, y cada serie revela cosas que se aprovechan en la otra, por lo que conviene seguirlo. <em>Los manuscritos rojos de la magia</em> sigue a Magnus Bane y Alec Lightwood justo después de <em>Ciudad de cristal</em>, y <em>El libro perdido</em> transcurre entre <em>Ciudad del fuego celestial</em> y <em>Lady Midnight</em>: los dos se disfrutan más después de <em>Los instrumentos mortales</em>. Las colecciones de relatos, <em>Las crónicas de Magnus Bane</em> (2014), <em>Tales from the Shadowhunter Academy</em> (2016) y <em>Ghosts of the Shadow Market</em> (2019), las dos últimas sin traducción al español, son opcionales y conviene leerlas después de las series en las que se basan. El orden cronológico de abajo es para relecturas: destripa giros que el orden de publicación prepara.</p><p>La saga no ha terminado. <em>The Last King of Faerie</em>, primer libro de <em>The Wicked Powers</em>, salió en inglés el 3 de noviembre de 2026; no hemos encontrado fecha para la edición en español. La web de Clare anuncia <em>The Last Prince of Hell</em> para otoño de 2027, como fecha aproximada, y un tercer libro, <em>The Last Shadowhunter</em>, sin fecha. El tercer libro de <em>Las maldiciones ancestrales</em>, <em>The Black Volume of the Dead</em>, tampoco tiene fecha.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Cazadores de sombras?",
+          "a": "Hay 18 novelas en diciembre de 2026, además de tres colecciones de relatos y el Códice. Están previstos dos libros más de The Wicked Powers y un tercero de Las maldiciones ancestrales."
+        },
+        {
+          "q": "¿Por qué libro empezar Cazadores de sombras?",
+          "a": "Por Ciudad de hueso, el primer libro de Los instrumentos mortales. La web de Clare señala algunos otros libros por los que también se puede entrar en este mundo, pero el orden de publicación es el que mejor funciona."
+        },
+        {
+          "q": "¿Hay que leer Los orígenes antes de Los instrumentos mortales?",
+          "a": "No entera. En orden de publicación se leen primero Ciudad de hueso, Ciudad de ceniza y Ciudad de cristal, y después se alternan las dos series. Los orígenes transcurre antes, pero revela más si ya conoces Los instrumentos mortales."
+        },
+        {
+          "q": "¿Está terminada la saga Cazadores de sombras?",
+          "a": "No. The Wicked Powers, anunciada como la trilogía final, empezó con The Last King of Faerie en noviembre de 2026 (en inglés), y el segundo libro está previsto para otoño de 2027."
+        },
+        {
+          "q": "¿Tiene película o serie Cazadores de sombras?",
+          "a": "Ciudad de hueso se llevó al cine en 2013, y la serie Shadowhunters adaptó Los instrumentos mortales en tres temporadas, de 2016 a 2019."
+        }
+      ]
+    }
+  }
+}

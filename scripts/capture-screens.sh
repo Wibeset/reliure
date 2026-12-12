@@ -2,15 +2,16 @@
 # Captures the tour screens from the iOS app in the simulator, light and dark,
 # and writes them as AVIF + WebP to assets/screens/<lang>/.
 #
-#   scripts/capture-screens.sh fr      # or: en
+#   scripts/capture-screens.sh fr      # or: en, es
 #
 # Needs Xcode, ../reliure-ios, and cwebp + avifenc (brew install webp libavif).
 set -eu
 
-LANG_CODE=${1:?usage: $0 fr|en}
+LANG_CODE=${1:?usage: $0 fr|en|es}
 case "$LANG_CODE" in
   fr) LOCALE=fr_CA ;;
   en) LOCALE=en_CA ;;
+  es) LOCALE=es_MX ;;
   *) echo "unknown language: $LANG_CODE" >&2; exit 1 ;;
 esac
 
@@ -30,7 +31,8 @@ OUT=$SITE/assets/screens/$LANG_CODE
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-xcodebuild -project "$IOS/Reliure.xcodeproj" -scheme Reliure -configuration Debug \
+# SKIP_BUILD=1 reuses the last build in $IOS/build.
+[ -n "${SKIP_BUILD:-}" ] || xcodebuild -project "$IOS/Reliure.xcodeproj" -scheme Reliure -configuration Debug \
   -destination "platform=iOS Simulator,id=$UDID" -derivedDataPath "$IOS/build" build -quiet
 xcrun simctl boot "$UDID" 2>/dev/null || true
 xcrun simctl bootstatus "$UDID" >/dev/null
@@ -64,7 +66,7 @@ for pair in $SCREENS; do
       -"readingGoal.$(date +%Y)" "$GOAL" -backupRemindersEnabled NO -appearance "$appearance" \
       -AppleLanguages "($LANG_CODE)" -AppleLocale "$LOCALE" ${screen:+-debugScreen "$screen"} $review \
       -sampleCoversDir "$COVERS" -statisticsPeriod month >/dev/null
-    sleep 5
+    sleep "${WAIT:-5}"
     xcrun simctl io "$UDID" screenshot "$TMP/raw.png" >/dev/null 2>&1
     # 750 px wide covers the phone frame at 2x.
     sips -s format png --resampleWidth 750 "$TMP/raw.png" --out "$TMP/shot.png" >/dev/null

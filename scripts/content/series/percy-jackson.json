@@ -1,0 +1,181 @@
+{
+  "slug": "percy-jackson",
+  "author": "Rick Riordan",
+  "group": "young-adult",
+  "status": "ongoing",
+  "source": {
+    "url": "https://rickriordan.com/series/percy-jackson-and-the-olympians/",
+    "label": {
+      "en": "Rick Riordan’s website",
+      "fr": "Site de Rick Riordan",
+      "es": "Web de Rick Riordan"
+    }
+  },
+  "name": {
+    "en": "Percy Jackson and the Olympians",
+    "fr": "Percy Jackson et les Olympiens",
+    "es": "Percy Jackson y los dioses del Olimpo"
+  },
+  "short": "PJO",
+  "tropes": [
+    "chosen-one",
+    "found-family"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "The Lightning Thief",
+        "fr": "Le Voleur de foudre",
+        "es": "El ladrón del rayo"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2006,
+      "kind": "novel",
+      "title": {
+        "en": "The Sea of Monsters",
+        "fr": "La Mer des monstres",
+        "es": "El mar de los monstruos"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2007,
+      "kind": "novel",
+      "title": {
+        "en": "The Titan’s Curse",
+        "fr": "Le Sort du Titan",
+        "es": "La maldición del titán"
+      }
+    },
+    {
+      "number": "4",
+      "year": 2008,
+      "kind": "novel",
+      "title": {
+        "en": "The Battle of the Labyrinth",
+        "fr": "La Bataille du labyrinthe",
+        "es": "La batalla del laberinto"
+      }
+    },
+    {
+      "number": "5",
+      "year": 2009,
+      "kind": "novel",
+      "title": {
+        "en": "The Last Olympian",
+        "fr": "Le Dernier Olympien",
+        "es": "El último héroe del Olimpo"
+      }
+    },
+    {
+      "number": "6",
+      "year": 2023,
+      "kind": "novel",
+      "title": {
+        "en": "The Chalice of the Gods",
+        "fr": "Le Calice des dieux",
+        "es": "Percy Jackson y el cáliz de los dioses"
+      },
+      "note": {
+        "en": "Set after The Heroes of Olympus; read that series first to avoid spoilers.",
+        "fr": "Se passe après la série Héros de l’Olympe : lisez-la d’abord pour éviter les spoilers.",
+        "es": "Transcurre después de Los héroes del Olimpo: lee antes esa serie para evitar spoilers."
+      }
+    },
+    {
+      "number": "7",
+      "year": 2024,
+      "kind": "novel",
+      "title": {
+        "en": "Wrath of the Triple Goddess",
+        "fr": "La Déesse aux trois visages",
+        "es": "Percy Jackson y la diosa de tres cabezas"
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Percy Jackson Reading Order: All 7 Books in Order",
+      "description": "The 7 Percy Jackson books in order, from The Lightning Thief (2005) to Wrath of the Triple Goddess (2024), and when to read The Heroes of Olympus.",
+      "h1": "Percy Jackson and the Olympians reading order",
+      "lede": "Percy Jackson and the Olympians has seven books: the original five (2005–2009) and two newer ones (2023 and 2024). Start with The Lightning Thief, and read The Heroes of Olympus before books 6 and 7, which take place after it.",
+      "about": "<p>Twelve-year-old Percy Jackson keeps getting expelled from school, and strange things keep happening around him. After a field trip goes badly wrong, he learns that he is a demigod, the son of a mortal mother and a Greek god, and ends up at Camp Half-Blood, where he is accused of stealing Zeus’s master bolt and sent on a quest to find it.</p><p>Rick Riordan published the first five books with Disney Hyperion between 2005 and 2009. They are middle grade novels, written for readers of about 9 to 12 and narrated by Percy with plenty of humor, but they are read by teenagers and adults too. Riordan returned to the series in 2023 with <em>The Chalice of the Gods</em>, followed by <em>Wrath of the Triple Goddess</em> in 2024.</p>",
+      "advice": "<p>Books 1 to 5 tell one complete story. Riordan then continued the same world in <em>The Heroes of Olympus</em> (five books, 2010–2014), where Percy is one of several heroes. Books 6 and 7 follow Percy during his senior year of high school, after the events of <em>The Heroes of Olympus</em>, so the best order is books 1–5, then <em>The Heroes of Olympus</em>, then books 6 and 7. After that come <em>The Trials of Apollo</em> (five books, 2016–2020) and the Nico di Angelo novels written with Mark Oshiro.</p><p>Riordan has said a third senior-year book is planned to complete the new trilogy, but no title or date had been announced as of December 2026. In fall 2026 he also launched <em>Camp Half-Blood</em>, a spin-off series co-written with other authors, starting with <em>The Wild Zone</em>.</p>",
+      "faq": [
+        {
+          "q": "How many Percy Jackson books are there?",
+          "a": "Percy Jackson and the Olympians has seven books: five from 2005 to 2009 and two newer ones, The Chalice of the Gods (2023) and Wrath of the Triple Goddess (2024). A third new book has been mentioned but not yet dated."
+        },
+        {
+          "q": "Should I read The Heroes of Olympus before The Chalice of the Gods?",
+          "a": "Yes. The Chalice of the Gods and Wrath of the Triple Goddess take place after The Heroes of Olympus and refer to its events, so read that series between books 5 and 6."
+        },
+        {
+          "q": "What age are the Percy Jackson books for?",
+          "a": "They are middle grade books, usually recommended for ages 9 to 12. There is fighting with monsters but no graphic content, and many teens and adults read them too."
+        },
+        {
+          "q": "Is there a Percy Jackson TV show?",
+          "a": "Yes. Disney+ adapts one book per season: season 1 (The Lightning Thief) premiered in December 2023, season 2 (The Sea of Monsters) in December 2025, and a third season based on The Titan’s Curse has been ordered."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Percy Jackson : les 7 tomes dans l’ordre",
+      "description": "Les 7 tomes de Percy Jackson dans l’ordre, du Voleur de foudre (2005) à La Déesse aux trois visages (2024), et quand lire Héros de l’Olympe.",
+      "h1": "Ordre de lecture de Percy Jackson et les Olympiens",
+      "lede": "Percy Jackson et les Olympiens compte sept tomes : les cinq premiers (2005-2009) et deux plus récents (2023 et 2024). Commencez par Le Voleur de foudre, et lisez Héros de l’Olympe avant les tomes 6 et 7, qui se déroulent après.",
+      "about": "<p>Percy Jackson, douze ans, se fait renvoyer de toutes les écoles, et des choses étranges arrivent autour de lui. Après une sortie scolaire qui tourne mal, il découvre qu’il est un demi-dieu, fils d’une mortelle et d’un dieu grec. Il se retrouve à la Colonie des Sang-Mêlé, où on l’accuse d’avoir volé l’éclair de Zeus et où on l’envoie le retrouver.</p><p>Rick Riordan publie les cinq premiers tomes entre 2005 et 2009 ; en français, la série paraît chez Albin Michel. Ce sont des romans jeunesse, pensés pour les 9-12 ans et racontés par Percy avec beaucoup d’humour, mais ados et adultes les lisent aussi. L’auteur revient à la série en 2023 avec <em>Le Calice des dieux</em>, puis <em>La Déesse aux trois visages</em> en 2024.</p>",
+      "advice": "<p>Les tomes 1 à 5 forment une histoire complète. Riordan prolonge ensuite le même univers avec <em>Héros de l’Olympe</em> (cinq tomes, 2010-2014), où Percy est l’un des héros parmi d’autres. Les tomes 6 et 7 suivent Percy pendant sa dernière année de lycée, après les événements d’<em>Héros de l’Olympe</em> : le meilleur ordre est donc tomes 1 à 5, puis <em>Héros de l’Olympe</em>, puis tomes 6 et 7. Viennent ensuite <em>Les Travaux d’Apollon</em> (cinq tomes, 2016-2020) et les romans consacrés à Nico di Angelo, coécrits avec Mark Oshiro.</p><p>Riordan a indiqué qu’un troisième tome situé pendant cette dernière année de lycée est prévu pour compléter la nouvelle trilogie, mais aucun titre ni aucune date n’avaient été annoncés en décembre 2026. À l’automne 2026, il a aussi lancé en anglais <em>Camp Half-Blood</em>, une série dérivée coécrite avec d’autres auteurs, qui commence par <em>The Wild Zone</em>.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de tomes dans Percy Jackson ?",
+          "a": "Percy Jackson et les Olympiens compte sept tomes : cinq parus de 2005 à 2009 et deux plus récents, Le Calice des dieux (2023) et La Déesse aux trois visages (2024). Un troisième nouveau tome a été évoqué, sans date."
+        },
+        {
+          "q": "Faut-il lire Héros de l’Olympe avant Le Calice des dieux ?",
+          "a": "Oui. Le Calice des dieux et La Déesse aux trois visages se passent après Héros de l’Olympe et y font référence : lisez cette série entre le tome 5 et le tome 6."
+        },
+        {
+          "q": "À partir de quel âge lire Percy Jackson ?",
+          "a": "Ce sont des romans jeunesse, généralement conseillés de 9 à 12 ans. On y combat des monstres, mais sans contenu choquant, et beaucoup d’ados et d’adultes les lisent aussi."
+        },
+        {
+          "q": "Y a-t-il une série Percy Jackson ?",
+          "a": "Oui. Disney+ adapte un tome par saison : la saison 1 (Le Voleur de foudre) est sortie en décembre 2023, la saison 2 (La Mer des monstres) en décembre 2025, et une saison 3 tirée du Sort du Titan a été commandée."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Percy Jackson: los 7 libros en orden",
+      "description": "Los 7 libros de Percy Jackson y los dioses del Olimpo en orden, de El ladrón del rayo (2005) al séptimo (2024), y dónde encaja Los héroes del Olimpo.",
+      "h1": "Orden de lectura de Percy Jackson y los dioses del Olimpo",
+      "lede": "Percy Jackson y los dioses del Olimpo tiene siete libros: los cinco originales (2005-2009) y dos más recientes (2023 y 2024). Empieza por El ladrón del rayo y lee Los héroes del Olimpo antes de los libros 6 y 7, que transcurren después.",
+      "about": "<p>A sus doce años, Percy Jackson acumula expulsiones de colegios y a su alrededor no paran de pasar cosas raras. Después de una excursión escolar que sale muy mal, descubre que es un semidiós, hijo de una mortal y de un dios griego. Así llega al Campamento Mestizo, donde lo acusan de haber robado el rayo maestro de Zeus y lo envían a recuperarlo.</p><p>Rick Riordan publicó los cinco primeros libros entre 2005 y 2009; en español los edita Salamandra. Son novelas infantiles y juveniles, pensadas para lectores de 9 a 12 años y narradas por Percy con mucho humor, aunque también las leen adolescentes y adultos. Riordan volvió a la serie en 2023 con <em>Percy Jackson y el cáliz de los dioses</em> y en 2024 con <em>Percy Jackson y la diosa de tres cabezas</em>.</p>",
+      "advice": "<p>Los libros 1 a 5 cuentan una historia completa. Después, Riordan continuó el mismo mundo con <em>Los héroes del Olimpo</em> (cinco libros, 2010-2014), donde Percy es uno de varios protagonistas. Los libros 6 y 7 siguen a Percy en su último curso de instituto, después de lo que ocurre en <em>Los héroes del Olimpo</em>, así que el mejor orden es: libros 1 a 5, luego <em>Los héroes del Olimpo</em> y luego los libros 6 y 7. Más tarde vienen <em>Las pruebas de Apolo</em> (cinco libros, 2016-2020) y las novelas sobre Nico di Angelo escritas con Mark Oshiro.</p><p>Riordan ha dicho que tiene previsto un tercer libro ambientado en ese último curso para cerrar la nueva trilogía, pero en diciembre de 2026 aún no se habían anunciado título ni fecha. En otoño de 2026 lanzó además en inglés <em>Camp Half-Blood</em>, una serie derivada escrita junto a otros autores, que empieza con <em>The Wild Zone</em>.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Percy Jackson?",
+          "a": "Percy Jackson y los dioses del Olimpo tiene siete libros: cinco publicados de 2005 a 2009 y dos más recientes, Percy Jackson y el cáliz de los dioses (2023) y Percy Jackson y la diosa de tres cabezas (2024). Se ha mencionado un tercero nuevo, aún sin fecha."
+        },
+        {
+          "q": "¿Hay que leer Los héroes del Olimpo antes de El cáliz de los dioses?",
+          "a": "Sí. El cáliz de los dioses y La diosa de tres cabezas transcurren después de Los héroes del Olimpo y hacen referencia a lo que pasa en esa serie, así que léela entre el libro 5 y el 6."
+        },
+        {
+          "q": "¿Para qué edad son los libros de Percy Jackson?",
+          "a": "Son libros infantiles y juveniles, recomendados en general de 9 a 12 años. Hay peleas con monstruos, pero nada explícito, y muchos adolescentes y adultos también los leen."
+        },
+        {
+          "q": "¿Hay una serie de Percy Jackson?",
+          "a": "Sí. Disney+ adapta un libro por temporada: la primera (El ladrón del rayo) se estrenó en diciembre de 2023, la segunda (El mar de los monstruos) en diciembre de 2025, y ya hay una tercera encargada, basada en La maldición del titán."
+        }
+      ]
+    }
+  }
+}

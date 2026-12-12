@@ -1,0 +1,216 @@
+{
+  "id": "morally-grey",
+  "genre": "fantasy",
+  "name": {
+    "en": "Morally grey",
+    "fr": "Morally grey",
+    "es": "Morally grey"
+  },
+  "related": [
+    "enemies-to-lovers",
+    "court-intrigue",
+    "fae"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Last Wish",
+        "fr": "Le Dernier Vœu",
+        "es": "El último deseo"
+      },
+      "author": "Andrzej Sapkowski",
+      "year": 1993,
+      "audience": "adult",
+      "why": {
+        "en": "Geralt, a monster hunter for hire, keeps facing jobs where every option hurts someone, and the stories question whether a lesser evil exists.",
+        "fr": "Geralt, chasseur de monstres à gages, enchaîne les contrats où chaque option blesse quelqu’un, et les nouvelles interrogent l’idée même de moindre mal.",
+        "es": "Geralt, cazador de monstruos a sueldo, acepta encargos en los que cualquier opción hace daño a alguien, y los relatos cuestionan que exista un mal menor."
+      }
+    },
+    {
+      "title": {
+        "en": "The Blade Itself",
+        "fr": "Premier Sang",
+        "es": "La voz de las espadas"
+      },
+      "author": "Joe Abercrombie",
+      "year": 2006,
+      "audience": "adult",
+      "why": {
+        "en": "A crippled torturer, a vain young officer and a weary barbarian lead a cast in which nobody is a hero, yet you root for them anyway.",
+        "fr": "Un tortionnaire infirme, un jeune officier vaniteux et un barbare fatigué mènent une distribution sans aucun héros, et pourtant on s’attache à eux.",
+        "es": "Un torturador lisiado, un joven oficial vanidoso y un bárbaro cansado encabezan un reparto sin héroes, y aun así quieres que les vaya bien."
+      }
+    },
+    {
+      "title": {
+        "en": "Shadow and Bone",
+        "fr": "Shadow and Bone",
+        "es": "Sombra y hueso"
+      },
+      "author": "Leigh Bardugo",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "The Darkling became the model for the seductive antagonist whose goals are harder to dismiss than his methods.",
+        "fr": "Le Darkling est devenu le modèle de l’antagoniste séduisant dont les objectifs sont plus difficiles à rejeter que les méthodes.",
+        "es": "El Oscuro se convirtió en el modelo de antagonista seductor cuyos objetivos cuesta más rechazar que sus métodos."
+      }
+    },
+    {
+      "title": {
+        "en": "Six of Crows",
+        "fr": "Six of Crows",
+        "es": "Seis de cuervos"
+      },
+      "author": "Leigh Bardugo",
+      "year": 2015,
+      "audience": "ya",
+      "why": {
+        "en": "Kaz Brekker, a ruthless young crime boss, leads a crew of thieves and killers whose loyalty is to each other, not to any law.",
+        "fr": "Kaz Brekker, jeune chef de gang impitoyable, mène une équipe de voleurs et de tueurs fidèles les uns aux autres, pas à la loi.",
+        "es": "Kaz Brekker, un joven y despiadado jefe criminal, dirige a un grupo de ladrones y asesinos leales entre sí, no a la ley."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Mist and Fury",
+        "fr": "Un palais de colère et de brume",
+        "es": "Una corte de niebla y furia"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Rhysand, the High Lord with a reputation for cruelty, turns out to have a far more complicated agenda than the first book let on.",
+        "fr": "Rhysand, le Grand Seigneur réputé cruel, se révèle porteur d’un projet bien plus complexe que ne le laissait croire le premier tome.",
+        "es": "Rhysand, el Gran Señor con fama de cruel, resulta tener planes mucho más complejos de lo que dejaba ver el primer libro."
+      }
+    },
+    {
+      "title": {
+        "en": "The Cruel Prince",
+        "fr": "Le Prince cruel",
+        "es": "El príncipe cruel"
+      },
+      "author": "Holly Black",
+      "year": 2018,
+      "audience": "ya",
+      "why": {
+        "en": "Jude, a mortal raised in the High Court of Faerie, learns to lie, scheme and fight to survive, opposite a prince who is no simple bully.",
+        "fr": "Jude, une mortelle élevée à la cour des fées, apprend à mentir, comploter et se battre pour survivre, face à un prince qui n’est pas qu’une brute.",
+        "es": "Jude, una mortal criada en la corte feérica, aprende a mentir, conspirar y luchar para sobrevivir frente a un príncipe que no es un simple abusón."
+      }
+    },
+    {
+      "title": {
+        "en": "The Poppy War",
+        "fr": "La Guerre du pavot",
+        "es": "La guerra de la amapola"
+      },
+      "author": "R. F. Kuang",
+      "year": 2018,
+      "audience": "adult",
+      "why": {
+        "en": "Rin, a war orphan from the provinces, discovers a terrifying power during a brutal war, and the book never makes her choices easy to judge.",
+        "fr": "Rin, orpheline de guerre venue de province, découvre un pouvoir terrifiant en pleine guerre, et le roman ne rend jamais ses choix faciles à juger.",
+        "es": "Rin, huérfana de guerra de provincias, descubre un poder aterrador en plena guerra, y la novela nunca hace fácil juzgar sus decisiones."
+      }
+    },
+    {
+      "title": {
+        "en": "Fourth Wing",
+        "fr": "Fourth Wing",
+        "es": "Alas de sangre"
+      },
+      "author": "Rebecca Yarros",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "Xaden Riorson, son of an executed rebel leader, has every reason to want Violet dead and a code that belongs to no one but himself.",
+        "fr": "Xaden Riorson, fils d’un chef rebelle exécuté, a toutes les raisons de vouloir la mort de Violet et un code moral qui n’appartient qu’à lui.",
+        "es": "Xaden Riorson, hijo de un líder rebelde ejecutado, tiene todos los motivos para querer muerta a Violet y un código moral que solo es suyo."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Morally Grey Characters: 8 Best Books and Meaning",
+      "description": "What morally grey means in books, how it differs from an antihero or a villain, and 8 fantasy reads with grey leads, from The Witcher to Fourth Wing.",
+      "h1": "Morally grey: what it means and the best books",
+      "lede": "A morally grey character is neither clearly good nor clearly evil: they do questionable or outright terrible things for reasons the story asks you to understand. In romance and romantasy, the term usually describes a dangerous love interest whose loyalty is reserved for a very few people.",
+      "meaning": "<p>Morally grey characters live in the space between hero and villain. Some are pragmatists who will do anything to protect their people; some are criminals with a code; some are on the wrong side of a war for reasons that make sense from where they stand. The key is that the book takes their reasoning seriously instead of redeeming or punishing them on schedule. In BookTok usage, “morally grey” has also become shorthand for a specific romantic lead: ruthless with the world, devoted to the heroine.</p><p>The idea is old (think of Milton’s Satan, Heathcliff or the noir detective), but fantasy embraced it fully with the grimdark wave of the 2000s, from Sapkowski’s Geralt to Abercrombie’s First Law. Readers love morally grey characters because they make stories less predictable and more honest about power, and because watching someone dangerous choose to be gentle with one person is its own kind of romance.</p>",
+      "tips": "<p>Look for blurbs with words like ruthless, villain, assassin, crime lord, “will burn the world for her” or “not a good man”, and for dual points of view that let you inside the grey character’s head. Morally grey leads are a staple of <strong>enemies to lovers</strong>, thrive in <strong>court intrigue</strong>, where everyone is scheming, and are practically the rule among <strong>fae</strong>, who cannot lie but rarely tell the whole truth. In Reliure, tag books with this trope to see which characters dominate your year in reading.</p>",
+      "faq": [
+        {
+          "q": "What does morally grey mean in books?",
+          "a": "It describes a character who is neither purely good nor purely evil, someone who makes questionable choices for understandable reasons. The story invites you to understand them rather than simply judge them."
+        },
+        {
+          "q": "What is the difference between morally grey and an antihero?",
+          "a": "An antihero is a protagonist who lacks classic heroic qualities. Morally grey is broader: it can describe a protagonist, a love interest or an antagonist, as long as their morality is genuinely ambiguous."
+        },
+        {
+          "q": "Is a morally grey character the same as a villain?",
+          "a": "No. A villain opposes the protagonist and is usually framed as wrong. A morally grey character may do villainous things, but the book presents their motives as valid enough that you cannot easily dismiss them."
+        },
+        {
+          "q": "Are morally grey romance books always dark or spicy?",
+          "a": "Not necessarily. The trope ranges from YA fantasy with little on-page romance to dark romance with explicit content and heavy themes, so check content warnings and the spice level of each book."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres morally grey : les 8 meilleurs et définition",
+      "description": "Ce que veut dire morally grey, sa différence avec l’antihéros ou le méchant, et 8 livres de fantasy aux héros ambigus, du Sorceleur à Fourth Wing.",
+      "h1": "Morally grey : définition et meilleurs livres",
+      "lede": "Un personnage morally grey (« moralement gris ») n’est ni clairement bon ni clairement mauvais : il fait des choses discutables, voire terribles, pour des raisons que le récit vous invite à comprendre. En romance et en romantasy, le terme désigne souvent un love interest dangereux dont la loyauté est réservée à très peu de gens.",
+      "meaning": "<p>Les personnages morally grey vivent entre le héros et le méchant. Certains sont des pragmatiques prêts à tout pour protéger les leurs, d’autres des criminels avec un code, d’autres encore se trouvent du mauvais côté d’une guerre pour des raisons qui, de leur point de vue, se tiennent. L’essentiel : le livre prend leur logique au sérieux au lieu de les racheter ou de les punir à l’heure prévue. Sur BookTok, « morally grey » désigne aussi un type précis de héros romantique : impitoyable avec le monde, dévoué à l’héroïne.</p><p>L’idée n’est pas neuve (le Satan de Milton, Heathcliff, le détective du roman noir), mais la fantasy s’en est emparée pleinement avec la vague grimdark des années 2000, du Geralt de Sapkowski à La Première Loi d’Abercrombie. Les lecteurs aiment ces personnages parce qu’ils rendent les histoires moins prévisibles et plus lucides sur le pouvoir, et parce que voir quelqu’un de dangereux choisir la douceur avec une seule personne est une forme de romance à part entière.</p>",
+      "tips": "<p>Repérez les résumés qui parlent de personnage impitoyable, de méchant, d’assassin, de seigneur du crime ou d’« homme qui n’a rien d’un héros », et les récits à double point de vue qui vous font entrer dans sa tête. Les personnages morally grey sont un pilier de l’<strong>enemies to lovers</strong>, s’épanouissent dans les <strong>intrigues de cour</strong>, où tout le monde complote, et sont presque la règle chez les <strong>fae</strong>, qui ne peuvent pas mentir mais disent rarement toute la vérité. Dans Reliure, taguez vos lectures avec ce trope pour voir quels personnages dominent votre année.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire morally grey ?",
+          "a": "L’expression désigne un personnage ni entièrement bon ni entièrement mauvais, qui fait des choix discutables pour des raisons compréhensibles. Le récit vous invite à le comprendre plutôt qu’à le juger."
+        },
+        {
+          "q": "Quelle différence entre morally grey et antihéros ?",
+          "a": "L’antihéros est un protagoniste dépourvu des qualités héroïques classiques. Morally grey est plus large : il peut s’agir du protagoniste, du love interest ou de l’antagoniste, tant que sa morale est réellement ambiguë."
+        },
+        {
+          "q": "Un personnage morally grey est-il un méchant ?",
+          "a": "Non. Le méchant s’oppose au héros et le récit le présente comme dans son tort. Un personnage morally grey peut commettre des actes de méchant, mais ses motivations sont assez fondées pour qu’on ne puisse pas les balayer."
+        },
+        {
+          "q": "Les romances morally grey sont-elles toujours sombres ou spicy ?",
+          "a": "Pas forcément. Le trope va de la fantasy young adult avec peu de romance à la dark romance très explicite aux thèmes lourds : vérifiez les avertissements et le niveau de spice de chaque livre."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros morally grey: los 8 mejores y qué significa",
+      "description": "Qué significa morally grey, en qué se diferencia del antihéroe o del villano y 8 libros de fantasía con personajes grises, de The Witcher a Alas de sangre.",
+      "h1": "Morally grey: qué significa y los mejores libros",
+      "lede": "Un personaje morally grey («moralmente gris») no es claramente bueno ni claramente malo: hace cosas cuestionables, o directamente terribles, por motivos que la historia te pide entender. En la novela romántica y el romantasy, el término suele describir a un interés amoroso peligroso cuya lealtad está reservada a muy pocas personas.",
+      "meaning": "<p>Los personajes morally grey viven entre el héroe y el villano. Algunos son pragmáticos dispuestos a todo para proteger a los suyos, otros son criminales con un código, otros están en el bando equivocado de una guerra por razones que, desde su posición, tienen sentido. La clave es que el libro se toma en serio su lógica en lugar de redimirlos o castigarlos según lo previsto. En BookTok, «morally grey» también se usa para un tipo concreto de protagonista romántico: implacable con el mundo, entregado a la protagonista.</p><p>La idea no es nueva (el Satán de Milton, Heathcliff, el detective de novela negra), pero la fantasía la abrazó del todo con la ola grimdark de los 2000, del Geralt de Sapkowski a La Primera Ley de Abercrombie. Gustan porque hacen las historias menos previsibles y más honestas sobre el poder, y porque ver a alguien peligroso elegir la ternura con una sola persona es un tipo de romance en sí mismo.</p>",
+      "tips": "<p>Busca sinopsis con palabras como despiadado, villano, asesino, señor del crimen o «no es un buen hombre», y libros con doble punto de vista que te metan en la cabeza del personaje gris. Los morally grey son un clásico del <strong>enemies to lovers</strong>, brillan en las <strong>intrigas palaciegas</strong>, donde todo el mundo conspira, y son casi la norma entre las <strong>fae</strong>, que no pueden mentir pero rara vez dicen toda la verdad. En Reliure, etiqueta tus lecturas con este tropo para ver qué personajes dominan tu año.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa morally grey en los libros?",
+          "a": "Describe a un personaje que no es del todo bueno ni del todo malo, que toma decisiones cuestionables por motivos comprensibles. La historia te invita a entenderlo más que a juzgarlo."
+        },
+        {
+          "q": "¿Qué diferencia hay entre morally grey y antihéroe?",
+          "a": "El antihéroe es un protagonista sin las cualidades heroicas clásicas. Morally grey es más amplio: puede ser el protagonista, el interés amoroso o el antagonista, siempre que su moral sea realmente ambigua."
+        },
+        {
+          "q": "¿Un personaje morally grey es un villano?",
+          "a": "No. El villano se opone al protagonista y la historia lo presenta como equivocado. Un personaje morally grey puede hacer cosas de villano, pero sus motivos son lo bastante válidos como para no poder descartarlos."
+        },
+        {
+          "q": "¿Los libros con protagonistas morally grey siempre son oscuros o spicy?",
+          "a": "No necesariamente. El tropo va desde la fantasía juvenil con poco romance hasta la dark romance explícita y con temas duros, así que revisa las advertencias de contenido y el nivel de spice de cada libro."
+        }
+      ]
+    }
+  }
+}

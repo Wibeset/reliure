@@ -1,0 +1,246 @@
+{
+  "id": "love-triangle",
+  "genre": "romance",
+  "name": {
+    "en": "Love triangle",
+    "fr": "Triangle amoureux",
+    "es": "Triángulo amoroso"
+  },
+  "related": [
+    "slow-burn",
+    "second-chance",
+    "chosen-one"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "Wuthering Heights",
+        "fr": "Les Hauts de Hurlevent",
+        "es": "Cumbres borrascosas"
+      },
+      "author": "Emily Brontë",
+      "year": 1847,
+      "audience": "adult",
+      "why": {
+        "en": "Catherine is torn between Heathcliff, the wild foundling she grew up with, and Edgar Linton, the safe and wealthy neighbour.",
+        "fr": "Catherine est déchirée entre Heathcliff, l’enfant trouvé avec qui elle a grandi, et Edgar Linton, le voisin riche et rassurant.",
+        "es": "Catherine se debate entre Heathcliff, el huérfano salvaje con el que creció, y Edgar Linton, el vecino rico y seguro."
+      }
+    },
+    {
+      "title": {
+        "en": "Twilight",
+        "fr": "Fascination",
+        "es": "Crepúsculo"
+      },
+      "author": "Stephenie Meyer",
+      "year": 2005,
+      "audience": "ya",
+      "why": {
+        "en": "Bella’s romance with the vampire Edward opens the series that made “Team Edward or Team Jacob” a household question.",
+        "fr": "L’histoire entre Bella et le vampire Edward ouvre la saga qui a fait de « Team Edward ou Team Jacob » une question culte.",
+        "es": "El romance de Bella con el vampiro Edward abre la saga que convirtió «¿Team Edward o Team Jacob?» en una pregunta universal."
+      }
+    },
+    {
+      "title": {
+        "en": "The Hunger Games",
+        "fr": "Hunger Games",
+        "es": "Los juegos del hambre"
+      },
+      "author": "Suzanne Collins",
+      "year": 2008,
+      "audience": "ya",
+      "why": {
+        "en": "Katniss’s on-camera romance with Peeta in the arena complicates what she feels for Gale, her hunting partner back home.",
+        "fr": "La romance que Katniss joue devant les caméras avec Peeta brouille ce qu’elle ressent pour Gale, son compagnon de chasse resté au district.",
+        "es": "El romance que Katniss interpreta ante las cámaras con Peeta enturbia lo que siente por Gale, su compañero de caza en el distrito."
+      }
+    },
+    {
+      "title": {
+        "en": "The Summer I Turned Pretty",
+        "fr": "L’Été où je suis devenue jolie",
+        "es": "El verano en que me enamoré"
+      },
+      "author": "Jenny Han",
+      "year": 2009,
+      "audience": "ya",
+      "why": {
+        "en": "Every summer at the beach house, Belly finds herself caught between the brothers Conrad and Jeremiah.",
+        "fr": "Chaque été dans la maison au bord de la mer, Belly se retrouve prise entre deux frères, Conrad et Jeremiah.",
+        "es": "Cada verano en la casa de la playa, Belly se ve atrapada entre los hermanos Conrad y Jeremiah."
+      }
+    },
+    {
+      "title": {
+        "en": "Clockwork Angel",
+        "fr": "L’Ange mécanique",
+        "es": "Ángel mecánico"
+      },
+      "author": "Cassandra Clare",
+      "year": 2010,
+      "audience": "ya",
+      "why": {
+        "en": "In Victorian London, Tessa grows close to Will and Jem, two Shadowhunters who are also each other’s closest friend.",
+        "fr": "Dans le Londres victorien, Tessa se rapproche de Will et Jem, deux Chasseurs d’Ombres qui sont aussi les meilleurs amis du monde.",
+        "es": "En el Londres victoriano, Tessa se acerca a Will y Jem, dos cazadores de sombras que además son inseparables."
+      }
+    },
+    {
+      "title": {
+        "en": "Shadow and Bone",
+        "fr": "Shadow and Bone",
+        "es": "Sombra y hueso"
+      },
+      "author": "Leigh Bardugo",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "Alina is pulled between Mal, her childhood friend, and the Darkling, the powerful Grisha who sees what she could become.",
+        "fr": "Alina oscille entre Mal, son ami d’enfance, et le Darkling, le puissant Grisha qui voit ce qu’elle pourrait devenir.",
+        "es": "Alina se debate entre Mal, su amigo de la infancia, y el Oscuro, el poderoso Grisha que ve en lo que podría convertirse."
+      }
+    },
+    {
+      "title": {
+        "en": "The Selection",
+        "fr": "La Sélection",
+        "es": "La selección"
+      },
+      "author": "Kiera Cass",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "America enters a televised contest for Prince Maxon’s hand while Aspen, the boy she loved back home, is still in the picture.",
+        "fr": "America participe à un concours télévisé pour épouser le prince Maxon alors qu’Aspen, son amour secret, n’a pas dit son dernier mot.",
+        "es": "America entra en un concurso televisado por la mano del príncipe Maxon mientras Aspen, el chico al que quería en casa, sigue presente."
+      }
+    },
+    {
+      "title": {
+        "en": "Throne of Glass",
+        "fr": "Le Trône de verre",
+        "es": "Trono de cristal"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "The assassin Celaena fights for her freedom while both the crown prince and the captain of the guard take a close interest in her.",
+        "fr": "L’assassin Celaena se bat pour sa liberté pendant que le prince héritier et le capitaine de la garde s’intéressent de près à elle.",
+        "es": "La asesina Celaena lucha por su libertad mientras el príncipe heredero y el capitán de la guardia se interesan por ella."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Thorns and Roses",
+        "fr": "Un palais d’épines et de roses",
+        "es": "Una corte de rosas y espinas"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2015,
+      "audience": "adult",
+      "why": {
+        "en": "Feyre falls for Tamlin in his faerie court, while the High Lord of the Night Court lurks at the edges of her story.",
+        "fr": "Feyre tombe amoureuse de Tamlin dans sa cour féerique, tandis que le Grand Seigneur de la Cour de la Nuit rôde en marge de son histoire.",
+        "es": "Feyre se enamora de Tamlin en su corte feérica, mientras el Gran Señor de la Corte Noche ronda los márgenes de su historia."
+      }
+    },
+    {
+      "title": {
+        "en": "One True Loves",
+        "fr": "Le(s) vrai(es) amour(s)",
+        "es": "Los dos amores de mi vida"
+      },
+      "author": "Taylor Jenkins Reid",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Emma has rebuilt her life and is engaged again when the husband she believed lost at sea is found alive.",
+        "fr": "Emma a refait sa vie et s’apprête à se remarier quand le mari qu’elle croyait disparu en mer est retrouvé vivant.",
+        "es": "Emma ha rehecho su vida y está prometida de nuevo cuando aparece vivo el marido al que daba por perdido en el mar."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Love Triangle Books: 10 Best Reads and Meaning",
+      "description": "What a love triangle is in fiction, why readers pick teams, and 10 books built around one, from Wuthering Heights to The Summer I Turned Pretty.",
+      "h1": "Love triangle: what it means and the best books",
+      "lede": "A love triangle is a romance plot where one character is torn between two possible partners, or where two characters compete for the same person. The tension comes from the choice: each option says something different about who the main character wants to become.",
+      "meaning": "<p>The classic shape is one heroine and two very different suitors: the childhood friend and the dangerous stranger, the safe choice and the passionate one, the boy from home and the boy from the new world. Other shapes exist too, with a hero choosing between two women, two friends loving the same person, or a triangle that resolves into a polyamorous ending. In YA dystopia and fantasy, the two love interests often stand for the two sides of a larger conflict, so the romantic choice doubles as a political one.</p><p>Triangles are as old as storytelling, from Arthur, Guinevere and Lancelot to <em>Wuthering Heights</em>. They peaked in 2000s and 2010s YA, when <em>Twilight</em> and <em>The Hunger Games</em> turned “Team Edward” and “Team Peeta” into fandom identities. Readers love them for the debate and the investment: you pick a side, you argue for it, and you read on to find out whether the author agrees. Readers who dislike them usually dislike the indecision, which is why the best triangles make both options genuinely tempting.</p>",
+      "tips": "<p>Look for blurbs that set up two names around one character, or describe a choice “between” two people. Fan debates and “team” labels are a reliable signal. Love triangles often unfold as a <strong>slow burn</strong>, since the choice has to be delayed, overlap with <strong>second chance</strong> when one side of the triangle is an old love, and run through <strong>chosen one</strong> fantasy, where each suitor stands for a different future. In Reliure, tag books with this trope and see whether it ranks among your favourites of the year or the ones you rated lowest.</p>",
+      "faq": [
+        {
+          "q": "What is a love triangle in books?",
+          "a": "It is a romantic setup involving three characters, usually one person torn between two potential partners. The story builds tension around which relationship will win out."
+        },
+        {
+          "q": "Why do some readers dislike love triangles?",
+          "a": "Mostly because a weak triangle can make the main character seem indecisive or make one love interest an obvious placeholder. Triangles work best when both options are real and the choice reveals something about the character."
+        },
+        {
+          "q": "Does a love triangle always end with one couple?",
+          "a": "Usually, but not always. Most end with a choice, some end with one option removed by the plot, and a growing number of romances resolve the triangle into a polyamorous relationship."
+        },
+        {
+          "q": "What is the difference between a love triangle and a love square?",
+          "a": "A love triangle has three people; a love square or love quadrilateral adds a fourth, so two couples’ feelings cross. Squares are rarer and usually played for comedy or ensemble drama."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres triangle amoureux : les 10 meilleurs et définition",
+      "description": "Ce qu’est un triangle amoureux, pourquoi les lecteurs choisissent leur camp, et 10 livres construits autour, des Hauts de Hurlevent à Hunger Games.",
+      "h1": "Triangle amoureux : définition et meilleurs livres",
+      "lede": "Un triangle amoureux est une intrigue où un personnage hésite entre deux partenaires possibles, ou où deux personnages se disputent la même personne. La tension vient du choix : chaque option dit quelque chose de différent sur la personne que le héros veut devenir.",
+      "meaning": "<p>La forme classique : une héroïne et deux prétendants très différents. L’ami d’enfance et l’inconnu dangereux, le choix raisonnable et le choix passionné, le garçon de chez soi et celui du nouveau monde. D’autres formes existent : un héros qui hésite entre deux femmes, deux amis amoureux de la même personne, ou un triangle qui se résout en relation polyamoureuse. En dystopie et en fantasy young adult, les deux prétendants incarnent souvent les deux camps d’un conflit plus large, si bien que le choix amoureux devient aussi un choix politique.</p><p>Le triangle est aussi vieux que la fiction, d’Arthur, Guenièvre et Lancelot jusqu’aux <em>Hauts de Hurlevent</em>. Il a connu son apogée dans le young adult des années 2000 et 2010, quand <em>Twilight</em> et <em>Hunger Games</em> ont fait de « Team Edward » et « Team Peeta » de véritables identités de fans. Les lecteurs l’aiment pour le débat : on choisit son camp, on le défend, et on lit la suite pour savoir si l’autrice est d’accord. Ceux qui le détestent reprochent surtout l’indécision, d’où l’importance de deux options vraiment tentantes.</p>",
+      "tips": "<p>Repérez les résumés qui placent deux prénoms autour d’un personnage ou qui évoquent un choix « entre » deux personnes. Les débats de fans et les « teams » sont un bon indice. Le triangle amoureux se déploie souvent en <strong>slow burn</strong>, puisque le choix doit être retardé, croise la <strong>seconde chance</strong> quand l’un des prétendants est un ancien amour, et traverse la fantasy de l’<strong>élu·e</strong>, où chaque prétendant représente un avenir différent. Dans Reliure, taguez vos lectures avec ce trope pour voir s’il se classe parmi vos favoris de l’année ou parmi vos moins bonnes notes.</p>",
+      "faq": [
+        {
+          "q": "Qu’est-ce qu’un triangle amoureux en littérature ?",
+          "a": "C’est une configuration romantique entre trois personnages, le plus souvent une personne partagée entre deux partenaires possibles. L’histoire construit sa tension autour de la relation qui l’emportera."
+        },
+        {
+          "q": "Pourquoi certains lecteurs n’aiment pas les triangles amoureux ?",
+          "a": "Surtout parce qu’un triangle mal construit rend le personnage principal indécis, ou fait de l’un des prétendants un simple faire-valoir. Les meilleurs triangles proposent deux options sincères."
+        },
+        {
+          "q": "Un triangle amoureux se termine-t-il toujours par un couple ?",
+          "a": "Le plus souvent, mais pas toujours. La plupart se terminent par un choix, certains par la disparition d’une option, et de plus en plus de romances le résolvent en relation polyamoureuse."
+        },
+        {
+          "q": "Quelle différence entre triangle et carré amoureux ?",
+          "a": "Le triangle implique trois personnes ; le carré en ajoute une quatrième, et les sentiments de deux couples se croisent. Le carré est plus rare et sert souvent la comédie ou les récits choraux."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros con triángulo amoroso: los 10 mejores y qué es",
+      "description": "Qué es un triángulo amoroso en la ficción, por qué los lectores eligen bando y 10 libros construidos en torno a uno, de Cumbres borrascosas a Crepúsculo.",
+      "h1": "Triángulo amoroso: qué significa y los mejores libros",
+      "lede": "Un triángulo amoroso es una trama en la que un personaje duda entre dos posibles parejas, o en la que dos personajes compiten por la misma persona. La tensión está en la elección: cada opción dice algo distinto sobre quién quiere ser el protagonista.",
+      "meaning": "<p>La forma clásica es una protagonista y dos pretendientes muy distintos: el amigo de la infancia y el desconocido peligroso, la opción segura y la apasionada, el chico de casa y el del mundo nuevo. Hay otras formas: un protagonista que duda entre dos mujeres, dos amigos enamorados de la misma persona o un triángulo que termina en una relación poliamorosa. En la distopía y la fantasía juvenil, los dos pretendientes suelen representar los dos bandos de un conflicto mayor, así que la elección amorosa también es política.</p><p>El triángulo es tan antiguo como la ficción, de Arturo, Ginebra y Lancelot a <em>Cumbres borrascosas</em>. Vivió su apogeo en la literatura juvenil de los 2000 y 2010, cuando <em>Crepúsculo</em> y <em>Los juegos del hambre</em> convirtieron «Team Edward» y «Team Peeta» en identidades de fandom. Gusta por el debate: eliges bando, lo defiendes y sigues leyendo para ver si la autora está de acuerdo. A quien no le gusta suele molestarle la indecisión, por eso los mejores triángulos hacen que las dos opciones tienten de verdad.</p>",
+      "tips": "<p>Busca sinopsis que coloquen dos nombres alrededor de un personaje o que hablen de elegir «entre» dos personas. Los debates de fans y los «teams» son buena pista. El triángulo amoroso suele desarrollarse como <strong>slow burn</strong>, porque la elección tiene que retrasarse, se cruza con la <strong>segunda oportunidad</strong> cuando uno de los lados es un amor antiguo y atraviesa la fantasía del <strong>elegido/a</strong>, donde cada pretendiente representa un futuro distinto. En Reliure, etiqueta tus lecturas con este tropo para ver si está entre tus favoritos del año o entre tus notas más bajas.</p>",
+      "faq": [
+        {
+          "q": "¿Qué es un triángulo amoroso en los libros?",
+          "a": "Es una situación romántica entre tres personajes, normalmente una persona dividida entre dos posibles parejas. La historia construye su tensión en torno a qué relación ganará."
+        },
+        {
+          "q": "¿Por qué a algunos lectores no les gustan los triángulos amorosos?",
+          "a": "Sobre todo porque un triángulo mal planteado hace que la protagonista parezca indecisa o convierte a uno de los pretendientes en relleno. Los mejores ofrecen dos opciones creíbles."
+        },
+        {
+          "q": "¿Un triángulo amoroso siempre termina en pareja?",
+          "a": "Casi siempre, pero no siempre. La mayoría acaba con una elección, algunos con una opción eliminada por la trama, y cada vez más novelas lo resuelven con una relación poliamorosa."
+        },
+        {
+          "q": "¿Qué diferencia hay entre triángulo y cuadrado amoroso?",
+          "a": "El triángulo implica a tres personas; el cuadrado suma una cuarta y cruza los sentimientos de dos parejas. Es menos habitual y suele usarse en comedia o en historias corales."
+        }
+      ]
+    }
+  }
+}

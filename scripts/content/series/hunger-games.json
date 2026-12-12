@@ -1,0 +1,195 @@
+{
+  "slug": "hunger-games",
+  "author": "Suzanne Collins",
+  "group": "young-adult",
+  "status": "complete",
+  "source": {
+    "url": "https://www.scholastic.com/hungergames/",
+    "label": {
+      "en": "Scholastic’s Hunger Games page",
+      "fr": "Page Hunger Games de Scholastic",
+      "es": "Página de Los juegos del hambre de Scholastic"
+    }
+  },
+  "name": {
+    "en": "The Hunger Games",
+    "fr": "Hunger Games",
+    "es": "Los juegos del hambre"
+  },
+  "short": null,
+  "tropes": [
+    "love-triangle",
+    "chosen-one",
+    "forced-proximity"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2008,
+      "kind": "novel",
+      "title": {
+        "en": "The Hunger Games",
+        "fr": "Hunger Games",
+        "es": "Los juegos del hambre"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2009,
+      "kind": "novel",
+      "title": {
+        "en": "Catching Fire",
+        "fr": "L’Embrasement",
+        "es": "En llamas"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2010,
+      "kind": "novel",
+      "title": {
+        "en": "Mockingjay",
+        "fr": "La Révolte",
+        "es": "Sinsajo"
+      }
+    },
+    {
+      "number": "4",
+      "year": 2020,
+      "kind": "prequel",
+      "title": {
+        "en": "The Ballad of Songbirds and Snakes",
+        "fr": "La Ballade du serpent et de l’oiseau chanteur",
+        "es": "Balada de pájaros cantores y serpientes"
+      },
+      "note": {
+        "en": "Set 64 years before The Hunger Games, during the 10th Games.",
+        "fr": "Se déroule 64 ans avant Hunger Games, pendant les 10e Jeux.",
+        "es": "Transcurre 64 años antes de Los juegos del hambre, durante los 10.º Juegos."
+      }
+    },
+    {
+      "number": "5",
+      "year": 2025,
+      "kind": "prequel",
+      "title": {
+        "en": "Sunrise on the Reaping",
+        "fr": "Lever de soleil sur la moisson",
+        "es": "Amanecer en la cosecha"
+      },
+      "note": {
+        "en": "Set 24 years before The Hunger Games, during the 50th Games.",
+        "fr": "Se déroule 24 ans avant Hunger Games, pendant les 50e Jeux.",
+        "es": "Transcurre 24 años antes de Los juegos del hambre, durante los 50.º Juegos."
+      }
+    }
+  ],
+  "other_orders": [
+    {
+      "name": {
+        "en": "Chronological order",
+        "fr": "Ordre chronologique",
+        "es": "Orden cronológico"
+      },
+      "titles": [
+        "The Ballad of Songbirds and Snakes",
+        "Sunrise on the Reaping",
+        "The Hunger Games",
+        "Catching Fire",
+        "Mockingjay"
+      ]
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Hunger Games Reading Order: All 5 Books in Order",
+      "description": "All 5 Hunger Games books in order: the trilogy from The Hunger Games (2008), then the prequels Ballad of Songbirds and Snakes and Sunrise on the Reaping.",
+      "h1": "The Hunger Games reading order",
+      "lede": "There are five Hunger Games books: the original trilogy (2008–2010) and two prequels (2020 and 2025). Start with The Hunger Games and read them in publication order; the prequels are richer once you know the trilogy.",
+      "about": "<p>In Panem, a nation built on the ruins of North America, the Capitol forces each of its twelve districts to send two teenagers every year to the Hunger Games, a televised fight to the death. When her twelve-year-old sister’s name is drawn, sixteen-year-old Katniss Everdeen of District 12 volunteers to take her place.</p><p>Suzanne Collins published the trilogy with Scholastic between 2008 and 2010; it is young adult dystopian fiction, narrated by Katniss in the first person. Collins returned to Panem with two prequels: <em>The Ballad of Songbirds and Snakes</em> in 2020 and <em>Sunrise on the Reaping</em> in 2025.</p>",
+      "advice": "<p>Read the trilogy first, then the prequels in the order they came out. <em>The Ballad of Songbirds and Snakes</em> follows a young Coriolanus Snow during the 10th Hunger Games, and <em>Sunrise on the Reaping</em> follows a teenage Haymitch Abernathy, Katniss’s future mentor, during the 50th Games. Both were written for readers who already know the trilogy, and much of their weight comes from knowing what these characters become.</p><p>If you are rereading, the chronological order starts with <em>Ballad</em>, then <em>Sunrise</em>, then the trilogy. No further Hunger Games book has been announced.</p>",
+      "faq": [
+        {
+          "q": "How many Hunger Games books are there?",
+          "a": "Five: the trilogy The Hunger Games, Catching Fire and Mockingjay (2008–2010), and the prequels The Ballad of Songbirds and Snakes (2020) and Sunrise on the Reaping (2025)."
+        },
+        {
+          "q": "Should I read the Hunger Games prequels first?",
+          "a": "No. Start with the trilogy. The prequels are set decades earlier but were written for readers who already know Katniss’s story and how it ends for the characters they feature."
+        },
+        {
+          "q": "What is the chronological order of the Hunger Games?",
+          "a": "The Ballad of Songbirds and Snakes (10th Games), Sunrise on the Reaping (50th Games), then The Hunger Games, Catching Fire and Mockingjay (74th Games onward)."
+        },
+        {
+          "q": "What age are the Hunger Games books for?",
+          "a": "They are young adult novels, usually recommended from about 12. There is no sexual content, but the violence, including children killing children, is central to the story."
+        },
+        {
+          "q": "Have all the Hunger Games books been made into movies?",
+          "a": "Yes. The trilogy became four films (2012–2015), The Ballad of Songbirds and Snakes was released in 2023, and The Hunger Games: Sunrise on the Reaping opened in theaters on November 20, 2026."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Hunger Games : les 5 tomes dans l’ordre",
+      "description": "Les 5 livres Hunger Games dans l’ordre : la trilogie à partir de Hunger Games (2008), puis La Ballade du serpent et Lever de soleil sur la moisson.",
+      "h1": "Ordre de lecture de Hunger Games",
+      "lede": "Hunger Games compte cinq livres : la trilogie d’origine (2008-2010) et deux préquels (2020 et 2025). Commencez par Hunger Games et suivez l’ordre de parution : les préquels prennent tout leur sens quand on connaît la trilogie.",
+      "about": "<p>À Panem, pays bâti sur les ruines de l’Amérique du Nord, le Capitole oblige chacun de ses douze districts à envoyer chaque année deux adolescents aux Hunger Games, un combat à mort télévisé. Quand le nom de sa petite sœur de douze ans est tiré au sort, Katniss Everdeen, seize ans, du district 12, se porte volontaire à sa place.</p><p>Suzanne Collins publie la trilogie entre 2008 et 2010 ; en français, elle paraît chez Pocket Jeunesse. C’est une dystopie pour ados (young adult), racontée par Katniss à la première personne. L’autrice revient à Panem avec deux préquels : <em>La Ballade du serpent et de l’oiseau chanteur</em> en 2020 et <em>Lever de soleil sur la moisson</em> en 2025.</p>",
+      "advice": "<p>Lisez d’abord la trilogie, puis les préquels dans leur ordre de parution. <em>La Ballade du serpent et de l’oiseau chanteur</em> suit le jeune Coriolanus Snow pendant les 10e Hunger Games, et <em>Lever de soleil sur la moisson</em> suit Haymitch Abernathy, futur mentor de Katniss, adolescent pendant les 50e Jeux. Les deux ont été écrits pour des lecteurs qui connaissent déjà la trilogie : leur force vient en grande partie de ce que l’on sait du destin de ces personnages.</p><p>Pour une relecture, l’ordre chronologique commence par <em>La Ballade</em>, puis <em>Lever de soleil sur la moisson</em>, puis la trilogie. Aucun autre livre Hunger Games n’a été annoncé.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de livres Hunger Games ?",
+          "a": "Cinq : la trilogie Hunger Games, L’Embrasement et La Révolte (2008-2010), et les préquels La Ballade du serpent et de l’oiseau chanteur (2020) et Lever de soleil sur la moisson (2025)."
+        },
+        {
+          "q": "Faut-il lire les préquels de Hunger Games en premier ?",
+          "a": "Non. Commencez par la trilogie. Les préquels se passent des décennies plus tôt, mais ils ont été écrits pour des lecteurs qui connaissent déjà l’histoire de Katniss et le sort des personnages qu’ils mettent en scène."
+        },
+        {
+          "q": "Quel est l’ordre chronologique de Hunger Games ?",
+          "a": "La Ballade du serpent et de l’oiseau chanteur (10e Jeux), Lever de soleil sur la moisson (50e Jeux), puis Hunger Games, L’Embrasement et La Révolte (à partir des 74e Jeux)."
+        },
+        {
+          "q": "À partir de quel âge lire Hunger Games ?",
+          "a": "Ce sont des romans young adult, généralement conseillés dès 12 ou 13 ans. Il n’y a pas de scènes de sexe, mais la violence, y compris entre enfants, est au cœur de l’histoire."
+        },
+        {
+          "q": "Tous les livres Hunger Games ont-ils été adaptés au cinéma ?",
+          "a": "Oui. La trilogie a donné quatre films (2012-2015), La Ballade du serpent et de l’oiseau chanteur est sorti en 2023 et Lever de soleil sur la moisson est arrivé en salles en novembre 2026."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de Los juegos del hambre: los 5 libros",
+      "description": "Los 5 libros de Los juegos del hambre en orden: la trilogía desde Los juegos del hambre (2008) y luego las precuelas Balada y Amanecer en la cosecha.",
+      "h1": "Orden de lectura de Los juegos del hambre",
+      "lede": "Los juegos del hambre tiene cinco libros: la trilogía original (2008-2010) y dos precuelas (2020 y 2025). Empieza por Los juegos del hambre y sigue el orden de publicación: las precuelas se disfrutan más cuando ya conoces la trilogía.",
+      "about": "<p>En Panem, un país levantado sobre las ruinas de Norteamérica, el Capitolio obliga a cada uno de sus doce distritos a enviar cada año a dos adolescentes a los Juegos del Hambre, una lucha a muerte televisada. Cuando sale elegido el nombre de su hermana de doce años, Katniss Everdeen, de dieciséis y del Distrito 12, se ofrece voluntaria para ocupar su lugar.</p><p>Suzanne Collins publicó la trilogía entre 2008 y 2010; en español la edita Molino. Es una distopía juvenil narrada por Katniss en primera persona. La autora volvió a Panem con dos precuelas: <em>Balada de pájaros cantores y serpientes</em> en 2020 y <em>Amanecer en la cosecha</em> en 2025.</p>",
+      "advice": "<p>Lee primero la trilogía y después las precuelas en el orden en que salieron. <em>Balada de pájaros cantores y serpientes</em> sigue a un joven Coriolanus Snow durante los 10.º Juegos del Hambre, y <em>Amanecer en la cosecha</em> a un Haymitch Abernathy adolescente, futuro mentor de Katniss, durante los 50.º Juegos. Las dos están escritas para quien ya conoce la trilogía, y gran parte de su fuerza viene de saber en qué se convierten esos personajes.</p><p>Si vas a releer, el orden cronológico empieza por <em>Balada</em>, sigue con <em>Amanecer en la cosecha</em> y termina con la trilogía. No se ha anunciado ningún otro libro de la saga.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Los juegos del hambre?",
+          "a": "Cinco: la trilogía Los juegos del hambre, En llamas y Sinsajo (2008-2010), y las precuelas Balada de pájaros cantores y serpientes (2020) y Amanecer en la cosecha (2025)."
+        },
+        {
+          "q": "¿Hay que leer primero las precuelas?",
+          "a": "No. Empieza por la trilogía. Las precuelas transcurren décadas antes, pero están escritas para lectores que ya conocen la historia de Katniss y el destino de sus protagonistas."
+        },
+        {
+          "q": "¿Cuál es el orden cronológico de Los juegos del hambre?",
+          "a": "Balada de pájaros cantores y serpientes (10.º Juegos), Amanecer en la cosecha (50.º Juegos), y luego Los juegos del hambre, En llamas y Sinsajo (desde los 74.º Juegos)."
+        },
+        {
+          "q": "¿Para qué edad es Los juegos del hambre?",
+          "a": "Son novelas juveniles, recomendadas en general a partir de 12 años. No hay contenido sexual, pero la violencia, incluida la de niños contra niños, es el centro de la historia."
+        },
+        {
+          "q": "¿Todos los libros tienen película?",
+          "a": "Sí. La trilogía se adaptó en cuatro películas (2012-2015), Balada de pájaros cantores y serpientes se estrenó en 2023 y Amanecer en la cosecha llegó a los cines en noviembre de 2026."
+        }
+      ]
+    }
+  }
+}

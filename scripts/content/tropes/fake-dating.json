@@ -1,0 +1,219 @@
+{
+  "id": "fake-dating",
+  "genre": "romance",
+  "name": {
+    "en": "Fake dating",
+    "fr": "Fake dating",
+    "es": "Fake dating"
+  },
+  "related": [
+    "forced-proximity",
+    "grumpy-sunshine",
+    "only-one-bed"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Love Hypothesis",
+        "fr": "Love Hypothesis",
+        "es": "La hipótesis del amor"
+      },
+      "author": "Ali Hazelwood",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "To convince her best friend she’s moved on, a PhD student kisses the first man she sees, a notoriously difficult professor, who agrees to play along.",
+        "fr": "Pour convaincre sa meilleure amie qu’elle est passée à autre chose, une doctorante embrasse le premier homme venu, un professeur réputé infréquentable, qui accepte de jouer le jeu.",
+        "es": "Para convencer a su mejor amiga de que ha pasado página, una doctoranda besa al primer hombre que ve, un profesor famoso por su mal carácter, que acepta seguirle el juego."
+      }
+    },
+    {
+      "title": {
+        "en": "To All the Boys I’ve Loved Before",
+        "fr": "À tous les garçons que j’ai aimés…",
+        "es": "A todos los chicos de los que me enamoré"
+      },
+      "author": "Jenny Han",
+      "year": 2014,
+      "audience": "ya",
+      "why": {
+        "en": "After Lara Jean’s secret love letters are mailed out, she starts a pretend relationship with one recipient to hide her feelings for another.",
+        "fr": "Quand les lettres d’amour secrètes de Lara Jean sont envoyées, elle entame une fausse relation avec l’un des destinataires pour cacher ses sentiments pour un autre.",
+        "es": "Cuando las cartas de amor secretas de Lara Jean llegan a sus destinatarios, empieza una relación fingida con uno de ellos para ocultar lo que siente por otro."
+      }
+    },
+    {
+      "title": {
+        "en": "The Duke and I",
+        "fr": "Daphné et le duc",
+        "es": "El duque y yo"
+      },
+      "author": "Julia Quinn",
+      "year": 2000,
+      "audience": "adult",
+      "why": {
+        "en": "In Regency London, Daphne Bridgerton and the Duke of Hastings stage a courtship: his interest makes her more desirable, and it keeps the matchmaking mothers away from him.",
+        "fr": "Dans le Londres de la Régence, Daphné Bridgerton et le duc de Hastings simulent une cour : l’intérêt du duc la rend plus désirable, et elle tient les mères marieuses à distance de lui.",
+        "es": "En el Londres de la Regencia, Daphne Bridgerton y el duque de Hastings fingen un cortejo: el interés de él la hace más deseable y a él le libra de las madres casamenteras."
+      }
+    },
+    {
+      "title": {
+        "en": "The Unhoneymooners",
+        "fr": "L’anti-lune de miel",
+        "es": "Una luna sin miel"
+      },
+      "author": "Christina Lauren",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "Two sworn enemies have to pose as newlyweds to keep a free honeymoon in Maui, and the act gets harder to keep up.",
+        "fr": "Deux ennemis jurés doivent se faire passer pour de jeunes mariés pour profiter d’une lune de miel gratuite à Maui, et la comédie devient de plus en plus difficile à tenir.",
+        "es": "Dos enemigos declarados tienen que hacerse pasar por recién casados para disfrutar de una luna de miel gratis en Maui, y la farsa cada vez cuesta más."
+      }
+    },
+    {
+      "title": {
+        "en": "Funny Story",
+        "fr": "Funny Story",
+        "es": "Funny Story"
+      },
+      "author": "Emily Henry",
+      "year": 2024,
+      "audience": "adult",
+      "why": {
+        "en": "Two people dumped by their partners, who are now with each other, pretend to be a couple so they can face the wedding.",
+        "fr": "Deux personnes larguées par leurs partenaires, désormais en couple ensemble, font semblant d’être amoureuses pour affronter le mariage.",
+        "es": "Dos personas abandonadas por sus parejas, que ahora están juntas, fingen ser pareja para poder enfrentarse a la boda."
+      }
+    },
+    {
+      "title": {
+        "en": "The Cheat Sheet",
+        "fr": "The Cheat Sheet",
+        "es": "Las reglas del juego"
+      },
+      "author": "Sarah Adams",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "When a video makes the world believe a football star and his best friend are together, they keep up the story, and the line between pretend and real blurs.",
+        "fr": "Quand une vidéo fait croire au monde entier qu’une star du football américain et sa meilleure amie sont en couple, ils jouent le jeu, et la frontière entre faux et vrai s’efface.",
+        "es": "Cuando un vídeo hace creer a todo el mundo que una estrella del fútbol americano y su mejor amiga están juntos, mantienen la historia y la línea entre lo fingido y lo real se difumina."
+      }
+    },
+    {
+      "title": {
+        "en": "Red, White & Royal Blue",
+        "fr": "Red, White & Royal Blue",
+        "es": "Rojo, blanco y sangre azul"
+      },
+      "author": "Casey McQuiston",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "After a public incident, the US president’s son and a British prince must stage a friendship for the cameras, even though they can’t stand each other.",
+        "fr": "Après un incident public, le fils de la présidente des États-Unis et un prince britannique doivent jouer les meilleurs amis devant les caméras alors qu’ils ne se supportent pas.",
+        "es": "Tras un incidente público, el hijo de la presidenta de Estados Unidos y un príncipe británico tienen que fingir una amistad ante las cámaras aunque no se soportan."
+      },
+      "untranslated": [
+        "fr"
+      ]
+    },
+    {
+      "title": {
+        "en": "Love, Theoretically",
+        "fr": "Love, Theoretically",
+        "es": "La teoría del amor"
+      },
+      "author": "Ali Hazelwood",
+      "year": 2023,
+      "audience": "adult",
+      "why": {
+        "en": "A physicist who earns extra money as a fake girlfriend for hire finds her two lives colliding when a client’s brother turns out to hold her career in his hands.",
+        "fr": "Une physicienne qui arrondit ses fins de mois comme fausse petite amie à louer voit ses deux vies se percuter quand le frère d’un client se révèle tenir sa carrière entre ses mains.",
+        "es": "Una física que gana un dinero extra como novia falsa de alquiler ve chocar sus dos vidas cuando el hermano de un cliente resulta tener su carrera en sus manos."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Fake Dating Books: 8 Best Reads and Meaning",
+      "description": "What fake dating means in romance, why the pretend relationship works so well, and 8 of the best fake dating books, from Bridgerton to Ali Hazelwood.",
+      "h1": "Fake dating: what it means and the best books",
+      "lede": "Fake dating is a romance trope in which two characters pretend to be a couple for a practical reason, and the feelings they are faking slowly become real.",
+      "meaning": "<p>In <strong>fake dating</strong>, the pretend relationship is a deal: one needs a date for a wedding, the other wants to make an ex jealous, avoid matchmakers or save face. Variations include the fake engagement, the fake marriage and, in historical romance, the staged courtship. The rules are usually spelled out early (no feelings, an end date, a list of allowed touches) precisely so the reader can watch them being broken.</p><p>The trope is a staple of Regency romance, where a staged courtship could change a woman’s prospects overnight, and of romantic comedy films. Readers love it for its built-in irony: the characters perform intimacy in public before they admit it in private, and every “it’s just for show” moment carries a double meaning.</p>",
+      "tips": "<p>Weddings, family holidays and work events are the classic stages for a fake relationship, so look for premises that start with one. Fake dating pairs naturally with <strong>forced proximity</strong>, since keeping up the act means spending time together; with <strong>grumpy × sunshine</strong>, a favourite pairing for the mismatched couple; and with <strong>only one bed</strong>, the inevitable moment when the act follows them into a hotel room. Tagging your reads shows you which combinations you love most.</p>",
+      "faq": [
+        {
+          "q": "What does fake dating mean?",
+          "a": "It describes a romance in which two characters agree to pretend to be a couple, to attend an event, fool family or protect a reputation, and gradually develop real feelings."
+        },
+        {
+          "q": "What is the difference between fake dating and a marriage of convenience?",
+          "a": "In fake dating, the relationship itself is a lie told to others. In a marriage of convenience, the marriage is real and legal, but entered for practical reasons rather than love."
+        },
+        {
+          "q": "Are fake dating books spicy?",
+          "a": "Some are, many aren’t. To All the Boys I’ve Loved Before is very mild, while several adult rom-coms are steamier. The trope itself is neutral on heat level."
+        },
+        {
+          "q": "Why do readers love fake dating?",
+          "a": "Because it lets characters act out intimacy before they admit to it. The reader knows long before the couple does that the pretence has stopped being pretend."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres fake dating : les 8 meilleurs et définition",
+      "description": "Ce que veut dire fake dating en romance, pourquoi la fausse relation fonctionne si bien et 8 des meilleurs livres, de Daphné et le duc à Hazelwood.",
+      "h1": "Fake dating : définition et meilleurs livres",
+      "lede": "Le fake dating (« faux couple ») est un trope de romance où deux personnages font semblant d’être ensemble pour une raison pratique, jusqu’à ce que les sentiments qu’ils simulent deviennent réels.",
+      "meaning": "<p>Dans un <strong>fake dating</strong>, la fausse relation est un marché : l’un a besoin d’un cavalier pour un mariage, l’autre veut rendre un ex jaloux, échapper aux entremetteuses ou sauver la face. Les variantes incluent les fausses fiançailles, le faux mariage et, en romance historique, la cour simulée. Les règles sont souvent posées dès le début (pas de sentiments, une date de fin, une liste de gestes autorisés) précisément pour qu’on les voie voler en éclats.</p><p>Le trope est un pilier de la romance Régence, où une cour bien mise en scène pouvait changer l’avenir d’une jeune femme du jour au lendemain, et des comédies romantiques au cinéma. On l’aime pour son ironie : les personnages jouent l’intimité en public avant de l’avouer en privé, et chaque « c’est juste pour la galerie » a un double sens.</p>",
+      "tips": "<p>Mariages, fêtes de famille et soirées d’entreprise sont les scènes classiques d’une fausse relation : cherchez les intrigues qui s’ouvrent sur l’une d’elles. Le fake dating se marie naturellement avec la <strong>forced proximity</strong>, puisque sauver les apparences oblige à passer du temps ensemble, avec le <strong>grumpy × sunshine</strong>, duo préféré des couples mal assortis, et avec le <strong>only one bed</strong>, le moment inévitable où la comédie les suit jusque dans une chambre d’hôtel. En étiquetant vos lectures, vous verrez quelles combinaisons vous plaisent le plus.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire fake dating ?",
+          "a": "L’expression désigne une romance où deux personnages acceptent de faire semblant d’être en couple, pour un événement, pour tromper leur famille ou protéger leur réputation, et finissent par éprouver de vrais sentiments."
+        },
+        {
+          "q": "Quelle différence entre fake dating et mariage de convenance ?",
+          "a": "Dans un fake dating, la relation elle-même est un mensonge raconté aux autres. Dans un mariage de convenance, le mariage est bien réel et légal, mais conclu pour des raisons pratiques plutôt que par amour."
+        },
+        {
+          "q": "Les livres fake dating sont-ils épicés ?",
+          "a": "Certains oui, beaucoup non. À tous les garçons que j’ai aimés… reste très sage, alors que plusieurs comédies romantiques adultes sont plus chaudes. Le trope ne dit rien du niveau de spice."
+        },
+        {
+          "q": "Pourquoi les lecteurs aiment-ils le fake dating ?",
+          "a": "Parce qu’il permet aux personnages de jouer l’intimité avant de l’assumer. Le lecteur sait bien avant eux que la comédie a cessé d’en être une."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros fake dating: los 8 mejores y significado",
+      "description": "Qué significa fake dating en la novela romántica, por qué funciona tan bien la relación fingida y 8 de los mejores libros, de El duque y yo a Hazelwood.",
+      "h1": "Fake dating: qué significa y los mejores libros",
+      "lede": "El fake dating («relación falsa») es un tropo romántico en el que dos personajes fingen ser pareja por un motivo práctico, y los sentimientos que fingen acaban siendo reales.",
+      "meaning": "<p>En un <strong>fake dating</strong>, la relación fingida es un trato: uno necesita acompañante para una boda, el otro quiere dar celos a un ex, librarse de las casamenteras o salvar las apariencias. Hay variantes como el falso compromiso, el falso matrimonio y, en la novela histórica, el cortejo fingido. Las reglas suelen quedar claras desde el principio (nada de sentimientos, una fecha de fin, una lista de gestos permitidos) justo para que veamos cómo se rompen.</p><p>El tropo es un clásico de la novela romántica de la Regencia, donde un cortejo bien escenificado podía cambiar el futuro de una joven de la noche a la mañana, y de las comedias románticas de cine. Gusta por su ironía: los personajes interpretan la intimidad en público antes de admitirla en privado, y cada «es solo de cara a la galería» tiene doble sentido.</p>",
+      "tips": "<p>Bodas, reuniones familiares y eventos de trabajo son los escenarios clásicos de una relación fingida, así que busca premisas que empiecen con uno de ellos. El fake dating combina de forma natural con la <strong>forced proximity</strong>, porque mantener la farsa obliga a pasar tiempo juntos; con el <strong>grumpy × sunshine</strong>, la pareja dispareja favorita; y con el <strong>only one bed</strong>, el momento inevitable en que la farsa los sigue hasta una habitación de hotel. Si etiquetas tus lecturas, verás qué combinaciones de tropos te gustan más.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa fake dating?",
+          "a": "Describe una historia de amor en la que dos personajes acuerdan fingir que son pareja, para ir a un evento, engañar a la familia o proteger su reputación, y poco a poco desarrollan sentimientos reales."
+        },
+        {
+          "q": "¿Qué diferencia hay entre fake dating y matrimonio de conveniencia?",
+          "a": "En el fake dating, la relación en sí es una mentira contada a los demás. En un matrimonio de conveniencia, el matrimonio es real y legal, pero se contrae por motivos prácticos y no por amor."
+        },
+        {
+          "q": "¿Los libros fake dating son picantes?",
+          "a": "Algunos sí, muchos no. A todos los chicos de los que me enamoré es muy suave, mientras que varias comedias románticas para adultos son más subidas de tono. El tropo no dice nada del picante."
+        },
+        {
+          "q": "¿Por qué gusta tanto el fake dating?",
+          "a": "Porque permite a los personajes interpretar la intimidad antes de reconocerla. El lector sabe mucho antes que ellos que la farsa ha dejado de ser una farsa."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "wheel-of-time",
+  "author": "Robert Jordan, Brandon Sanderson",
+  "group": "fantasy",
+  "status": "complete",
+  "source": {
+    "url": "https://us.macmillan.com/series/wheeloftime",
+    "label": {
+      "en": "Tor Books (Macmillan) series page",
+      "fr": "Page de la série chez Tor Books (Macmillan)",
+      "es": "Página de la serie en Tor Books (Macmillan)"
+    }
+  },
+  "name": {
+    "en": "The Wheel of Time",
+    "fr": "La Roue du temps",
+    "es": "La Rueda del Tiempo"
+  },
+  "short": "WoT",
+  "tropes": [
+    "chosen-one",
+    "found-family"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 1990,
+      "kind": "novel",
+      "title": {
+        "en": "The Eye of the World",
+        "fr": "L’Œil du monde",
+        "es": "El ojo del mundo"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1990,
+      "kind": "novel",
+      "title": {
+        "en": "The Great Hunt",
+        "fr": "La Grande Quête",
+        "es": "La gran cacería"
+      }
+    },
+    {
+      "number": "3",
+      "year": 1991,
+      "kind": "novel",
+      "title": {
+        "en": "The Dragon Reborn",
+        "fr": "Le Dragon réincarné",
+        "es": "El dragón renacido"
+      }
+    },
+    {
+      "number": "4",
+      "year": 1992,
+      "kind": "novel",
+      "title": {
+        "en": "The Shadow Rising",
+        "fr": "Un lever de ténèbres",
+        "es": "El ascenso de la Sombra"
+      }
+    },
+    {
+      "number": "5",
+      "year": 1993,
+      "kind": "novel",
+      "title": {
+        "en": "The Fires of Heaven",
+        "fr": "Les Feux du ciel",
+        "es": "Cielo en llamas"
+      }
+    },
+    {
+      "number": "6",
+      "year": 1994,
+      "kind": "novel",
+      "title": {
+        "en": "Lord of Chaos",
+        "fr": "Le Seigneur du chaos",
+        "es": "El señor del caos"
+      }
+    },
+    {
+      "number": "7",
+      "year": 1996,
+      "kind": "novel",
+      "title": {
+        "en": "A Crown of Swords",
+        "fr": "Une couronne d’épées",
+        "es": "La corona de espadas"
+      }
+    },
+    {
+      "number": "8",
+      "year": 1998,
+      "kind": "novel",
+      "title": {
+        "en": "The Path of Daggers",
+        "fr": "Le Chemin des dagues",
+        "es": "El camino de dagas"
+      }
+    },
+    {
+      "number": "9",
+      "year": 2000,
+      "kind": "novel",
+      "title": {
+        "en": "Winter’s Heart",
+        "fr": "Le Cœur de l’hiver",
+        "es": "El corazón del invierno"
+      }
+    },
+    {
+      "number": "10",
+      "year": 2003,
+      "kind": "novel",
+      "title": {
+        "en": "Crossroads of Twilight",
+        "fr": "Le Carrefour du crépuscule",
+        "es": "Encrucijada en el crepúsculo"
+      }
+    },
+    {
+      "number": "0",
+      "year": 2004,
+      "kind": "prequel",
+      "title": {
+        "en": "New Spring",
+        "fr": "Nouveau Printemps",
+        "es": "Nueva primavera"
+      },
+      "note": {
+        "en": "Set 20 years before book 1; published here, between books 10 and 11.",
+        "fr": "Se déroule 20 ans avant le tome 1 ; paru ici, entre les tomes 10 et 11.",
+        "es": "Transcurre 20 años antes del libro 1; se publicó aquí, entre el 10 y el 11."
+      }
+    },
+    {
+      "number": "11",
+      "year": 2005,
+      "kind": "novel",
+      "title": {
+        "en": "Knife of Dreams",
+        "fr": "Le Poignard des rêves",
+        "es": "Cuchillo de sueños"
+      },
+      "note": {
+        "en": "The last book Robert Jordan completed before his death in 2007.",
+        "fr": "Le dernier tome achevé par Robert Jordan avant sa mort en 2007.",
+        "es": "El último libro que Robert Jordan terminó antes de morir en 2007."
+      }
+    },
+    {
+      "number": "12",
+      "year": 2009,
+      "kind": "novel",
+      "title": {
+        "en": "The Gathering Storm",
+        "fr": "La Tempête imminente",
+        "es": "La tormenta"
+      },
+      "note": {
+        "en": "Completed by Brandon Sanderson from Jordan’s notes.",
+        "fr": "Achevé par Brandon Sanderson à partir des notes de Jordan.",
+        "es": "Completado por Brandon Sanderson a partir de las notas de Jordan."
+      }
+    },
+    {
+      "number": "13",
+      "year": 2010,
+      "kind": "novel",
+      "title": {
+        "en": "Towers of Midnight",
+        "fr": "Les Tours de minuit",
+        "es": "Torres de medianoche"
+      }
+    },
+    {
+      "number": "14",
+      "year": 2013,
+      "kind": "novel",
+      "title": {
+        "en": "A Memory of Light",
+        "fr": "Un souvenir de lumière",
+        "es": "Un recuerdo de luz"
+      }
+    }
+  ],
+  "other_orders": [
+    {
+      "name": {
+        "en": "Chronological order",
+        "fr": "Ordre chronologique",
+        "es": "Orden cronológico"
+      },
+      "titles": [
+        "New Spring",
+        "The Eye of the World",
+        "The Great Hunt",
+        "The Dragon Reborn",
+        "The Shadow Rising",
+        "The Fires of Heaven",
+        "Lord of Chaos",
+        "A Crown of Swords",
+        "The Path of Daggers",
+        "Winter’s Heart",
+        "Crossroads of Twilight",
+        "Knife of Dreams",
+        "The Gathering Storm",
+        "Towers of Midnight",
+        "A Memory of Light"
+      ]
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Wheel of Time Reading Order: All 15 Books in Order",
+      "description": "The Wheel of Time reading order: all 14 novels from The Eye of the World to A Memory of Light, plus where to read the prequel New Spring. Series complete.",
+      "h1": "The Wheel of Time reading order",
+      "lede": "The Wheel of Time has 14 novels plus a prequel, New Spring, for 15 books in all. Start with The Eye of the World and read the numbered books in order; New Spring is best read after book 10, when it was published, or any time after book 5.",
+      "about": "<p>Robert Jordan’s <em>The Wheel of Time</em> is one of the longest epic fantasy series ever written, at roughly 4.4 million words. In <em>The Eye of the World</em>, a group of young people from the remote Two Rivers flee their village with Moiraine, a member of the Aes Sedai sisterhood of channelers, after monsters attack on the eve of a spring festival. One of them may be the Dragon Reborn, prophesied to save the world and to break it.</p><p>Jordan published eleven novels and the prequel between 1990 and 2005. He died in 2007 while writing the final book, and Brandon Sanderson completed it from his notes and drafts as three novels (2009–2013). The series is written for adults but is suitable for teens. Amazon Prime Video adapted it as a TV series that ran for three seasons (2021–2025).</p>",
+      "advice": "<p>Read the 14 numbered books in order. <em>New Spring</em> is a full novel set 20 years before book 1, following Moiraine and Lan. It spoils nothing major, but it is richer once you know the characters, so most readers save it for after book 10, where it was published, or for the end; reading it first, in chronological order, also works.</p><p>The middle of the series, roughly books 7 to 10, is known among fans as the “slog” for its slower pace and many plotlines. It picks up from <em>Knife of Dreams</em> onward. The series is complete, so you can read straight to the end.</p>",
+      "faq": [
+        {
+          "q": "How many Wheel of Time books are there?",
+          "a": "Fifteen: 14 numbered novels, from The Eye of the World (1990) to A Memory of Light (2013), plus the prequel New Spring (2004)."
+        },
+        {
+          "q": "Should I read New Spring first?",
+          "a": "You can, but most readers save it for after book 10 or for the end. It is a prequel about Moiraine and Lan and is more rewarding once you know them."
+        },
+        {
+          "q": "Is The Wheel of Time finished?",
+          "a": "Yes. After Robert Jordan’s death in 2007, Brandon Sanderson wrote the last three books from Jordan’s notes, ending with A Memory of Light in 2013."
+        },
+        {
+          "q": "Which books did Brandon Sanderson write?",
+          "a": "Books 12 to 14: The Gathering Storm, Towers of Midnight and A Memory of Light."
+        },
+        {
+          "q": "Is there a Wheel of Time TV series?",
+          "a": "Yes. Amazon Prime Video adapted it from 2021; the show ended after three seasons in 2025."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture de La Roue du temps : 15 tomes",
+      "description": "Ordre de lecture de La Roue du temps : les 14 tomes, de L’Œil du monde à Un souvenir de lumière, et où lire la préquelle Nouveau Printemps. Série terminée.",
+      "h1": "Ordre de lecture de La Roue du temps",
+      "lede": "La Roue du temps compte 14 romans et une préquelle, Nouveau Printemps, soit 15 livres. Commencez par L’Œil du monde et lisez les tomes numérotés dans l’ordre ; Nouveau Printemps se lit idéalement après le tome 10, date de sa parution, ou à n’importe quel moment après le tome 5.",
+      "about": "<p><em>La Roue du temps</em> de Robert Jordan est l’une des plus longues sagas de fantasy épique jamais écrites. Dans <em>L’Œil du monde</em>, des jeunes gens de Deux-Rivières, une région isolée, fuient leur village avec Moiraine, une Aes Sedai, après une attaque de monstres la veille d’une fête de printemps. L’un d’eux pourrait être le Dragon Réincarné, appelé par les prophéties à sauver le monde et à le briser.</p><p>Jordan a publié onze romans et la préquelle entre 1990 et 2005. Il est mort en 2007 pendant l’écriture du dernier tome, que Brandon Sanderson a terminé à partir de ses notes, en trois romans (2009-2013). En France, Bragelonne publie la série en 14 tomes, puis dans une nouvelle édition où chaque tome est coupé en deux parties. Amazon Prime Video l’a adaptée en série pendant trois saisons (2021-2025).</p>",
+      "advice": "<p>Lisez les 14 tomes numérotés dans l’ordre. Si vous avez la nouvelle édition en deux parties, lisez simplement la première partie puis la deuxième de chaque tome. <em>Nouveau Printemps</em> est un vrai roman qui se déroule 20 ans avant le tome 1 et suit Moiraine et Lan. Il ne dévoile rien d’essentiel, mais il est plus savoureux quand on connaît les personnages : la plupart des lecteurs le gardent pour après le tome 10, date de sa parution, ou pour la fin. Le lire en premier, dans l’ordre chronologique, fonctionne aussi.</p><p>Le milieu de la série, en gros les tomes 7 à 10, a la réputation d’être plus lent, avec de nombreuses intrigues parallèles. Le rythme repart à partir du <em>Poignard des rêves</em>. La série est terminée : vous pouvez la lire d’une traite.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de tomes dans La Roue du temps ?",
+          "a": "Quinze : 14 tomes numérotés, de L’Œil du monde à Un souvenir de lumière, plus la préquelle Nouveau Printemps."
+        },
+        {
+          "q": "Faut-il lire Nouveau Printemps en premier ?",
+          "a": "C’est possible, mais la plupart des lecteurs le gardent pour après le tome 10 ou pour la fin. C’est une préquelle sur Moiraine et Lan, plus riche quand on les connaît."
+        },
+        {
+          "q": "La Roue du temps est-elle terminée ?",
+          "a": "Oui. Après la mort de Robert Jordan en 2007, Brandon Sanderson a écrit les trois derniers tomes à partir de ses notes, jusqu’à Un souvenir de lumière en 2013."
+        },
+        {
+          "q": "Quels tomes a écrits Brandon Sanderson ?",
+          "a": "Les tomes 12 à 14 : La Tempête imminente, Les Tours de minuit et Un souvenir de lumière."
+        },
+        {
+          "q": "Existe-t-il une série La Roue du temps ?",
+          "a": "Oui. Amazon Prime Video l’a adaptée à partir de 2021 ; la série s’est arrêtée après trois saisons, en 2025."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de La Rueda del Tiempo: 15 libros",
+      "description": "Orden de lectura de La Rueda del Tiempo: los 14 libros, de El ojo del mundo a Un recuerdo de luz, y dónde leer la precuela Nueva primavera. Saga terminada.",
+      "h1": "Orden de lectura de La Rueda del Tiempo",
+      "lede": "La Rueda del Tiempo tiene 14 novelas y una precuela, Nueva primavera: 15 libros en total. Empieza por El ojo del mundo y lee los libros numerados en orden; Nueva primavera encaja mejor después del libro 10, cuando se publicó, o en cualquier momento a partir del libro 5.",
+      "about": "<p><em>La Rueda del Tiempo</em>, de Robert Jordan, es una de las sagas de fantasía épica más largas que se han escrito. En <em>El ojo del mundo</em>, un grupo de jóvenes de Dos Ríos, una comarca aislada, huye de su aldea con Moraine, una Aes Sedai, después de que unos monstruos ataquen en vísperas de una fiesta de primavera. Uno de ellos podría ser el Dragón Renacido, destinado según las profecías a salvar el mundo y a romperlo.</p><p>Jordan publicó once novelas y la precuela entre 1990 y 2005. Murió en 2007 mientras escribía el último libro, y Brandon Sanderson lo completó a partir de sus notas en tres novelas (2009-2013). En español la publica Minotauro, que la reeditó desde 2019 en 14 tomos. Amazon Prime Video la adaptó como serie durante tres temporadas (2021-2025).</p>",
+      "advice": "<p>Lee los 14 libros numerados en orden. <em>Nueva primavera</em> es una novela completa ambientada 20 años antes del libro 1, protagonizada por Moraine y Lan. No destripa nada importante, pero se disfruta más cuando ya conoces a los personajes, así que la mayoría la deja para después del libro 10, cuando se publicó, o para el final; leerla primero, en orden cronológico, también funciona.</p><p>La parte central de la saga, más o menos los libros 7 a 10, tiene fama de ir más lenta y abrir muchas tramas a la vez. El ritmo se recupera a partir de <em>Cuchillo de sueños</em>. La saga está terminada, así que puedes leerla de principio a fin.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene La Rueda del Tiempo?",
+          "a": "Quince: 14 novelas numeradas, de El ojo del mundo (1990) a Un recuerdo de luz (2013), más la precuela Nueva primavera (2004)."
+        },
+        {
+          "q": "¿Hay que leer Nueva primavera primero?",
+          "a": "Puedes, pero la mayoría la deja para después del libro 10 o para el final. Es una precuela sobre Moraine y Lan y gana cuando ya los conoces."
+        },
+        {
+          "q": "¿Está terminada La Rueda del Tiempo?",
+          "a": "Sí. Tras la muerte de Robert Jordan en 2007, Brandon Sanderson escribió los tres últimos libros a partir de sus notas, hasta Un recuerdo de luz en 2013."
+        },
+        {
+          "q": "¿Qué libros escribió Brandon Sanderson?",
+          "a": "Los libros 12 a 14: La tormenta, Torres de medianoche y Un recuerdo de luz."
+        },
+        {
+          "q": "¿Hay serie de La Rueda del Tiempo?",
+          "a": "Sí. Amazon Prime Video la adaptó a partir de 2021; la serie terminó tras tres temporadas, en 2025."
+        }
+      ]
+    }
+  }
+}

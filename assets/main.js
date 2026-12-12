@@ -9,7 +9,7 @@
   // The dots, labelled with each screenshot's description.
   const nav = document.createElement("nav");
   nav.className = "screens";
-  nav.setAttribute("aria-label", document.documentElement.lang === "fr" ? "Écrans" : "Screens");
+  nav.setAttribute("aria-label", ({ fr: "Écrans", es: "Pantallas" })[document.documentElement.lang] || "Screens");
   const dots = shots.map((img) => {
     const button = document.createElement("button");
     button.type = "button";

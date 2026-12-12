@@ -1,0 +1,171 @@
+{
+  "slug": "the-folk-of-the-air",
+  "author": "Holly Black",
+  "group": "young-adult",
+  "status": "complete",
+  "source": {
+    "url": "https://blackholly.com/series/the-folk-of-the-air/",
+    "label": {
+      "en": "Holly Black’s website",
+      "fr": "Site de Holly Black",
+      "es": "Web de Holly Black"
+    }
+  },
+  "name": {
+    "en": "The Folk of the Air",
+    "fr": "Le Peuple de l’air",
+    "es": "Los habitantes del aire"
+  },
+  "short": null,
+  "tropes": [
+    "fae",
+    "enemies-to-lovers",
+    "court-intrigue",
+    "morally-grey"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2018,
+      "kind": "novel",
+      "title": {
+        "en": "The Cruel Prince",
+        "fr": "Le Prince cruel",
+        "es": "El príncipe cruel"
+      }
+    },
+    {
+      "number": "1.5",
+      "year": 2018,
+      "kind": "novella",
+      "title": {
+        "en": "The Lost Sisters",
+        "fr": "Les Sœurs perdues",
+        "es": "The Lost Sisters"
+      },
+      "untranslated": [
+        "es"
+      ],
+      "note": {
+        "en": "Taryn’s side of book 1; optional, read it before The Wicked King.",
+        "fr": "Le point de vue de Taryn sur le tome 1 ; facultatif, à lire avant Le Roi maléfique.",
+        "es": "La versión de Taryn del libro 1; opcional, léela antes de El rey malvado."
+      }
+    },
+    {
+      "number": "2",
+      "year": 2019,
+      "kind": "novel",
+      "title": {
+        "en": "The Wicked King",
+        "fr": "Le Roi maléfique",
+        "es": "El rey malvado"
+      }
+    },
+    {
+      "number": "3",
+      "year": 2019,
+      "kind": "novel",
+      "title": {
+        "en": "The Queen of Nothing",
+        "fr": "La Reine sans royaume",
+        "es": "La reina de nada"
+      }
+    },
+    {
+      "number": "3.5",
+      "year": 2020,
+      "kind": "companion",
+      "title": {
+        "en": "How the King of Elfhame Learned to Hate Stories",
+        "fr": "Comment le prince Cardan en est venu à détester les histoires",
+        "es": "Cómo el rey de Elfhame aprendió a odiar los cuentos"
+      },
+      "note": {
+        "en": "Illustrated companion from Cardan’s side; read after the trilogy.",
+        "fr": "Un livre compagnon illustré, côté Cardan ; à lire après la trilogie.",
+        "es": "Un libro ilustrado desde el lado de Cardan; léelo después de la trilogía."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "The Cruel Prince Reading Order: Folk of the Air Books",
+      "description": "The Folk of the Air reading order: The Cruel Prince, The Wicked King, The Queen of Nothing and 2 companions, 5 books in order, then The Stolen Heir.",
+      "h1": "The Folk of the Air (The Cruel Prince) reading order",
+      "lede": "The Folk of the Air is a trilogy: The Cruel Prince (2018), The Wicked King (2019) and The Queen of Nothing (2019), with two short companions, The Lost Sisters and How the King of Elfhame Learned to Hate Stories. Start with The Cruel Prince.",
+      "about": "<p>In <em>The Cruel Prince</em>, Jude Duarte was seven when her parents were murdered and she and her sisters were taken to the High Court of Faerie. Ten years later, she is still a mortal among the fae, mocked and in danger, and determined to win a place at court anyway. Standing in her way is Prince Cardan, the youngest and cruelest son of the High King. What follows is a story of court politics, betrayals and power plays as much as romance.</p><p>Holly Black published the trilogy from 2018 to 2019 for young adult readers (Little, Brown). It is complete. There is violence but no explicit sex.</p>",
+      "advice": "<p>Read the three novels in order. <em>The Lost Sisters</em> is a short novella that retells part of book 1 from the point of view of Jude’s twin, Taryn; it is optional and works best between <em>The Cruel Prince</em> and <em>The Wicked King</em>. <em>How the King of Elfhame Learned to Hate Stories</em> (2020) is an illustrated companion about Cardan’s past, with a short new adventure set after the trilogy, so read it last.</p><p>The same world continues in <strong>The Stolen Heir</strong> duology, <em>The Stolen Heir</em> (2023) and <em>The Prisoner’s Throne</em> (2024), which follows new main characters a few years later and spoils the end of the trilogy. Holly Black has also published <em>A Conspiracy of Charming Monsters</em>, a collection of six illustrated Elfhame stories; it is best kept for after everything else.</p>",
+      "faq": [
+        {
+          "q": "How many books are in The Folk of the Air?",
+          "a": "Three novels (The Cruel Prince, The Wicked King, The Queen of Nothing) plus two companions: the novella The Lost Sisters and How the King of Elfhame Learned to Hate Stories."
+        },
+        {
+          "q": "Is The Folk of the Air finished?",
+          "a": "Yes, the trilogy ended with The Queen of Nothing in 2019. The world continues in The Stolen Heir duology, which is also complete."
+        },
+        {
+          "q": "Should I read The Stolen Heir before or after The Cruel Prince?",
+          "a": "After. The Stolen Heir and The Prisoner’s Throne are set after The Queen of Nothing and reveal how the trilogy ends."
+        },
+        {
+          "q": "What age is The Cruel Prince for?",
+          "a": "It is published as young adult, for readers about 14 and up. It has violence and dark themes but no explicit sex scenes."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture Le Prince cruel : Le Peuple de l’air",
+      "description": "L’ordre de lecture du Peuple de l’air : Le Prince cruel, Le Roi maléfique, La Reine sans royaume, 2 livres compagnons, puis la duologie L’Héritier trahi.",
+      "h1": "Le Peuple de l’air (Le Prince cruel) : l’ordre de lecture",
+      "lede": "Le Peuple de l’air est une trilogie : Le Prince cruel, Le Roi maléfique et La Reine sans royaume, avec deux courts livres compagnons, Les Sœurs perdues et Comment le prince Cardan en est venu à détester les histoires. Commencez par Le Prince cruel.",
+      "about": "<p>Dans <em>Le Prince cruel</em>, Jude Duarte avait sept ans quand ses parents ont été assassinés et qu’elle a été emmenée, avec ses sœurs, à la Haute Cour de Faerie. Dix ans plus tard, elle reste une mortelle parmi les faes, méprisée et en danger, et bien décidée à se faire une place à la cour. Sur son chemin : le prince Cardan, le plus jeune et le plus cruel des fils du Grand Roi. L’intrigue tient autant de la politique de cour et des trahisons que de la romance.</p><p>Holly Black a publié la trilogie en 2018 et 2019 pour les jeunes adultes ; en français, elle paraît chez Rageot depuis 2020. Elle est terminée. Il y a de la violence, mais pas de scènes de sexe explicites.</p>",
+      "advice": "<p>Lisez les trois romans dans l’ordre. <em>Les Sœurs perdues</em> est une courte novella qui raconte une partie du tome 1 du point de vue de Taryn, la jumelle de Jude ; elle est facultative et se place bien entre <em>Le Prince cruel</em> et <em>Le Roi maléfique</em>. <em>Comment le prince Cardan en est venu à détester les histoires</em> est un livre compagnon illustré sur le passé de Cardan, avec une courte aventure située après la trilogie : lisez-le en dernier.</p><p>L’univers se poursuit avec la duologie <strong>L’Héritier trahi</strong> (<em>L’Héritier trahi</em>, 2023, et <em>Le Trône du prisonnier</em>, 2024), qui suit de nouveaux personnages quelques années plus tard et dévoile la fin de la trilogie. Rageot a aussi publié en novembre 2026 <em>Le charme secret des monstres</em>, un recueil de six nouvelles illustrées dans ce même monde, à garder pour la fin.</p>",
+      "faq": [
+        {
+          "q": "Combien de tomes compte Le Peuple de l’air ?",
+          "a": "Trois romans (Le Prince cruel, Le Roi maléfique, La Reine sans royaume), plus deux livres compagnons : Les Sœurs perdues et Comment le prince Cardan en est venu à détester les histoires."
+        },
+        {
+          "q": "La série Le Prince cruel est-elle terminée ?",
+          "a": "Oui, la trilogie se termine avec La Reine sans royaume. L’univers continue dans la duologie L’Héritier trahi, elle aussi terminée."
+        },
+        {
+          "q": "Faut-il lire L’Héritier trahi avant ou après Le Prince cruel ?",
+          "a": "Après. L’Héritier trahi et Le Trône du prisonnier se déroulent après La Reine sans royaume et révèlent la fin de la trilogie."
+        },
+        {
+          "q": "Le Prince cruel, c’est pour quel âge ?",
+          "a": "La trilogie est publiée en littérature jeunes adultes, à partir d’environ 14 ans. Elle contient de la violence mais pas de scènes de sexe explicites."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de El príncipe cruel: los libros",
+      "description": "El orden de lectura de Los habitantes del aire: El príncipe cruel, El rey malvado, La reina de nada, 2 libros complementarios y la bilogía The Stolen Heir.",
+      "h1": "Los habitantes del aire (El príncipe cruel): orden de lectura",
+      "lede": "Los habitantes del aire es una trilogía: El príncipe cruel, El rey malvado y La reina de nada, con dos libros complementarios cortos, The Lost Sisters y Cómo el rey de Elfhame aprendió a odiar los cuentos. Empieza por El príncipe cruel.",
+      "about": "<p>En <em>El príncipe cruel</em>, Jude Duarte tenía siete años cuando asesinaron a sus padres y se la llevaron, con sus hermanas, a la Corte Suprema del mundo de las hadas. Diez años después sigue siendo una mortal entre hadas, despreciada y en peligro, y decidida a ganarse un lugar en la corte. En su camino está el príncipe Cardan, el hijo menor y más cruel del Gran Rey. La historia es tanto de intrigas de corte y traiciones como de romance.</p><p>Holly Black publicó la trilogía entre 2018 y 2019 para público juvenil; en español la edita Hidra. Está terminada. Hay violencia, pero no escenas sexuales explícitas.</p>",
+      "advice": "<p>Lee las tres novelas en orden. <em>The Lost Sisters</em> es una novela corta que cuenta parte del libro 1 desde el punto de vista de Taryn, la gemela de Jude; es opcional y encaja entre <em>El príncipe cruel</em> y <em>El rey malvado</em>. <em>Cómo el rey de Elfhame aprendió a odiar los cuentos</em> es un libro ilustrado sobre el pasado de Cardan, con una breve aventura posterior a la trilogía, así que léelo al final.</p><p>El mundo continúa en la bilogía <strong>The Stolen Heir</strong> (<em>The Stolen Heir</em>, 2023, y <em>The Prisoner’s Throne</em>, 2024), con nuevos protagonistas unos años después; revela el final de la trilogía. Hidra también publicó en noviembre de 2026 <em>Una conspiración de monstruos encantadores</em>, seis relatos ilustrados en el mismo mundo, para leer al final.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene Los habitantes del aire?",
+          "a": "Tres novelas (El príncipe cruel, El rey malvado, La reina de nada) y dos libros complementarios: The Lost Sisters y Cómo el rey de Elfhame aprendió a odiar los cuentos."
+        },
+        {
+          "q": "¿La saga de El príncipe cruel está terminada?",
+          "a": "Sí, la trilogía termina con La reina de nada (2019). El mundo continúa en la bilogía The Stolen Heir, también terminada."
+        },
+        {
+          "q": "¿Leo The Stolen Heir antes o después de El príncipe cruel?",
+          "a": "Después. The Stolen Heir y The Prisoner’s Throne ocurren tras La reina de nada y revelan el final de la trilogía."
+        },
+        {
+          "q": "¿Para qué edad es El príncipe cruel?",
+          "a": "Es literatura juvenil, a partir de unos 14 años. Tiene violencia y temas oscuros, pero no escenas sexuales explícitas."
+        }
+      ]
+    }
+  }
+}

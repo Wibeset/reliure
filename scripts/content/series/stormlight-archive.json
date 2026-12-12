@@ -1,0 +1,204 @@
+{
+  "slug": "stormlight-archive",
+  "author": "Brandon Sanderson",
+  "group": "fantasy",
+  "status": "ongoing",
+  "source": {
+    "url": "https://www.brandonsanderson.com/pages/the-stormlight-archive-series",
+    "label": {
+      "en": "Brandon Sanderson’s website",
+      "fr": "Site de Brandon Sanderson",
+      "es": "Web de Brandon Sanderson"
+    }
+  },
+  "name": {
+    "en": "The Stormlight Archive",
+    "fr": "Les Archives de Roshar",
+    "es": "El archivo de las tormentas"
+  },
+  "short": null,
+  "tropes": [
+    "found-family",
+    "morally-grey",
+    "court-intrigue"
+  ],
+  "books": [
+    {
+      "number": "1",
+      "year": 2010,
+      "kind": "novel",
+      "title": {
+        "en": "The Way of Kings",
+        "fr": "La Voie des rois",
+        "es": "El camino de los reyes"
+      }
+    },
+    {
+      "number": "2",
+      "year": 2014,
+      "kind": "novel",
+      "title": {
+        "en": "Words of Radiance",
+        "fr": "Le Livre des radieux",
+        "es": "Palabras radiantes"
+      }
+    },
+    {
+      "number": "2.5",
+      "year": 2016,
+      "kind": "novella",
+      "title": {
+        "en": "Edgedancer",
+        "fr": "Dansecorde",
+        "es": "Danzante del filo"
+      },
+      "note": {
+        "en": "Follows Lift; read after Words of Radiance.",
+        "fr": "Suit Lift ; à lire après Le Livre des radieux.",
+        "es": "Protagonizada por Lift; léela después de Palabras radiantes."
+      }
+    },
+    {
+      "number": "3",
+      "year": 2017,
+      "kind": "novel",
+      "title": {
+        "en": "Oathbringer",
+        "fr": "Justicière",
+        "es": "Juramentada"
+      }
+    },
+    {
+      "number": "3.5",
+      "year": 2020,
+      "kind": "novella",
+      "title": {
+        "en": "Dawnshard",
+        "fr": "Éclat de l’aube",
+        "es": "Esquirla del amanecer"
+      },
+      "note": {
+        "en": "Follows Rysn and Lopen; read after Oathbringer.",
+        "fr": "Suit Rysn et Lopen ; à lire après Justicière.",
+        "es": "Protagonizada por Rysn y Lopen; léela después de Juramentada."
+      }
+    },
+    {
+      "number": "4",
+      "year": 2020,
+      "kind": "novel",
+      "title": {
+        "en": "Rhythm of War",
+        "fr": "Rythme de guerre",
+        "es": "El ritmo de la guerra"
+      }
+    },
+    {
+      "number": "5",
+      "year": 2024,
+      "kind": "novel",
+      "title": {
+        "en": "Wind and Truth",
+        "fr": "Vent et vérité",
+        "es": "Viento y verdad"
+      },
+      "note": {
+        "en": "Ends the first five-book arc.",
+        "fr": "Clôt le premier arc de cinq livres.",
+        "es": "Cierra el primer arco de cinco libros."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Stormlight Archive Reading Order: 5 Books + 2 Novellas",
+      "description": "The Stormlight Archive reading order: 5 novels from The Way of Kings to Wind and Truth, with novellas Edgedancer (2.5) and Dawnshard (3.5) in place.",
+      "h1": "The Stormlight Archive reading order",
+      "lede": "The Stormlight Archive has five novels and two novellas. Start with The Way of Kings, read Edgedancer after book 2 and Dawnshard after book 3, and finish with Wind and Truth (2024), which closes the first arc.",
+      "about": "<p>Brandon Sanderson’s <em>The Stormlight Archive</em> is adult epic fantasy set on Roshar, a world scoured by enormous storms. <em>The Way of Kings</em> follows three main characters: Kaladin, a surgeon’s son turned soldier and then slave; Shallan, a young scholar with a hidden purpose; and Dalinar, a warlord haunted by visions, all caught up in a long war on the Shattered Plains. The books are very long, around 1,000 pages each, and reward patience.</p><p>The first novel came out in 2010 and the fifth, <em>Wind and Truth</em>, in December 2024. Sanderson plans ten books in two arcs of five, so the first half of the story is now complete.</p>",
+      "advice": "<p>Read the novels in order and slot the two novellas in by their numbers. <em>Edgedancer</em> (2.5) follows Lift, a minor character from <em>Words of Radiance</em>, and sets up her role in <em>Oathbringer</em>. <em>Dawnshard</em> (3.5) follows Rysn and Lopen between books 3 and 4, and what happens in it is referenced in the later books. Both are short and worth reading, though the main story does not depend on them.</p><p>The series belongs to the Cosmere, Sanderson’s shared universe. You can start here without reading anything else, but some characters cross over from other Cosmere books, notably <em>Warbreaker</em>, which is the most useful one to read before book 3. Sanderson has said the second arc will begin after his next Mistborn books; no date has been announced for book 6.</p>",
+      "faq": [
+        {
+          "q": "How many Stormlight Archive books are there?",
+          "a": "Five novels, from The Way of Kings (2010) to Wind and Truth (2024), plus two novellas, Edgedancer and Dawnshard. Ten novels are planned."
+        },
+        {
+          "q": "Is The Stormlight Archive finished?",
+          "a": "The first five-book arc ended with Wind and Truth in 2024. A second arc of five books is planned, with no release date yet."
+        },
+        {
+          "q": "Do I need to read Edgedancer and Dawnshard?",
+          "a": "They are not essential, but both feed into the following novels. Read Edgedancer after Words of Radiance and Dawnshard after Oathbringer."
+        },
+        {
+          "q": "Should I read Mistborn before Stormlight?",
+          "a": "It is not required. Many readers start with Mistborn because it is shorter, but The Way of Kings works as a first Sanderson book."
+        },
+        {
+          "q": "Is there a Stormlight Archive TV series?",
+          "a": "Not yet. Sanderson’s site reports that Apple picked up the Cosmere, with Stormlight eyed for television, but no production or date has been announced."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture des Archives de Roshar : 5 tomes",
+      "description": "Ordre de lecture des Archives de Roshar (Stormlight) : les 5 tomes, de La Voie des rois à Vent et vérité, avec Dansecorde et Éclat de l’aube à leur place.",
+      "h1": "Ordre de lecture des Archives de Roshar",
+      "lede": "Les Archives de Roshar comptent cinq romans et deux novellas. Commencez par La Voie des rois, lisez Dansecorde après le tome 2 et Éclat de l’aube après le tome 3, et terminez par Vent et vérité, qui clôt le premier arc.",
+      "about": "<p><em>Les Archives de Roshar</em> (<em>The Stormlight Archive</em>) de Brandon Sanderson est une fantasy épique adulte qui se déroule sur Roshar, un monde balayé par des tempêtes colossales. <em>La Voie des rois</em> suit trois personnages : Kaladin, fils de chirurgien devenu soldat puis esclave ; Shallan, une jeune érudite aux intentions cachées ; et Dalinar, un seigneur de guerre hanté par des visions, tous pris dans une longue guerre sur les Plaines Brisées. Chaque livre fait environ 1 000 pages en anglais.</p><p>En France, Le Livre de Poche publie chaque roman en deux volumes : il faut donc lire la partie 1 puis la partie 2 de chaque tome. Le premier livre est paru en anglais en 2010, le cinquième, <em>Vent et vérité</em>, en décembre 2024. Sanderson prévoit dix livres en deux arcs de cinq.</p>",
+      "advice": "<p>Lisez les romans dans l’ordre et insérez les deux novellas selon leur numéro. <em>Dansecorde</em> (2.5) suit Lift, un personnage secondaire du <em>Livre des radieux</em>, et prépare son rôle dans <em>Justicière</em> ; en français, elle figure dans le recueil <em>Sixième du crépuscule et autres nouvelles</em>. <em>Éclat de l’aube</em> (3.5) suit Rysn et Lopen entre les tomes 3 et 4, et ses événements sont évoqués dans la suite. Les deux sont courtes et valent le détour, même si l’intrigue principale n’en dépend pas.</p><p>La série fait partie du Cosmere, l’univers partagé de Sanderson. Vous pouvez commencer ici sans rien lire d’autre, mais certains personnages viennent d’autres livres du Cosmere, notamment <em>Warbreaker</em>, le plus utile à lire avant le tome 3. Sanderson a indiqué que le deuxième arc commencerait après ses prochains livres Fils-des-Brumes ; aucune date n’est annoncée pour le tome 6.</p>",
+      "faq": [
+        {
+          "q": "Combien y a-t-il de tomes dans Les Archives de Roshar ?",
+          "a": "Cinq romans, de La Voie des rois à Vent et vérité, chacun publié en deux volumes en français, plus deux novellas, Dansecorde et Éclat de l’aube. Dix romans sont prévus."
+        },
+        {
+          "q": "Les Archives de Roshar sont-elles terminées ?",
+          "a": "Le premier arc de cinq livres s’est achevé avec Vent et vérité en 2024. Un deuxième arc de cinq livres est prévu, sans date de sortie."
+        },
+        {
+          "q": "Faut-il lire Dansecorde et Éclat de l’aube ?",
+          "a": "Ce n’est pas indispensable, mais les deux alimentent la suite. Lisez Dansecorde après Le Livre des radieux et Éclat de l’aube après Justicière."
+        },
+        {
+          "q": "Faut-il lire Fils-des-Brumes avant ?",
+          "a": "Non. Beaucoup de lecteurs commencent par Fils-des-Brumes, plus court, mais La Voie des rois fonctionne très bien comme premier Sanderson."
+        },
+        {
+          "q": "Y a-t-il une adaptation des Archives de Roshar ?",
+          "a": "Pas encore. Le site de Sanderson indique qu’Apple a acquis le Cosmere et envisage une série pour Roshar, mais aucune production ni date n’est annoncée."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de El archivo de las tormentas",
+      "description": "El archivo de las tormentas en orden: 5 novelas, de El camino de los reyes a Viento y verdad, con Danzante del filo y Esquirla del amanecer en su sitio.",
+      "h1": "Orden de lectura de El archivo de las tormentas",
+      "lede": "El archivo de las tormentas tiene cinco novelas y dos novelas cortas. Empieza por El camino de los reyes, lee Danzante del filo después del libro 2 y Esquirla del amanecer después del 3, y termina con Viento y verdad, que cierra el primer arco.",
+      "about": "<p><em>El archivo de las tormentas</em> (<em>The Stormlight Archive</em>), de Brandon Sanderson, es fantasía épica adulta ambientada en Roshar, un mundo azotado por tormentas descomunales. <em>El camino de los reyes</em> sigue a tres personajes: Kaladin, hijo de cirujano convertido en soldado y después en esclavo; Shallan, una joven erudita con un propósito oculto; y Dalinar, un señor de la guerra atormentado por visiones, todos atrapados en una larga guerra en las Llanuras Quebradas. Cada libro ronda las 1.000 páginas o más.</p><p>El primero salió en inglés en 2010 y el quinto, <em>Viento y verdad</em>, en diciembre de 2024; en español los publica Nova. Sanderson planea diez libros en dos arcos de cinco, así que la primera mitad de la historia ya está completa.</p>",
+      "advice": "<p>Lee las novelas en orden e intercala las dos novelas cortas según su número. <em>Danzante del filo</em> (2.5) sigue a Lift, un personaje secundario de <em>Palabras radiantes</em>, y prepara su papel en <em>Juramentada</em>. <em>Esquirla del amanecer</em> (3.5) sigue a Rysn y Lopen entre los libros 3 y 4, y lo que ocurre en ella se menciona más adelante. Las dos son breves y merecen la pena, aunque la trama principal no depende de ellas.</p><p>La serie forma parte del Cosmere, el universo compartido de Sanderson. Puedes empezar aquí sin leer nada más, pero algunos personajes vienen de otros libros del Cosmere, sobre todo <em>El aliento de los dioses</em>, el más útil para leer antes del libro 3. Sanderson ha dicho que el segundo arco llegará después de sus próximos libros de Nacidos de la bruma; no hay fecha para el libro 6.</p>",
+      "faq": [
+        {
+          "q": "¿Cuántos libros tiene El archivo de las tormentas?",
+          "a": "Cinco novelas, de El camino de los reyes (2010) a Viento y verdad (2024), más dos novelas cortas, Danzante del filo y Esquirla del amanecer. Hay diez novelas previstas."
+        },
+        {
+          "q": "¿Está terminado El archivo de las tormentas?",
+          "a": "El primer arco de cinco libros terminó con Viento y verdad en 2024. Está previsto un segundo arco de cinco libros, todavía sin fecha."
+        },
+        {
+          "q": "¿Hay que leer Danzante del filo y Esquirla del amanecer?",
+          "a": "No son imprescindibles, pero las dos conectan con las novelas siguientes. Lee Danzante del filo después de Palabras radiantes y Esquirla del amanecer después de Juramentada."
+        },
+        {
+          "q": "¿Hay que leer Nacidos de la bruma antes?",
+          "a": "No es necesario. Muchos lectores empiezan por Nacidos de la bruma porque es más corta, pero El camino de los reyes funciona bien como primer libro de Sanderson."
+        },
+        {
+          "q": "¿Hay serie de El archivo de las tormentas?",
+          "a": "Todavía no. La web de Sanderson indica que Apple adquirió el Cosmere y que Roshar se plantea como serie, pero no hay producción ni fecha anunciadas."
+        }
+      ]
+    }
+  }
+}

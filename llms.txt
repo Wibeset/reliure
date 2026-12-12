@@ -1,41 +1,43 @@
 # Reliure
 
-> Reliure is a free reading tracker app for iPhone, in English and French. Scan your books, log your pages, keep quotes, notes and ratings, and see your reading statistics and calendar. No account, no ads: your library is stored on your iPhone and synced through the reader’s own iCloud. Made by Wibeset in Canada.
+> Reliure is a free reading tracker app for iPhone, in English, French and Spanish. Scan your books, log your pages, time your reading sessions, keep quotes, notes and ratings, and see your reading statistics and calendar. No account, no ads: your library is stored on your iPhone and synced through the reader’s own iCloud. Made by Wibeset in Canada.
 
-Current version: 1.7.1 (November 16, 2026). First released on the App Store on October 20, 2026. This file was last updated on November 20, 2026.
+Current version: 1.10 (December 7, 2026). First released on the App Store on October 20, 2026. This file was last updated on December 12, 2026.
 
 Key facts:
 
-- Platform: iPhone, iOS 18 or later. Not available on Android yet (an Android version is coming) and there is no web version. Available on the App Store as “Reliure: Reading Journal”: https://apps.apple.com/app/id6818318860
+- Platform: iPhone, iOS 18 or later. Not available on Android yet (an Android version is coming) and there is no web version. Available on the App Store as “Reliure: Reading Journal” (Spanish: “Reliure: diario de lectura”): https://apps.apple.com/app/id6818318860
+- Languages: English, French and Spanish (Spanish since version 1.8).
 - Price: free, with no ads, no subscription and no account.
 - Privacy: the library, reading sessions, notes and ratings are stored on the device and, when signed in to iCloud, synced across the reader’s devices through their private iCloud database; the developer never receives them.
 - Adding books: scan the ISBN barcode, search by title or author, or enter a book by hand. Book details come from Google Books, Open Library and the Bibliothèque nationale de France, and missing covers from Les libraires.
-- Progress: enter a page or a percentage; each update is saved as a reading session that feeds statistics, streaks and a yearly reading goal.
+- Progress: enter a page or a percentage; each update is saved as a reading session that feeds statistics, streaks and a yearly reading goal. Rereads are kept as new readings of the same book.
+- Reading timer: a full-screen timer with a Live Activity on the Lock Screen and in the Dynamic Island, startable from Control Center; timed sessions add reading time and pages per hour to the statistics, and each book shows about how long the rest will take. Siri and Shortcuts: “Log my page in Reliure.”
 - Library and statistics: a bookcase of the books of the moment, pages read by author and publisher, a reading calendar, a year in review, twelve reading levels, milestones and a monthly challenge.
 - Tropes and series (for BookTok readers): each book can have tropes (enemies to lovers, found family, slow burn…) and a spice level from Mild to Scorching; the statistics show the year’s favourite tropes, and books from the same series are grouped in order with the next volume to read.
 - Next read: a wheel picks the next book among the reader’s books to read, or among Open Library books by the authors they loved and in the genres they read most.
 - Sharing: a book, a quote, the bookcase, the reading calendar, a milestone or the year in reading as an image; the wishlist as a list of gift ideas with a link to buy each book.
 - Formats: designed for print books, tracked by page.
 - Offline: everything works without a connection, except looking up a book online and Open Library suggestions.
-- Goodreads: imports a Goodreads library (CSV) and exports in the Goodreads CSV format, which Goodreads and StoryGraph can import.
+- Goodreads: Reliure does not import a Goodreads library. It exports the reader’s library as a CSV in Goodreads’ export format, which Goodreads and StoryGraph can import.
 - Backups: iCloud sync brings the library back on a new iPhone; a Reliure backup file can also be exported and restored on another iPhone.
 
 ## Pages
 
 - [Home](https://reliure.me/): features and frequently asked questions
 - [What’s new](https://reliure.me/whats-new/): release notes, newest first
+- [Reading journal app](https://reliure.me/reading-journal-app/): what Reliure keeps for each book: pages, sessions, quotes, notes and ratings
+- [Free reading tracker](https://reliure.me/free-reading-tracker/): what is free in Reliure (everything) and how the app earns anything
+- [Reading tracker without an account](https://reliure.me/reading-tracker-without-account/): where the library is stored and what leaves the iPhone
+- [Reading timer](https://reliure.me/reading-timer/): timing sessions, Live Activity, Control Center, pages per hour
+- [Export to Goodreads or StoryGraph](https://reliure.me/goodreads-export/): the CSV export, step by step
+- [2027 reading challenge](https://reliure.me/reading-challenge-2027/): choosing a yearly goal, the pace each goal takes, 24 prompts for 2027
+- [Book series reading order](https://reliure.me/reading-order/): reading orders for popular series (ACOTAR, Fourth Wing, Harry Potter, The Witcher…), each with every book, novella and prequel in order and its source
+- [Book tropes](https://reliure.me/tropes/): the 24 tropes of Reliure’s catalog explained, with pages of recommended books for the most popular ones
 - [BookTok tracker](https://reliure.me/booktok-tracker/): tropes, spice levels from Mild to Scorching, and series in order
-- [Goodreads alternative](https://reliure.me/goodreads-alternative/): how Reliure compares with Goodreads and StoryGraph, and how to move from Goodreads
+- [Goodreads alternative](https://reliure.me/goodreads-alternative/): how Reliure compares with Goodreads and StoryGraph
 - [StoryGraph alternative](https://reliure.me/storygraph-alternative/): how Reliure compares with StoryGraph, and when StoryGraph may suit a reader better
 - [Reading tracker alternatives](https://reliure.me/alternatives/): how Reliure compares with Goodreads, StoryGraph, Hardcover, Fable, Bookly, Basmo, Bookmory, BookBuddy, Book Tracker and Bookshelf
-- [Hardcover alternatives](https://reliure.me/hardcover-alternative/)
-- [Fable alternatives](https://reliure.me/fable-alternative/)
-- [Bookly alternatives](https://reliure.me/bookly-alternative/)
-- [Basmo alternatives](https://reliure.me/basmo-alternative/)
-- [Bookmory alternatives](https://reliure.me/bookmory-alternative/)
-- [BookBuddy alternatives](https://reliure.me/bookbuddy-alternative/)
-- [Book Tracker alternatives](https://reliure.me/book-tracker-alternative/)
-- [Bookshelf alternatives](https://reliure.me/bookshelf-alternative/)
 - [Support](https://reliure.me/support/): contact, backups, barcode scanning, missing books, exports, and answers on adding books, progress, sharing, tropes and spice, the next-read wheel, languages, offline use and formats
 - [Privacy policy](https://reliure.me/privacy/): what information the app handles
 
@@ -43,8 +45,36 @@ Key facts:
 
 - [Accueil](https://reliure.me/fr/)
 - [Nouveautés](https://reliure.me/fr/nouveautes/)
+- [Journal de lecture](https://reliure.me/fr/journal-de-lecture/)
+- [Application de lecture gratuite](https://reliure.me/fr/application-lecture-gratuite/)
+- [Suivi de lecture sans compte](https://reliure.me/fr/suivi-lecture-sans-compte/)
+- [Minuteur de lecture](https://reliure.me/fr/minuteur-de-lecture/)
+- [Export vers Goodreads ou StoryGraph](https://reliure.me/fr/export-goodreads/)
+- [Défi lecture 2027](https://reliure.me/fr/defi-lecture-2027/)
+- [Ordre de lecture des séries](https://reliure.me/fr/ordre-de-lecture/)
+- [Tropes littéraires](https://reliure.me/fr/tropes/)
 - [Suivi BookTok](https://reliure.me/fr/suivi-booktok/)
 - [Alternative à Goodreads](https://reliure.me/fr/alternative-goodreads/)
 - [Alternative à StoryGraph](https://reliure.me/fr/alternative-storygraph/)
+- [Alternatives aux apps de lecture](https://reliure.me/fr/alternatives/)
 - [Assistance](https://reliure.me/fr/assistance/)
 - [Politique de confidentialité](https://reliure.me/fr/confidentialite/)
+
+## Español
+
+- [Inicio](https://reliure.me/es/)
+- [Novedades](https://reliure.me/es/novedades/)
+- [Diario de lectura](https://reliure.me/es/diario-de-lectura/)
+- [App de lectura gratis](https://reliure.me/es/app-de-lectura-gratis/)
+- [Registro de lectura sin cuenta](https://reliure.me/es/registro-de-lectura-sin-cuenta/)
+- [Temporizador de lectura](https://reliure.me/es/temporizador-de-lectura/)
+- [Exportar a Goodreads o StoryGraph](https://reliure.me/es/exportar-goodreads/)
+- [Reto de lectura 2027](https://reliure.me/es/reto-de-lectura-2027/)
+- [Orden de lectura de sagas](https://reliure.me/es/orden-de-lectura/)
+- [Tropos literarios](https://reliure.me/es/tropos/)
+- [Seguimiento BookTok](https://reliure.me/es/seguimiento-booktok/)
+- [Alternativa a Goodreads](https://reliure.me/es/alternativa-goodreads/)
+- [Alternativa a StoryGraph](https://reliure.me/es/alternativa-storygraph/)
+- [Alternativas a las apps de lectura](https://reliure.me/es/alternativas/)
+- [Soporte](https://reliure.me/es/soporte/)
+- [Política de privacidad](https://reliure.me/es/privacidad/)

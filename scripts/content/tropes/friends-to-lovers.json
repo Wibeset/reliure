@@ -1,0 +1,216 @@
+{
+  "id": "friends-to-lovers",
+  "genre": "romance",
+  "name": {
+    "en": "Friends to lovers",
+    "fr": "Friends to lovers",
+    "es": "Friends to lovers"
+  },
+  "related": [
+    "slow-burn",
+    "second-chance",
+    "only-one-bed"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "People We Meet on Vacation",
+        "fr": "People We Meet on Vacation",
+        "es": "Gente que conocemos en vacaciones"
+      },
+      "author": "Emily Henry",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "Best friends who took a trip together every summer for years try one more vacation after two years of not speaking.",
+        "fr": "Deux meilleurs amis qui partaient en voyage chaque été tentent de nouvelles vacances ensemble après deux ans sans se parler.",
+        "es": "Dos mejores amigos que viajaban juntos cada verano intentan unas últimas vacaciones tras dos años sin hablarse."
+      }
+    },
+    {
+      "title": {
+        "en": "Where Rainbows End (Love, Rosie)",
+        "fr": "La vie est un arc-en-ciel",
+        "es": "Donde termina el arco iris"
+      },
+      "author": "Cecelia Ahern",
+      "year": 2004,
+      "audience": "adult",
+      "why": {
+        "en": "Told in letters, notes and emails, it follows Rosie and Alex, inseparable since childhood, as life keeps pulling them apart.",
+        "fr": "Racontée en lettres, mots et e-mails, l’histoire suit Rosie et Alex, inséparables depuis l’enfance, que la vie ne cesse d’éloigner.",
+        "es": "Contada en cartas, notas y correos, sigue a Rosie y Alex, inseparables desde niños, a quienes la vida no deja de separar."
+      }
+    },
+    {
+      "title": {
+        "en": "One Day",
+        "fr": "Un jour",
+        "es": "Siempre el mismo día"
+      },
+      "author": "David Nicholls",
+      "year": 2009,
+      "audience": "adult",
+      "why": {
+        "en": "Emma and Dexter meet on their graduation night, and the novel revisits their friendship on the same date every year for two decades.",
+        "fr": "Emma et Dexter se rencontrent le soir de leur remise de diplôme, et le roman retrouve leur amitié à la même date chaque année pendant vingt ans.",
+        "es": "Emma y Dexter se conocen la noche de su graduación, y la novela vuelve a su amistad el mismo día de cada año durante dos décadas."
+      }
+    },
+    {
+      "title": {
+        "en": "Heartstopper: Volume One",
+        "fr": "Heartstopper, tome 1 : Deux garçons, une rencontre",
+        "es": "Heartstopper 1. Dos chicos juntos"
+      },
+      "author": "Alice Oseman",
+      "year": 2019,
+      "audience": "ya",
+      "why": {
+        "en": "In this graphic novel, Charlie and Nick become friends after being seated together at school, and Charlie soon falls for him.",
+        "fr": "Dans ce roman graphique, Charlie et Nick deviennent amis après avoir été placés côte à côte en classe, et Charlie tombe vite amoureux.",
+        "es": "En esta novela gráfica, Charlie y Nick se hacen amigos al sentarse juntos en clase, y Charlie no tarda en enamorarse."
+      }
+    },
+    {
+      "title": {
+        "en": "Aristotle and Dante Discover the Secrets of the Universe",
+        "fr": "Aristote et Dante découvrent les secrets de l’univers",
+        "es": "Aristóteles y Dante descubren los secretos del universo"
+      },
+      "author": "Benjamin Alire Sáenz",
+      "year": 2012,
+      "audience": "ya",
+      "why": {
+        "en": "Two Mexican-American teenagers in 1980s El Paso build a deep friendship that slowly becomes something they have to name.",
+        "fr": "Deux adolescents mexicano-américains, dans El Paso des années 1980, nouent une amitié profonde qui devient peu à peu autre chose.",
+        "es": "Dos adolescentes mexicoamericanos en El Paso de los años ochenta forjan una amistad profunda que poco a poco se convierte en algo más."
+      }
+    },
+    {
+      "title": {
+        "en": "Every Summer After",
+        "fr": "Tous nos étés",
+        "es": "Todos nuestros veranos"
+      },
+      "author": "Carley Fortune",
+      "year": 2022,
+      "audience": "adult",
+      "why": {
+        "en": "Summer friends turned teenage sweethearts at a lake in Ontario meet again years after one mistake ended everything.",
+        "fr": "Deux amis d’été devenus amoureux adolescents au bord d’un lac en Ontario se retrouvent des années après une erreur qui a tout brisé.",
+        "es": "Dos amigos de verano convertidos en novios adolescentes junto a un lago de Ontario se reencuentran años después de un error que lo rompió todo."
+      }
+    },
+    {
+      "title": {
+        "en": "The Summer I Turned Pretty",
+        "fr": "L’été où je suis devenue jolie",
+        "es": "El verano en que me enamoré"
+      },
+      "author": "Jenny Han",
+      "year": 2009,
+      "audience": "ya",
+      "why": {
+        "en": "Belly has spent every summer of her life at a beach house with two brothers she grew up with, and this summer they see her differently.",
+        "fr": "Belly passe tous ses étés dans une maison au bord de la mer avec deux frères qu’elle connaît depuis toujours, et cet été-là, ils la regardent autrement.",
+        "es": "Belly ha pasado todos los veranos de su vida en una casa de playa con dos hermanos con los que creció, y este verano la miran de otra forma."
+      }
+    },
+    {
+      "title": {
+        "en": "The Cheat Sheet",
+        "fr": "The Cheat Sheet",
+        "es": "Las reglas del juego"
+      },
+      "author": "Sarah Adams",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "A ballet teacher and her best friend, a football star, have hidden their feelings for years until a viral video forces the question.",
+        "fr": "Une professeure de danse et son meilleur ami, star du football américain, cachent leurs sentiments depuis des années, jusqu’à ce qu’une vidéo virale change la donne.",
+        "es": "Una profesora de ballet y su mejor amigo, estrella del fútbol americano, llevan años ocultando lo que sienten hasta que un vídeo viral lo cambia todo."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Friends to Lovers Books: 8 Best Reads and Meaning",
+      "description": "What friends to lovers means, why readers love it, and 8 of the best friends-to-lovers books, from One Day to People We Meet on Vacation.",
+      "h1": "Friends to lovers: what it means and the best books",
+      "lede": "Friends to lovers is a romance trope in which two characters who are already close friends, often for years, realise they are in love with each other.",
+      "meaning": "<p>In <strong>friends to lovers</strong>, the couple already knows each other’s habits, histories and worst moments, so the question is not whether they get along but whether they dare to risk the friendship. Variations include childhood friends, best friends who have grown apart, and friends who have been quietly in love on one side for years. When the friends have been separated, it often blends with a second chance.</p><p>Jane Austen’s <em>Emma</em> (1815) is an early classic: Emma and Mr Knightley have known each other all their lives before either sees it. Readers love the trope for its warmth and its low-stakes, high-feeling tension. The banter is built on shared history, the pining is quiet, and the reward is a romance with a real friendship underneath.</p>",
+      "tips": "<p>Look for stories told over several years or several summers, a structure that suits the trope well. Friends to lovers pairs naturally with a <strong>slow burn</strong>, since the feelings take time to surface, with a <strong>second chance</strong> when the friends lost touch, and with the classic <strong>only one bed</strong> scene that makes the line between friendship and more impossible to ignore. Tagging what you read shows you which of these you keep coming back to.</p>",
+      "faq": [
+        {
+          "q": "What does friends to lovers mean?",
+          "a": "It describes a romance between two people who start as established friends and gradually, or suddenly, realise they want more. The friendship comes first and remains part of the relationship."
+        },
+        {
+          "q": "What is the difference between friends to lovers and slow burn?",
+          "a": "Friends to lovers describes where the relationship starts; slow burn describes its pace. Many friends-to-lovers books are slow burns, but some move quickly once one friend admits their feelings."
+        },
+        {
+          "q": "Are friends-to-lovers books spicy?",
+          "a": "It varies. Heartstopper and The Summer I Turned Pretty are mild, while some adult romances are much steamier. The trope itself says nothing about heat level."
+        },
+        {
+          "q": "What is a good first friends-to-lovers book?",
+          "a": "People We Meet on Vacation is the most common recommendation for adult romance readers, and Heartstopper is an easy, gentle entry point for younger readers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres friends to lovers : les 8 meilleurs et définition",
+      "description": "Ce que veut dire friends to lovers, pourquoi les lecteurs l’adorent et 8 des meilleurs livres friends to lovers, d’Un jour à Tous nos étés.",
+      "h1": "Friends to lovers : définition et meilleurs livres",
+      "lede": "Le friends to lovers (« d’amis à amants ») est un trope de romance où deux personnages déjà très proches, souvent amis depuis des années, se rendent compte qu’ils sont amoureux l’un de l’autre.",
+      "meaning": "<p>Dans un <strong>friends to lovers</strong>, le couple connaît déjà les habitudes, l’histoire et les pires moments de l’autre : la question n’est pas de savoir s’ils s’entendent, mais s’ils osent risquer leur amitié. Il existe plusieurs variantes : amis d’enfance, meilleurs amis qui se sont perdus de vue, amitié où l’un des deux est secrètement amoureux depuis longtemps. Quand les amis ont été séparés, le trope rejoint souvent la seconde chance.</p><p><em>Emma</em> de Jane Austen (1815) en est un ancêtre : Emma et Mr Knightley se connaissent depuis toujours avant que l’un ou l’autre ne s’en aperçoive. On aime ce trope pour sa chaleur et sa tension tout en douceur. Les échanges reposent sur une histoire commune, le désir se vit en silence, et la récompense est une histoire d’amour qui repose sur une vraie amitié.</p>",
+      "tips": "<p>Cherchez les récits qui s’étendent sur plusieurs années ou plusieurs étés, une construction qui sert très bien ce trope. Le friends to lovers se marie naturellement avec le <strong>slow burn</strong>, car les sentiments mettent du temps à se révéler, avec la <strong>second chance</strong> quand les amis se sont perdus de vue, et avec la fameuse scène du <strong>only one bed</strong>, qui rend la frontière entre amitié et amour impossible à ignorer. En étiquetant vos lectures, vous verrez lesquels vous reviennent le plus souvent.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire friends to lovers ?",
+          "a": "L’expression désigne une romance entre deux personnes d’abord liées par une amitié solide, qui comprennent peu à peu, ou d’un coup, qu’elles veulent davantage. L’amitié vient en premier et reste au cœur de la relation."
+        },
+        {
+          "q": "Quelle différence entre friends to lovers et slow burn ?",
+          "a": "Le friends to lovers décrit le point de départ de la relation, le slow burn son rythme. Beaucoup de friends to lovers sont des slow burn, mais certains s’accélèrent dès que l’un des deux avoue ses sentiments."
+        },
+        {
+          "q": "Les livres friends to lovers sont-ils épicés ?",
+          "a": "Ça dépend. Heartstopper et L’été où je suis devenue jolie restent très sages, alors que certaines romances adultes sont bien plus chaudes. Le trope lui-même ne dit rien du niveau de spice."
+        },
+        {
+          "q": "Par quel livre friends to lovers commencer ?",
+          "a": "People We Meet on Vacation est le conseil le plus fréquent en romance adulte, et Heartstopper est une porte d’entrée douce pour les plus jeunes."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros friends to lovers: los 8 mejores y significado",
+      "description": "Qué significa friends to lovers, por qué gusta tanto y 8 de los mejores libros friends to lovers, de Siempre el mismo día a Todos nuestros veranos.",
+      "h1": "Friends to lovers: qué significa y los mejores libros",
+      "lede": "Friends to lovers («de amigos a amantes») es un tropo romántico en el que dos personajes que ya son buenos amigos, a menudo desde hace años, descubren que están enamorados.",
+      "meaning": "<p>En un <strong>friends to lovers</strong>, la pareja ya conoce las manías, la historia y los peores momentos del otro: la duda no es si se llevan bien, sino si se atreven a arriesgar la amistad. Hay muchas variantes: amigos de la infancia, mejores amigos que se han distanciado o una amistad en la que uno lleva años enamorado en silencio. Cuando los amigos han estado separados, suele mezclarse con la segunda oportunidad.</p><p><em>Emma</em>, de Jane Austen (1815), es un clásico temprano: Emma y el señor Knightley se conocen de toda la vida antes de darse cuenta. Gusta por su calidez y por una tensión suave pero intensa. Las conversaciones se apoyan en una historia compartida, el anhelo es silencioso y la recompensa es un amor con una amistad de verdad debajo.</p>",
+      "tips": "<p>Busca historias contadas a lo largo de varios años o varios veranos, una estructura que le sienta muy bien a este tropo. El friends to lovers combina de forma natural con el <strong>slow burn</strong>, porque los sentimientos tardan en salir a la luz; con la <strong>second chance</strong>, cuando los amigos perdieron el contacto; y con la clásica escena de <strong>only one bed</strong>, que hace imposible ignorar la línea entre amistad y algo más. Si etiquetas tus lecturas, verás cuáles de estos tropos repites.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa friends to lovers?",
+          "a": "Describe una historia de amor entre dos personas que empiezan siendo amigos de verdad y que, poco a poco o de golpe, se dan cuenta de que quieren algo más. La amistad va primero y sigue siendo parte de la relación."
+        },
+        {
+          "q": "¿Qué diferencia hay entre friends to lovers y slow burn?",
+          "a": "Friends to lovers describe dónde empieza la relación; slow burn, su ritmo. Muchos friends to lovers son slow burn, pero algunos se aceleran en cuanto uno de los dos confiesa lo que siente."
+        },
+        {
+          "q": "¿Los libros friends to lovers son picantes?",
+          "a": "Depende. Heartstopper y El verano en que me enamoré son suaves, mientras que algunas novelas románticas para adultos suben mucho la temperatura. El tropo no dice nada del nivel de picante."
+        },
+        {
+          "q": "¿Con qué libro friends to lovers empezar?",
+          "a": "Gente que conocemos en vacaciones es la recomendación más habitual en romántica adulta, y Heartstopper es una puerta de entrada suave para lectores más jóvenes."
+        }
+      ]
+    }
+  }
+}

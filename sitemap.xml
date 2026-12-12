@@ -2,37 +2,100 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://reliure.me/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/"/>
   </url>
   <url>
     <loc>https://reliure.me/fr/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/"/>
   </url>
   <url>
     <loc>https://reliure.me/whats-new/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/whats-new/"/>
   </url>
   <url>
     <loc>https://reliure.me/fr/nouveautes/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/whats-new/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/novedades/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/novedades/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/whats-new/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/novedades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/whats-new/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/support/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/assistance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/support/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/soporte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/support/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/privacy/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/privacy/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/privacy/"/>
   </url>
   <url>
     <loc>https://reliure.me/booktok-tracker/</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/booktok-tracker/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-booktok/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/seguimiento-booktok/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/booktok-tracker/"/>
   </url>
   <url>
@@ -40,6 +103,15 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/booktok-tracker/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-booktok/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/seguimiento-booktok/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/booktok-tracker/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/seguimiento-booktok/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/booktok-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-booktok/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/seguimiento-booktok/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/booktok-tracker/"/>
   </url>
   <url>
@@ -47,6 +119,7 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-alternative/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-goodreads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-alternative/"/>
   </url>
   <url>
@@ -54,13 +127,23 @@
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-alternative/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-goodreads/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-goodreads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/storygraph-alternative/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/storygraph-alternative/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-storygraph/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-storygraph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/storygraph-alternative/"/>
   </url>
   <url>
@@ -68,70 +151,1287 @@
     <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/storygraph-alternative/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-storygraph/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-storygraph/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/storygraph-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-storygraph/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/storygraph-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-storygraph/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-storygraph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/storygraph-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/alternatives/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/alternatives/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternatives/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/alternatives/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativas/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/alternatives/"/>
   </url>
   <url>
     <loc>https://reliure.me/hardcover-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/hardcover-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/hardcover-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-hardcover/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/hardcover-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/hardcover-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-hardcover/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/hardcover-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-hardcover/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/hardcover-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/fable-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/fable-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-fable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-fable/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/fable-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-fable/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/fable-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-fable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-fable/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/fable-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-fable/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/fable-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-fable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-fable/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/fable-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/bookly-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookly-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookly-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-bookly/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookly-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookly-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-bookly/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookly-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookly/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookly-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/basmo-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/basmo-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/basmo-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-basmo/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/basmo-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/basmo-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-basmo/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/basmo-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-basmo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/basmo-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/bookmory-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookmory-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookmory-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-bookmory/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookmory-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookmory-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-bookmory/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookmory-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookmory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookmory-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/bookbuddy-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookbuddy-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookbuddy-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-bookbuddy/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookbuddy-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookbuddy-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-bookbuddy/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookbuddy-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookbuddy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookbuddy-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/book-tracker-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/book-tracker-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/book-tracker-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/alternative-book-tracker/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/book-tracker-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/book-tracker-alternative/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/alternativa-book-tracker/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/book-tracker-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-book-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/book-tracker-alternative/"/>
   </url>
   <url>
     <loc>https://reliure.me/bookshelf-alternative/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookshelf-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookshelf-alternative/"/>
   </url>
   <url>
-    <loc>https://reliure.me/support/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/support/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/assistance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/support/"/>
+    <loc>https://reliure.me/fr/alternative-bookshelf/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookshelf-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookshelf-alternative/"/>
   </url>
   <url>
-    <loc>https://reliure.me/fr/assistance/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/support/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/assistance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/support/"/>
+    <loc>https://reliure.me/es/alternativa-bookshelf/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/bookshelf-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/alternative-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/alternativa-bookshelf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/bookshelf-alternative/"/>
   </url>
   <url>
-    <loc>https://reliure.me/privacy/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/confidentialite/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/privacy/"/>
+    <loc>https://reliure.me/es/app-de-lectura-gratis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/free-reading-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/application-lecture-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/app-de-lectura-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/free-reading-tracker/"/>
   </url>
   <url>
-    <loc>https://reliure.me/fr/confidentialite/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/confidentialite/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/privacy/"/>
+    <loc>https://reliure.me/es/diario-de-lectura/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-journal-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/journal-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/diario-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-journal-app/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/exportar-goodreads/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-export/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/export-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/exportar-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-export/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/a-song-of-ice-and-fire/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/acotar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/acotar/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/bridgerton/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/bridgerton/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/crescent-city/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/crescent-city/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/dune/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/dune/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/dune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/dune/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/dune/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/empyrean/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/empyrean/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/from-blood-and-ash/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/grishaverse/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/grishaverse/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/harry-potter/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/harry-potter/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/hunger-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/hunger-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/inheritance-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/inheritance-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/lord-of-the-rings/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/mistborn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/mistborn/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/narnia/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/narnia/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/outlander/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/outlander/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/percy-jackson/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/percy-jackson/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/powerless/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/powerless/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/shadowhunters/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/shadowhunters/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/stormlight-archive/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/stormlight-archive/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/the-folk-of-the-air/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/the-witcher/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-witcher/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/throne-of-glass/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/throne-of-glass/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/twilight/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/twilight/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/orden-de-lectura/wheel-of-time/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/wheel-of-time/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/registro-de-lectura-sin-cuenta/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-tracker-without-account/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-lecture-sans-compte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/registro-de-lectura-sin-cuenta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-tracker-without-account/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/reto-de-lectura-2027/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-challenge-2027/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/defi-lecture-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/reto-de-lectura-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-challenge-2027/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/temporizador-de-lectura/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/minuteur-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/temporizador-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-timer/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/dragons/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/dragons/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/enemies-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/fake-dating/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/fake-dating/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/forced-proximity/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/forced-proximity/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/found-family/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/found-family/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/friends-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/friends-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/grumpy-sunshine/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/love-triangle/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/love-triangle/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/morally-grey/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/morally-grey/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/only-one-bed/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/only-one-bed/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/second-chance/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/second-chance/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/es/tropos/slow-burn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/slow-burn/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/application-lecture-gratuite/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/free-reading-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/application-lecture-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/app-de-lectura-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/free-reading-tracker/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/defi-lecture-2027/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-challenge-2027/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/defi-lecture-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/reto-de-lectura-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-challenge-2027/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/export-goodreads/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-export/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/export-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/exportar-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-export/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/journal-de-lecture/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-journal-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/journal-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/diario-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-journal-app/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/minuteur-de-lecture/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/minuteur-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/temporizador-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-timer/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/a-song-of-ice-and-fire/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/acotar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/acotar/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/bridgerton/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/bridgerton/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/crescent-city/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/crescent-city/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/dune/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/dune/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/dune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/dune/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/dune/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/empyrean/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/empyrean/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/from-blood-and-ash/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/grishaverse/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/grishaverse/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/harry-potter/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/harry-potter/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/hunger-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/hunger-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/inheritance-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/inheritance-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/lord-of-the-rings/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/mistborn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/mistborn/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/narnia/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/narnia/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/outlander/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/outlander/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/percy-jackson/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/percy-jackson/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/powerless/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/powerless/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/shadowhunters/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/shadowhunters/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/stormlight-archive/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/stormlight-archive/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/the-folk-of-the-air/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/the-witcher/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-witcher/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/throne-of-glass/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/throne-of-glass/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/twilight/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/twilight/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/ordre-de-lecture/wheel-of-time/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/wheel-of-time/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/suivi-lecture-sans-compte/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-tracker-without-account/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-lecture-sans-compte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/registro-de-lectura-sin-cuenta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-tracker-without-account/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/dragons/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/dragons/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/enemies-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/fake-dating/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/fake-dating/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/forced-proximity/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/forced-proximity/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/found-family/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/found-family/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/friends-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/friends-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/grumpy-sunshine/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/love-triangle/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/love-triangle/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/morally-grey/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/morally-grey/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/only-one-bed/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/only-one-bed/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/second-chance/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/second-chance/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/fr/tropes/slow-burn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/slow-burn/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/free-reading-tracker/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/free-reading-tracker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/application-lecture-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/app-de-lectura-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/free-reading-tracker/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/goodreads-export/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/goodreads-export/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/export-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/exportar-goodreads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/goodreads-export/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-challenge-2027/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-challenge-2027/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/defi-lecture-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/reto-de-lectura-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-challenge-2027/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-journal-app/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-journal-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/journal-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/diario-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-journal-app/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/a-song-of-ice-and-fire/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/a-song-of-ice-and-fire/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/a-song-of-ice-and-fire/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/acotar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/acotar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/acotar/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/bridgerton/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/bridgerton/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/bridgerton/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/crescent-city/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/crescent-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/crescent-city/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/dune/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/dune/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/dune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/dune/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/dune/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/empyrean/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/empyrean/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/empyrean/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/from-blood-and-ash/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/from-blood-and-ash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/from-blood-and-ash/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/grishaverse/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/grishaverse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/grishaverse/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/harry-potter/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/harry-potter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/harry-potter/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/hunger-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/hunger-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/hunger-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/inheritance-games/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/inheritance-games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/inheritance-games/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/lord-of-the-rings/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/lord-of-the-rings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/lord-of-the-rings/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/mistborn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/mistborn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/mistborn/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/narnia/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/narnia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/narnia/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/outlander/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/outlander/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/outlander/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/percy-jackson/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/percy-jackson/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/percy-jackson/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/powerless/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/powerless/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/powerless/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/shadowhunters/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/shadowhunters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/shadowhunters/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/stormlight-archive/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/stormlight-archive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/stormlight-archive/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/the-folk-of-the-air/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-folk-of-the-air/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-folk-of-the-air/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/the-witcher/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/the-witcher/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/the-witcher/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/throne-of-glass/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/throne-of-glass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/throne-of-glass/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/twilight/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/twilight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/twilight/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-order/wheel-of-time/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-order/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/ordre-de-lecture/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/orden-de-lectura/wheel-of-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-order/wheel-of-time/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-timer/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/minuteur-de-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/temporizador-de-lectura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-timer/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/reading-tracker-without-account/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/reading-tracker-without-account/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/suivi-lecture-sans-compte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/registro-de-lectura-sin-cuenta/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/reading-tracker-without-account/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/dragons/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/dragons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/dragons/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/enemies-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/enemies-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/enemies-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/fake-dating/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/fake-dating/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/fake-dating/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/forced-proximity/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/forced-proximity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/forced-proximity/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/found-family/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/found-family/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/found-family/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/friends-to-lovers/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/friends-to-lovers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/friends-to-lovers/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/grumpy-sunshine/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/grumpy-sunshine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/grumpy-sunshine/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/love-triangle/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/love-triangle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/love-triangle/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/morally-grey/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/morally-grey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/morally-grey/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/only-one-bed/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/only-one-bed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/only-one-bed/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/second-chance/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/second-chance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/second-chance/"/>
+  </url>
+  <url>
+    <loc>https://reliure.me/tropes/slow-burn/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reliure.me/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reliure.me/fr/tropes/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reliure.me/es/tropos/slow-burn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reliure.me/tropes/slow-burn/"/>
   </url>
 </urlset>

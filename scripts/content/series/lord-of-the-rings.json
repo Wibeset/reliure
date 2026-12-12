@@ -1,0 +1,163 @@
+{
+  "slug": "lord-of-the-rings",
+  "author": "J.R.R. Tolkien",
+  "group": "classics",
+  "status": "complete",
+  "source": {
+    "url": "https://www.tolkienestate.com/writing/the-lord-of-the-rings/",
+    "label": {
+      "en": "The Tolkien Estate",
+      "fr": "Site du Tolkien Estate",
+      "es": "Web del Tolkien Estate"
+    }
+  },
+  "name": {
+    "en": "The Lord of the Rings",
+    "fr": "Le Seigneur des Anneaux",
+    "es": "El Señor de los Anillos"
+  },
+  "short": "LOTR",
+  "tropes": [
+    "found-family",
+    "chosen-one"
+  ],
+  "books": [
+    {
+      "number": "",
+      "year": 1937,
+      "kind": "prequel",
+      "title": {
+        "en": "The Hobbit",
+        "fr": "Le Hobbit",
+        "es": "El Hobbit"
+      },
+      "note": {
+        "en": "Written for children, it tells how Bilbo found the Ring; read it first.",
+        "fr": "Écrit pour la jeunesse, il raconte comment Bilbo a trouvé l’Anneau : à lire en premier.",
+        "es": "Escrito para lectores jóvenes, cuenta cómo Bilbo encontró el Anillo: léelo primero."
+      }
+    },
+    {
+      "number": "1",
+      "year": 1954,
+      "kind": "novel",
+      "title": {
+        "en": "The Fellowship of the Ring",
+        "fr": "La Fraternité de l’Anneau",
+        "es": "La Comunidad del Anillo"
+      }
+    },
+    {
+      "number": "2",
+      "year": 1954,
+      "kind": "novel",
+      "title": {
+        "en": "The Two Towers",
+        "fr": "Les Deux Tours",
+        "es": "Las Dos Torres"
+      }
+    },
+    {
+      "number": "3",
+      "year": 1955,
+      "kind": "novel",
+      "title": {
+        "en": "The Return of the King",
+        "fr": "Le Retour du Roi",
+        "es": "El Retorno del Rey"
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Lord of the Rings Reading Order: The Hobbit + 3 Books",
+      "description": "The Lord of the Rings in order: The Hobbit (1937), then The Fellowship of the Ring, The Two Towers and The Return of the King. 4 books in all.",
+      "h1": "The Lord of the Rings reading order",
+      "lede": "Read 4 books in this order: The Hobbit, then the three volumes of The Lord of the Rings: The Fellowship of the Ring, The Two Towers and The Return of the King.",
+      "about": "<p><em>The Lord of the Rings</em> is J.R.R. Tolkien’s epic fantasy about the One Ring, forged by the Dark Lord Sauron. In <em>The Fellowship of the Ring</em>, the hobbit Frodo Baggins inherits the Ring from his cousin Bilbo and learns what it really is, and that it must leave the Shire. It is written for adults and older teens, though many readers meet it at 12 or 13.</p><p>Tolkien wrote it as a single novel, a sequel to <em>The Hobbit</em> (1937). His publisher, Allen &amp; Unwin, split it into three volumes for cost reasons: <em>The Fellowship of the Ring</em> and <em>The Two Towers</em> came out in 1954, <em>The Return of the King</em> in 1955. It is still sold both as three volumes and as one book.</p>",
+      "advice": "<p>Start with <em>The Hobbit</em>. It is shorter and lighter, written as a children’s book, and it explains how Bilbo came to own the Ring. You can start straight with <em>The Fellowship of the Ring</em> (its prologue sums up what you need), but the opening chapters land better if you already know Bilbo. The three volumes are one continuous story: read them back to back, appendices included if you want the history behind it.</p><p>The series is complete. If you want more of Middle-earth afterwards, <em>The Silmarillion</em> (1977), edited by Christopher Tolkien after his father’s death, tells the myths and the earlier ages of the world. It reads more like a chronicle than a novel, so it is best kept for after <em>The Return of the King</em>.</p>",
+      "faq": [
+        {
+          "q": "Should I read The Hobbit before The Lord of the Rings?",
+          "a": "Yes, if you can. It was published first (1937), it introduces Bilbo and the Ring, and The Lord of the Rings follows on from it. It is not strictly required, since the prologue of The Fellowship of the Ring recaps the essentials."
+        },
+        {
+          "q": "How many books are in The Lord of the Rings?",
+          "a": "The Lord of the Rings is one novel published in three volumes: The Fellowship of the Ring, The Two Towers and The Return of the King. With The Hobbit, that makes 4 books to read."
+        },
+        {
+          "q": "Where does The Silmarillion fit?",
+          "a": "Read it after The Lord of the Rings. It covers events thousands of years earlier, but it was published in 1977, after Tolkien’s death, and it is a collection of legends rather than a novel."
+        },
+        {
+          "q": "Is The Lord of the Rings for kids?",
+          "a": "The Hobbit was written for children. The Lord of the Rings is longer and darker, with battles and a slower, denser style; most readers take it on from about 12 or 13."
+        },
+        {
+          "q": "Are the movies faithful to the books?",
+          "a": "Peter Jackson’s films (2001–2003) follow the main story closely but cut and move several episodes, such as Tom Bombadil and the Scouring of the Shire. The Hobbit was made into three films (2012–2014)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ordre de lecture du Seigneur des Anneaux : 4 livres",
+      "description": "Lire Le Seigneur des Anneaux dans l’ordre : Le Hobbit (1937), puis La Fraternité de l’Anneau, Les Deux Tours et Le Retour du Roi. 4 livres en tout.",
+      "h1": "Le Seigneur des Anneaux : ordre de lecture",
+      "lede": "Lisez 4 livres dans cet ordre : Le Hobbit, puis les trois volumes du Seigneur des Anneaux : La Fraternité de l’Anneau, Les Deux Tours et Le Retour du Roi.",
+      "about": "<p><em>Le Seigneur des Anneaux</em> est la grande fantasy de J.R.R. Tolkien autour de l’Anneau Unique, forgé par Sauron. Dans <em>La Fraternité de l’Anneau</em>, le hobbit Frodo hérite de l’Anneau de son cousin Bilbo, découvre ce qu’il est vraiment et doit quitter la Comté. C’est un roman pour adultes et grands adolescents, même si beaucoup le découvrent vers 12 ou 13 ans.</p><p>Tolkien l’a écrit comme un seul roman, suite du <em>Hobbit</em> (1937). Son éditeur l’a publié en trois volumes : les deux premiers en 1954, <em>Le Retour du Roi</em> en 1955. En français, la traduction de Daniel Lauzon (Christian Bourgois, 2014-2016) a remplacé celle de Francis Ledoux, où le premier tome s’appelait <em>La Communauté de l’Anneau</em>.</p>",
+      "advice": "<p>Commencez par <em>Le Hobbit</em> (anciennement <em>Bilbo le Hobbit</em>). Plus court et plus léger, écrit pour la jeunesse, il raconte comment Bilbo a trouvé l’Anneau. Vous pouvez aussi commencer directement par <em>La Fraternité de l’Anneau</em>, dont le prologue résume l’essentiel, mais les premiers chapitres ont plus de sens si vous connaissez déjà Bilbo. Les trois volumes forment une seule histoire : lisez-les à la suite.</p><p>La série est terminée. Pour aller plus loin dans la Terre du Milieu, <em>Le Silmarillion</em> (1977), publié après la mort de Tolkien par son fils Christopher, raconte les mythes et les premiers âges du monde. Il se lit davantage comme une chronique que comme un roman : gardez-le pour après <em>Le Retour du Roi</em>.</p>",
+      "faq": [
+        {
+          "q": "Faut-il lire Le Hobbit avant Le Seigneur des Anneaux ?",
+          "a": "Oui, idéalement. Publié en 1937, il présente Bilbo et l’Anneau, et Le Seigneur des Anneaux en est la suite. Ce n’est pas indispensable : le prologue de La Fraternité de l’Anneau résume l’essentiel."
+        },
+        {
+          "q": "Combien de tomes compte Le Seigneur des Anneaux ?",
+          "a": "C’est un seul roman publié en trois volumes : La Fraternité de l’Anneau, Les Deux Tours et Le Retour du Roi. Avec Le Hobbit, cela fait 4 livres à lire."
+        },
+        {
+          "q": "La Communauté de l’Anneau et La Fraternité de l’Anneau, c’est le même livre ?",
+          "a": "Oui. La Communauté de l’Anneau est le titre de l’ancienne traduction de Francis Ledoux ; La Fraternité de l’Anneau est celui de la nouvelle traduction de Daniel Lauzon."
+        },
+        {
+          "q": "Quand lire Le Silmarillion ?",
+          "a": "Après Le Seigneur des Anneaux. Son histoire se déroule des milliers d’années plus tôt, mais il a été publié en 1977, après la mort de Tolkien, et c’est un recueil de légendes plutôt qu’un roman."
+        },
+        {
+          "q": "Les films sont-ils fidèles aux livres ?",
+          "a": "Les films de Peter Jackson (2001-2003) suivent l’histoire principale mais coupent ou déplacent plusieurs épisodes, comme Tom Bombadil. Le Hobbit a été adapté en trois films (2012-2014)."
+        }
+      ]
+    },
+    "es": {
+      "title": "Orden de lectura de El Señor de los Anillos: 4 libros",
+      "description": "Cómo leer El Señor de los Anillos en orden: El Hobbit (1937), luego La Comunidad del Anillo, Las Dos Torres y El Retorno del Rey. 4 libros en total.",
+      "h1": "Orden de lectura de El Señor de los Anillos",
+      "lede": "Lee 4 libros en este orden: El Hobbit y después los tres volúmenes de El Señor de los Anillos: La Comunidad del Anillo, Las Dos Torres y El Retorno del Rey.",
+      "about": "<p><em>El Señor de los Anillos</em> es la gran novela de fantasía de J.R.R. Tolkien sobre el Anillo Único, forjado por Sauron. En <em>La Comunidad del Anillo</em>, el hobbit Frodo hereda el Anillo de su primo Bilbo, descubre lo que es en realidad y tiene que dejar la Comarca. Es una novela para adultos y adolescentes, aunque muchos la leen por primera vez hacia los 12 o 13 años.</p><p>Tolkien la escribió como una sola novela, continuación de <em>El Hobbit</em> (1937). Su editorial la publicó en tres volúmenes: los dos primeros en 1954 y <em>El Retorno del Rey</em> en 1955. En español la publica Minotauro.</p>",
+      "advice": "<p>Empieza por <em>El Hobbit</em>. Es más corto y ligero, escrito para lectores jóvenes, y cuenta cómo Bilbo encontró el Anillo. También puedes empezar directamente con <em>La Comunidad del Anillo</em>, cuyo prólogo resume lo esencial, pero los primeros capítulos funcionan mejor si ya conoces a Bilbo. Los tres volúmenes son una única historia: léelos seguidos.</p><p>La serie está terminada. Si quieres más de la Tierra Media, <em>El Silmarillion</em> (1977), editado por Christopher Tolkien tras la muerte de su padre, cuenta los mitos y las primeras edades del mundo. Se lee más como una crónica que como una novela, así que déjalo para después de <em>El Retorno del Rey</em>.</p>",
+      "faq": [
+        {
+          "q": "¿Hay que leer El Hobbit antes de El Señor de los Anillos?",
+          "a": "Es lo recomendable. Se publicó primero (1937), presenta a Bilbo y el Anillo, y El Señor de los Anillos es su continuación. No es imprescindible: el prólogo de La Comunidad del Anillo resume lo necesario."
+        },
+        {
+          "q": "¿Cuántos libros tiene El Señor de los Anillos?",
+          "a": "Es una sola novela publicada en tres volúmenes: La Comunidad del Anillo, Las Dos Torres y El Retorno del Rey. Con El Hobbit, son 4 libros."
+        },
+        {
+          "q": "¿Cuándo leer El Silmarillion?",
+          "a": "Después de El Señor de los Anillos. Transcurre miles de años antes, pero se publicó en 1977, tras la muerte de Tolkien, y es una recopilación de leyendas más que una novela."
+        },
+        {
+          "q": "¿El Señor de los Anillos es para niños?",
+          "a": "El Hobbit se escribió para niños. El Señor de los Anillos es más largo y oscuro, con batallas y un estilo más denso; la mayoría lo lee a partir de los 12 o 13 años."
+        },
+        {
+          "q": "¿Las películas son fieles a los libros?",
+          "a": "Las películas de Peter Jackson (2001-2003) siguen la historia principal, pero recortan o cambian de lugar varios episodios, como Tom Bombadil. El Hobbit se adaptó en tres películas (2012-2014)."
+        }
+      ]
+    }
+  }
+}

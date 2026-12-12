@@ -1,0 +1,216 @@
+{
+  "id": "forced-proximity",
+  "genre": "romance",
+  "name": {
+    "en": "Forced proximity",
+    "fr": "Forced proximity",
+    "es": "Forced proximity"
+  },
+  "related": [
+    "only-one-bed",
+    "enemies-to-lovers",
+    "fake-dating"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Unhoneymooners",
+        "fr": "L’anti-lune de miel",
+        "es": "Una luna sin miel"
+      },
+      "author": "Christina Lauren",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "When food poisoning flattens an entire wedding party, the bride’s sister and the groom’s brother, who can’t stand each other, take the free honeymoon to Maui together.",
+        "fr": "Quand une intoxication alimentaire terrasse tous les invités d’un mariage, la sœur de la mariée et le frère du marié, qui se détestent, partent ensemble pour la lune de miel offerte à Maui.",
+        "es": "Cuando una intoxicación tumba a todos los invitados de una boda, la hermana de la novia y el hermano del novio, que no se soportan, se van juntos a la luna de miel gratis en Maui."
+      }
+    },
+    {
+      "title": {
+        "en": "The Flatshare",
+        "fr": "À moi la nuit, toi le jour",
+        "es": "Piso para dos"
+      },
+      "author": "Beth O’Leary",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "Tiffy and Leon share a one-bedroom flat and even a bed, she by night and he by day, communicating only through notes on the fridge.",
+        "fr": "Tiffy et Leon partagent un deux-pièces et même un lit, elle la nuit et lui le jour, en ne communiquant que par des mots sur le frigo.",
+        "es": "Tiffy y Leon comparten un piso de un dormitorio e incluso la cama, ella de noche y él de día, y solo se comunican con notas en la nevera."
+      }
+    },
+    {
+      "title": {
+        "en": "Uprooted",
+        "fr": "Déracinée",
+        "es": "Un cuento oscuro"
+      },
+      "author": "Naomi Novik",
+      "year": 2015,
+      "audience": "adult",
+      "why": {
+        "en": "Every ten years the wizard called the Dragon takes a village girl to his tower, and this time he chooses clumsy Agnieszka.",
+        "fr": "Tous les dix ans, le sorcier qu’on appelle le Dragon emmène une jeune fille du village dans sa tour, et cette fois il choisit la maladroite Agnieszka.",
+        "es": "Cada diez años, el mago al que llaman el Dragón se lleva a una chica del pueblo a su torre, y esta vez elige a la torpe Agnieszka."
+      }
+    },
+    {
+      "title": {
+        "en": "Icebreaker",
+        "fr": "Icebreaker",
+        "es": "Romper el hielo"
+      },
+      "author": "Hannah Grace",
+      "year": 2022,
+      "audience": "adult",
+      "why": {
+        "en": "A figure skater with Olympic ambitions is forced to share her rink with the university hockey team and its captain.",
+        "fr": "Une patineuse artistique qui vise les Jeux olympiques est obligée de partager sa patinoire avec l’équipe de hockey de la fac et son capitaine.",
+        "es": "Una patinadora artística con aspiraciones olímpicas tiene que compartir pista con el equipo de hockey de la universidad y su capitán."
+      }
+    },
+    {
+      "title": {
+        "en": "Funny Story",
+        "fr": "Funny Story",
+        "es": "Funny Story"
+      },
+      "author": "Emily Henry",
+      "year": 2024,
+      "audience": "adult",
+      "why": {
+        "en": "After her fiancé leaves her for his best friend, Daphne moves in with the only person in town in the same situation: the best friend’s ex.",
+        "fr": "Quand son fiancé la quitte pour sa meilleure amie, Daphne emménage avec la seule personne en ville dans la même situation : l’ex de celle-ci.",
+        "es": "Cuando su prometido la deja por su mejor amiga, Daphne se muda con la única persona del pueblo en su misma situación: el ex de ella."
+      }
+    },
+    {
+      "title": {
+        "en": "Serpent & Dove",
+        "fr": "Serpent & Dove",
+        "es": "Asesino de brujas. La bruja blanca"
+      },
+      "author": "Shelby Mahurin",
+      "year": 2019,
+      "audience": "ya",
+      "why": {
+        "en": "A forced marriage puts a witch in hiding under the same roof as a witch hunter, inside the very order that burns her kind.",
+        "fr": "Un mariage forcé place une sorcière en fuite sous le même toit qu’un chasseur de sorcières, au cœur même de l’ordre qui brûle les siens.",
+        "es": "Un matrimonio forzado obliga a una bruja fugitiva a vivir bajo el mismo techo que un cazador de brujas, en el corazón de la orden que quema a los suyos."
+      }
+    },
+    {
+      "title": {
+        "en": "From Blood and Ash",
+        "fr": "Le Sang et la Cendre",
+        "es": "De sangre y cenizas"
+      },
+      "author": "Jennifer L. Armentrout",
+      "year": 2020,
+      "audience": "adult",
+      "why": {
+        "en": "Poppy, the closely guarded Maiden, gets a new personal guard who never leaves her side.",
+        "fr": "Poppy, l’Élue étroitement surveillée, se voit attribuer un nouveau garde du corps qui ne la quitte plus d’une semelle.",
+        "es": "Poppy, la Doncella vigilada de cerca, recibe un nuevo guardia personal que no se separa de ella."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Thorns and Roses",
+        "fr": "Un palais d’épines et de roses",
+        "es": "Una corte de rosas y espinas"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2015,
+      "audience": "adult",
+      "why": {
+        "en": "To pay a blood debt, Feyre must live on the estate of the faerie lord who took her, with no way home.",
+        "fr": "Pour payer une dette de sang, Feyre doit vivre dans le domaine du seigneur fae qui l’a enlevée, sans possibilité de rentrer chez elle.",
+        "es": "Para pagar una deuda de sangre, Feyre debe vivir en la finca del señor de las hadas que se la llevó, sin forma de volver a casa."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Forced Proximity Books: 8 Best Reads and Meaning",
+      "description": "What forced proximity means in romance, its classic setups, and 8 of the best forced proximity books, from The Flatshare to Icebreaker.",
+      "h1": "Forced proximity: what it means and the best books",
+      "lede": "Forced proximity is a romance trope in which circumstances push two characters to share the same space (a flat, a trip, a cabin, a castle) so they cannot avoid each other.",
+      "meaning": "<p>The engine of <strong>forced proximity</strong> is simple: take away the exit. The setups vary widely, from roommates, snowed-in cabins and road trips to shared offices, arranged marriages and bodyguard assignments. In fantasy, the cage is often literal: a tower, an enemy court, a magical bargain. Whatever the setting, the characters have to deal with each other daily, and the small, domestic moments do the work.</p><p>Fairy tales used it long before romance novels did: <em>Beauty and the Beast</em> is forced proximity in its purest form, and many modern romantasy books still echo it. Readers love the trope because it creates intimacy quickly and naturally: you can hide your feelings across a crowded room, but not across a kitchen table every morning.</p>",
+      "tips": "<p>Look for premises built on a shared roof, a shared bed or a shared mission. Forced proximity pairs naturally with <strong>only one bed</strong>, its most famous scene; with <strong>enemies to lovers</strong>, since two people who can’t stand each other are more fun to lock in together; and with <strong>fake dating</strong>, where keeping up the act means sticking close. Tagging the books you read shows you which setups you keep reaching for.</p>",
+      "faq": [
+        {
+          "q": "What does forced proximity mean in books?",
+          "a": "It means the plot forces two characters to stay physically close, by living, travelling or working together, so they can’t avoid each other. The romance grows out of that unavoidable closeness."
+        },
+        {
+          "q": "What is the difference between forced proximity and only one bed?",
+          "a": "Only one bed is a single scene or setup, often the peak of a forced proximity story. Forced proximity is the wider situation that keeps the characters together over many chapters."
+        },
+        {
+          "q": "Are forced proximity books spicy?",
+          "a": "They can be, since the trope naturally raises tension, but many are not. The Flatshare and Uprooted are fairly mild, while some adult romances go much further."
+        },
+        {
+          "q": "What are common forced proximity setups?",
+          "a": "Roommates, shared hotel rooms, being snowed in, road trips, arranged or fake marriages, bodyguards and their charges, and captives in a fantasy court are the most common."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres forced proximity : les 8 meilleurs et définition",
+      "description": "Ce que veut dire forced proximity en romance, ses situations classiques et 8 des meilleurs livres, d’À moi la nuit, toi le jour à Icebreaker.",
+      "h1": "Forced proximity : définition et meilleurs livres",
+      "lede": "La forced proximity (« proximité forcée ») est un trope de romance où les circonstances obligent deux personnages à partager le même espace (appartement, voyage, chalet, château), sans pouvoir s’éviter.",
+      "meaning": "<p>Le moteur de la <strong>forced proximity</strong> est simple : supprimer la porte de sortie. Les situations sont très variées, des colocataires aux chalets bloqués par la neige en passant par les road trips, les bureaux partagés, les mariages arrangés et les gardes du corps. En fantasy, la cage est souvent bien réelle : une tour, une cour ennemie, un pacte magique. Quel que soit le décor, les personnages doivent composer l’un avec l’autre au quotidien, et ce sont les petits moments domestiques qui font tout.</p><p>Les contes l’utilisaient bien avant la romance : <em>La Belle et la Bête</em> en est la forme la plus pure, et beaucoup de romantasy modernes y font encore écho. On aime ce trope parce qu’il crée de l’intimité vite et naturellement : on peut cacher ses sentiments dans une salle pleine de monde, pas à la table du petit-déjeuner chaque matin.</p>",
+      "tips": "<p>Cherchez les intrigues construites autour d’un toit, d’un lit ou d’une mission partagés. La forced proximity se marie naturellement avec le <strong>only one bed</strong>, sa scène la plus célèbre, avec l’<strong>enemies to lovers</strong>, car enfermer ensemble deux personnes qui se détestent est bien plus amusant, et avec le <strong>fake dating</strong>, où il faut rester proches pour sauver les apparences. En étiquetant vos lectures, vous verrez quelles situations vous attirent le plus.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire forced proximity ?",
+          "a": "L’expression désigne une intrigue qui oblige deux personnages à rester physiquement proches, parce qu’ils vivent, voyagent ou travaillent ensemble. L’histoire d’amour naît de cette proximité inévitable."
+        },
+        {
+          "q": "Quelle différence entre forced proximity et only one bed ?",
+          "a": "Le only one bed est une scène précise, souvent le point culminant d’une histoire de proximité forcée. La forced proximity est la situation plus large qui garde les personnages ensemble pendant de nombreux chapitres."
+        },
+        {
+          "q": "Les livres forced proximity sont-ils épicés ?",
+          "a": "Ils peuvent l’être, puisque le trope fait naturellement monter la tension, mais beaucoup ne le sont pas. À moi la nuit, toi le jour et Déracinée restent assez sages, alors que certaines romances adultes vont bien plus loin."
+        },
+        {
+          "q": "Quelles sont les situations de forced proximity les plus courantes ?",
+          "a": "La colocation, la chambre d’hôtel partagée, le chalet bloqué par la neige, le road trip, le mariage arrangé ou simulé, le garde du corps et sa protégée, et la captivité dans une cour de fantasy."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros forced proximity: los 8 mejores y significado",
+      "description": "Qué significa forced proximity en la novela romántica, sus situaciones clásicas y 8 de los mejores libros, de Piso para dos a Romper el hielo.",
+      "h1": "Forced proximity: qué significa y los mejores libros",
+      "lede": "La forced proximity («proximidad forzada») es un tropo romántico en el que las circunstancias obligan a dos personajes a compartir el mismo espacio (un piso, un viaje, una cabaña, un castillo) sin poder evitarse.",
+      "meaning": "<p>El motor de la <strong>forced proximity</strong> es sencillo: quitar la salida. Las situaciones son muy variadas: compañeros de piso, cabañas aisladas por la nieve, viajes por carretera, despachos compartidos, matrimonios concertados o guardaespaldas. En la fantasía, la jaula suele ser literal: una torre, una corte enemiga, un pacto mágico. Sea cual sea el escenario, los personajes tienen que convivir a diario, y son los pequeños momentos domésticos los que hacen el trabajo.</p><p>Los cuentos de hadas lo usaban mucho antes que la novela romántica: <em>La Bella y la Bestia</em> es la proximidad forzada en estado puro, y muchas romantasy actuales todavía la evocan. Gusta porque crea intimidad rápido y de forma natural: puedes esconder lo que sientes en una sala llena de gente, pero no en la mesa del desayuno cada mañana.</p>",
+      "tips": "<p>Busca premisas construidas sobre un techo, una cama o una misión compartidos. La forced proximity combina de forma natural con el <strong>only one bed</strong>, su escena más famosa; con el <strong>enemies to lovers</strong>, porque encerrar juntas a dos personas que no se soportan tiene mucha más gracia; y con el <strong>fake dating</strong>, donde mantener la farsa obliga a estar cerca. Si etiquetas tus lecturas, verás qué situaciones te atraen más.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa forced proximity?",
+          "a": "Significa que la trama obliga a dos personajes a estar físicamente cerca, porque viven, viajan o trabajan juntos, sin poder evitarse. El romance nace de esa cercanía inevitable."
+        },
+        {
+          "q": "¿Qué diferencia hay entre forced proximity y only one bed?",
+          "a": "El only one bed es una escena concreta, a menudo el punto álgido de una historia de proximidad forzada. La forced proximity es la situación más amplia que mantiene juntos a los personajes durante muchos capítulos."
+        },
+        {
+          "q": "¿Los libros forced proximity son picantes?",
+          "a": "Pueden serlo, porque el tropo dispara la tensión, pero muchos no lo son. Piso para dos y Un cuento oscuro son bastante suaves, mientras que algunas novelas para adultos van mucho más allá."
+        },
+        {
+          "q": "¿Cuáles son las situaciones de forced proximity más habituales?",
+          "a": "Compartir piso o habitación de hotel, quedarse aislados por la nieve, un viaje por carretera, un matrimonio concertado o fingido, un guardaespaldas y su protegida, y el cautiverio en una corte de fantasía."
+        }
+      ]
+    }
+  }
+}

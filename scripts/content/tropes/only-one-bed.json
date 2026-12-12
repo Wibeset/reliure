@@ -1,0 +1,216 @@
+{
+  "id": "only-one-bed",
+  "genre": "romance",
+  "name": {
+    "en": "Only one bed",
+    "fr": "Only one bed",
+    "es": "Only one bed"
+  },
+  "related": [
+    "forced-proximity",
+    "fake-dating",
+    "enemies-to-lovers"
+  ],
+  "books": [
+    {
+      "title": {
+        "en": "The Hating Game",
+        "fr": "Meilleurs ennemis",
+        "es": "Cariño, cuánto te odio"
+      },
+      "author": "Sally Thorne",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Office rivals Lucy and Josh end up sharing a hotel room when she goes with him to his brother’s wedding.",
+        "fr": "Rivaux au bureau, Lucy et Josh se retrouvent dans la même chambre d’hôtel quand elle l’accompagne au mariage de son frère.",
+        "es": "Rivales en la oficina, Lucy y Josh acaban compartiendo habitación de hotel cuando ella lo acompaña a la boda de su hermano."
+      }
+    },
+    {
+      "title": {
+        "en": "A Court of Mist and Fury",
+        "fr": "Un palais de colère et de brume",
+        "es": "Una corte de niebla y furia"
+      },
+      "author": "Sarah J. Maas",
+      "year": 2016,
+      "audience": "adult",
+      "why": {
+        "en": "Missions across Prythian keep putting Feyre and Rhysand in close quarters, shared bed included, while their alliance turns into something else.",
+        "fr": "Les missions à travers Prythian rapprochent sans cesse Feyre et Rhysand, lit partagé compris, pendant que leur alliance change de nature.",
+        "es": "Las misiones por Prythian obligan a Feyre y Rhysand a compartir espacio, cama incluida, mientras su alianza se convierte en otra cosa."
+      }
+    },
+    {
+      "title": {
+        "en": "Caraval",
+        "fr": "Caraval",
+        "es": "Caraval"
+      },
+      "author": "Stephanie Garber",
+      "year": 2017,
+      "audience": "ya",
+      "why": {
+        "en": "Scarlett and the sailor Julian get a single room for the game, and who sleeps in the bed becomes a running argument.",
+        "fr": "Scarlett et le marin Julian n’obtiennent qu’une chambre pour la durée du jeu, et le partage du lit devient un sujet de dispute.",
+        "es": "Scarlett y el marinero Julian consiguen una sola habitación para el juego, y quién duerme en la cama se convierte en una discusión constante."
+      }
+    },
+    {
+      "title": {
+        "en": "The Unhoneymooners",
+        "fr": "L’anti-lune de miel",
+        "es": "Una luna sin miel"
+      },
+      "author": "Christina Lauren",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "Olive takes her sister’s free honeymoon in Maui with the groom’s brother, the one man she can’t stand, and the suite has one bed.",
+        "fr": "Olive part en lune de miel à Hawaï à la place de sa sœur, avec le frère du marié qu’elle déteste, dans une suite à un seul lit.",
+        "es": "Olive se va de luna de miel a Maui en lugar de su hermana, con el hermano del novio al que no soporta, y la suite tiene una sola cama."
+      }
+    },
+    {
+      "title": {
+        "en": "The Flatshare",
+        "fr": "À moi la nuit, toi le jour",
+        "es": "Piso para dos"
+      },
+      "author": "Beth O’Leary",
+      "year": 2019,
+      "audience": "adult",
+      "why": {
+        "en": "Tiffy works days and Leon works nights, so they share a one-bedroom flat and the same bed without ever meeting, talking only through notes.",
+        "fr": "Tiffy travaille le jour, Leon la nuit : ils partagent un studio et le même lit sans jamais se croiser, et ne communiquent que par post-it.",
+        "es": "Tiffy trabaja de día y Leon de noche, así que comparten piso y cama sin coincidir nunca, y solo se comunican con notas."
+      }
+    },
+    {
+      "title": {
+        "en": "The Love Hypothesis",
+        "fr": "Love Hypothesis",
+        "es": "La hipótesis del amor"
+      },
+      "author": "Ali Hazelwood",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "A PhD student’s fake relationship with a famously cold professor gets much harder to fake when a conference hotel has one room left.",
+        "fr": "La fausse relation d’une doctorante avec un professeur réputé glacial devient difficile à jouer quand l’hôtel du congrès n’a plus qu’une chambre.",
+        "es": "La relación falsa entre una doctoranda y un profesor famoso por su frialdad se complica cuando al hotel del congreso solo le queda una habitación."
+      }
+    },
+    {
+      "title": {
+        "en": "The Spanish Love Deception",
+        "fr": "The Spanish Love Deception",
+        "es": "Farsa de amor a la española"
+      },
+      "author": "Elena Armas",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "Catalina brings her irritating coworker Aaron to her sister’s wedding in Spain as a fake boyfriend, and the family puts them in one room.",
+        "fr": "Catalina emmène son collègue exaspérant Aaron au mariage de sa sœur en Espagne comme faux petit ami, et la famille les loge dans la même chambre.",
+        "es": "Catalina lleva a Aaron, su insoportable compañero de trabajo, a la boda de su hermana en España como novio falso, y la familia los aloja en la misma habitación."
+      }
+    },
+    {
+      "title": {
+        "en": "People We Meet on Vacation",
+        "fr": "People We Meet on Vacation",
+        "es": "Gente que conocemos en vacaciones"
+      },
+      "author": "Emily Henry",
+      "year": 2021,
+      "audience": "adult",
+      "why": {
+        "en": "Best friends Poppy and Alex take one more summer trip together, and tight lodgings test the line they have never crossed.",
+        "fr": "Meilleurs amis, Poppy et Alex repartent ensemble un dernier été, et un logement trop petit met à l’épreuve la limite qu’ils n’ont jamais franchie.",
+        "es": "Poppy y Alex, mejores amigos, hacen un último viaje de verano juntos, y un alojamiento demasiado pequeño pone a prueba el límite que nunca han cruzado."
+      }
+    }
+  ],
+  "text": {
+    "en": {
+      "title": "Only One Bed Books: 8 Best Reads and Meaning",
+      "description": "What the only one bed trope means, how it differs from forced proximity, and 8 books where two people have to share a bed, from Caraval to The Flatshare.",
+      "h1": "Only one bed: what it means and the best books",
+      "lede": "“Only one bed” is the romance trope where two characters who are not (yet) a couple have to share a single bed: a hotel with one room left, a cabin in a storm, a fake relationship in front of family. It forces the tension they have been avoiding into one very small space.",
+      "meaning": "<p>The setup is simple and the variations are endless: the booking mix-up, the inn with one room on a fantasy quest, the snowed-in cabin, the parents’ guest room during a fake-dating visit. What follows is almost a ritual: someone offers to take the floor, a wall of pillows goes up, and one of them wakes up tangled with the other. The trope is a specific, concentrated form of forced proximity, and it shows up as much in romantasy and historical romance as in contemporary rom-coms.</p><p>Shared beds out of necessity are old in fiction, but the phrase “there was only one bed” became a fandom shorthand in fan fiction before spreading to BookTok and to publishers’ blurbs. Readers love it because it delivers the pleasure of the slow burn in a single scene: vulnerability, enforced honesty, physical awareness, and the comedy of two people pretending nothing is happening.</p>",
+      "tips": "<p>Look for blurbs that mention a fake relationship, a road trip, a wedding, a conference or a storm, and check reader tags, since publishers rarely name the trope outright. Only one bed is a natural partner to <strong>forced proximity</strong> and <strong>fake dating</strong>, which create the circumstances, and to <strong>enemies to lovers</strong>, which makes the scene funnier because neither of them wants to admit anything. In Reliure, tag books with this trope to find out how often it lands in your favourite reads of the year.</p>",
+      "faq": [
+        {
+          "q": "What does “only one bed” mean in books?",
+          "a": "It is a romance trope where two characters who are not yet together are forced to share a single bed, usually because of a booking problem, a storm or a pretend relationship. The scene raises the tension between them and often marks a turning point."
+        },
+        {
+          "q": "What is the difference between only one bed and forced proximity?",
+          "a": "Forced proximity is the broader trope: any situation that keeps two people physically close, such as a shared flat, a road trip or a lockdown. Only one bed is one specific, very popular version of it."
+        },
+        {
+          "q": "Is the only one bed trope always spicy?",
+          "a": "No. Many only one bed scenes are entirely chaste, with sleep, awkward conversation and a pillow wall. It appears in YA, closed-door romance and explicit romance alike, so check each book’s spice level."
+        },
+        {
+          "q": "Where does the only one bed trope come from?",
+          "a": "Shared beds out of necessity appear in older romance and screwball comedy, but the phrase “there was only one bed” became popular in fan fiction communities before readers on BookTok adopted it."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Livres only one bed : les 8 meilleurs et définition",
+      "description": "Ce que veut dire le trope only one bed, ce qui le distingue de la forced proximity, et 8 livres où deux personnages doivent partager un lit.",
+      "h1": "Only one bed : définition et meilleurs livres",
+      "lede": "« Only one bed » (« il n’y a qu’un lit ») désigne le trope où deux personnages qui ne sont pas (encore) en couple doivent partager un seul lit : un hôtel complet, un chalet bloqué par la neige, une fausse relation sous le toit des parents. Toute la tension qu’ils évitaient se retrouve dans un espace minuscule.",
+      "meaning": "<p>Le point de départ est simple et les variantes infinies : l’erreur de réservation, l’auberge à une seule chambre pendant une quête de fantasy, le chalet enneigé, la chambre d’amis chez les parents pendant un faux couple. La suite tient presque du rituel : l’un propose de dormir par terre, un mur d’oreillers s’élève, et l’un des deux se réveille enroulé autour de l’autre. C’est une forme concentrée de forced proximity, aussi présente en romantasy et en romance historique qu’en comédie romantique contemporaine.</p><p>Le lit partagé par nécessité est ancien en fiction, mais la formule « there was only one bed » est d’abord devenue un raccourci dans la fan fiction, avant de passer sur BookTok puis dans les résumés des éditeurs. Les lecteurs l’adorent parce qu’il condense le plaisir du slow burn en une seule scène : vulnérabilité, sincérité forcée, conscience du corps de l’autre, et la comédie de deux personnes qui font comme si de rien n’était.</p>",
+      "tips": "<p>Repérez les résumés qui parlent de fausse relation, de road trip, de mariage, de congrès ou de tempête, et regardez les tags des lecteurs : les éditeurs nomment rarement le trope. Only one bed va de pair avec la <strong>forced proximity</strong> et le <strong>fake dating</strong>, qui créent la situation, et avec l’<strong>enemies to lovers</strong>, qui rend la scène plus drôle puisque personne ne veut rien avouer. Dans Reliure, taguez vos lectures avec ce trope pour voir s’il figure parmi vos favoris de l’année.</p>",
+      "faq": [
+        {
+          "q": "Que veut dire « only one bed » dans un livre ?",
+          "a": "C’est un trope de romance où deux personnages qui ne sont pas encore ensemble doivent partager un seul lit, souvent à cause d’une réservation ratée, d’une tempête ou d’une fausse relation. La scène fait monter la tension et marque souvent un tournant."
+        },
+        {
+          "q": "Quelle différence entre only one bed et forced proximity ?",
+          "a": "La forced proximity est le trope plus large : toute situation qui garde deux personnes physiquement proches, comme une colocation, un road trip ou un confinement. Only one bed en est une version précise et très populaire."
+        },
+        {
+          "q": "Le trope only one bed est-il toujours spicy ?",
+          "a": "Non. Beaucoup de scènes only one bed restent très sages : on dort, on discute maladroitement, on construit un mur d’oreillers. On le trouve en young adult, en romance porte fermée comme en romance explicite."
+        },
+        {
+          "q": "D’où vient le trope only one bed ?",
+          "a": "Le lit partagé par nécessité existe depuis longtemps dans la romance et la comédie, mais l’expression « there was only one bed » s’est imposée dans la fan fiction avant d’être reprise sur BookTok."
+        }
+      ]
+    },
+    "es": {
+      "title": "Libros only one bed: los 8 mejores y qué significa",
+      "description": "Qué significa el tropo only one bed, en qué se diferencia de la forced proximity y 8 libros en los que dos personajes tienen que compartir una sola cama.",
+      "h1": "Only one bed: qué significa y los mejores libros",
+      "lede": "«Only one bed» («solo hay una cama») es el tropo en el que dos personajes que no son pareja (todavía) tienen que compartir una sola cama: un hotel completo, una cabaña aislada por la nieve, una relación falsa en casa de los padres. Toda la tensión que estaban evitando acaba en un espacio diminuto.",
+      "meaning": "<p>El planteamiento es sencillo y las variantes, infinitas: el error en la reserva, la posada con una sola habitación en plena misión de fantasía, la cabaña nevada, el cuarto de invitados de los padres durante un noviazgo falso. Lo que viene después es casi un ritual: uno se ofrece a dormir en el suelo, se levanta un muro de almohadas y alguien amanece abrazado al otro. Es una versión concentrada de la forced proximity y aparece tanto en romantasy y novela histórica como en comedia romántica contemporánea.</p><p>Compartir cama por necesidad es un recurso antiguo, pero la frase «there was only one bed» se convirtió primero en un atajo en el fan fiction, y de ahí pasó a BookTok y a las sinopsis de las editoriales. Gusta porque concentra el placer del slow burn en una sola escena: vulnerabilidad, sinceridad obligada, conciencia del cuerpo del otro y la comedia de dos personas que fingen que no pasa nada.</p>",
+      "tips": "<p>Busca sinopsis que mencionen una relación falsa, un viaje por carretera, una boda, un congreso o una tormenta, y fíjate en las etiquetas de otros lectores, porque las editoriales rara vez nombran el tropo. Only one bed va de la mano de la <strong>forced proximity</strong> y el <strong>fake dating</strong>, que crean la situación, y del <strong>enemies to lovers</strong>, que hace la escena más divertida porque nadie quiere admitir nada. En Reliure, etiqueta tus lecturas con este tropo para ver si está entre tus favoritos del año.</p>",
+      "faq": [
+        {
+          "q": "¿Qué significa «only one bed» en los libros?",
+          "a": "Es un tropo romántico en el que dos personajes que aún no están juntos tienen que compartir una sola cama, normalmente por un error de reserva, una tormenta o una relación fingida. La escena dispara la tensión y suele marcar un punto de inflexión."
+        },
+        {
+          "q": "¿Qué diferencia hay entre only one bed y forced proximity?",
+          "a": "La forced proximity es el tropo general: cualquier situación que mantiene a dos personas físicamente cerca, como un piso compartido, un viaje o un encierro. Only one bed es una versión concreta y muy popular."
+        },
+        {
+          "q": "¿El tropo only one bed siempre es spicy?",
+          "a": "No. Muchas escenas de only one bed son totalmente castas: se duerme, se habla con torpeza y se construye un muro de almohadas. Aparece en juvenil, en romántica de puerta cerrada y en romántica explícita."
+        },
+        {
+          "q": "¿De dónde viene el tropo only one bed?",
+          "a": "Compartir cama por necesidad aparece desde hace mucho en la novela romántica y la comedia, pero la expresión «there was only one bed» se popularizó en el fan fiction antes de que BookTok la adoptara."
+        }
+      ]
+    }
+  }
+}
