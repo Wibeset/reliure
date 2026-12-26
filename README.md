@@ -23,11 +23,11 @@ Reliure is an iPhone app for keeping track of the books you read. It's built aro
 ## What you can do
 
 - **Add a book in seconds.** Scan the ISBN barcode, search by title or author, or type the ISBN yourself.
-- **Keep your library in order.** To read, reading, read and abandoned, books to reread, plus a wishlist with links to bookstores.
+- **Keep your library in order.** To read, reading, read and abandoned, books to reread, plus a wishlist with links to bookstores. Note who you lent a book to, and get a reminder to ask for it back.
 - **Pick up where you left off.** Your current book waits on the home screen with your page and progress, and on your Home Screen and Lock Screen with widgets.
 - **Update your page in a tap.** Enter a page or a percentage, or nudge it with + and −. Every update is saved as a reading session.
 - **Remember what moved you.** Photograph a page and select a passage to keep it as a quote, plus notes and ratings, overall or by theme.
-- **Watch the habit grow.** Pages read, sessions and reading streaks, by week, month or year, pages read by author and publisher, a yearly reading goal, and a reading calendar of the books you read each day.
+- **Watch the habit grow.** Pages read, sessions and reading streaks, by week, month or year, pages read by author and publisher, a yearly reading goal with the day you’ll reach it, a finish date for each book at your pace, and a reading calendar of the books you read each day.
 - **Talk like BookTok.** Tag each book with its tropes and rate its spice from Mild to Scorching, then see your favourite tropes of the year. Series stay together, in order, with the next volume ready to start.
 - **See your shelves.** A bookcase of the books of the moment: the ones you're reading and the next ones on top, the latest finished below.
 - **Choose what's next.** Spin the wheel and let chance pick among your books to read, or among books from Open Library by the authors you loved and in the genres you read most.
