@@ -5,9 +5,10 @@
 - the tropes: a hub of the app's catalog and one page per trope (scripts/content/tropes/*.json)
 - the 2027 reading challenge and the pages by use (scripts/content/guides.py)
 
-Then run scripts/finish.py, which refreshes the footer, hreflang and sitemap of every page.
+Then run scripts/make-og.mjs, which draws each page's share image, and scripts/finish.py, which refreshes the
+footer, hreflang, share image and sitemap of every page.
 
-    python3 scripts/make-pages.py && python3 scripts/finish.py
+    python3 scripts/make-pages.py && node scripts/make-og.mjs && python3 scripts/finish.py
 """
 import json
 import sys

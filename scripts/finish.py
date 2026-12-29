@@ -3,10 +3,13 @@
 
 - the bar at the top and the footer in columns, the same on every page (404.html included)
 - the hreflang links and og:locale:alternate of the pages in site.PAGES (en, fr, es)
+- the share image (og:image) of every page, its own (scripts/make-og.mjs)
 - sitemap.xml, from each page's canonical URL, hreflang links and dateModified
-- a check: titles of 60 characters or less, descriptions of 160 or less, one canonical each
+- a check: titles of 60 characters or less, descriptions of 160 or less, one canonical each, a share image that exists
+  and that no other page uses
 
-Run after make-pages.py, or after editing a hand-written page:
+Run after make-pages.py and make-og.mjs, or after editing a hand-written page (with make-og.mjs first if its
+heading changed):
 
     python3 scripts/finish.py
 """
@@ -82,7 +85,7 @@ def set_footer(text, lang, here, alternates, root=None):
 
 
 def main():
-    problems, entries = [], []
+    problems, entries, images = [], [], {}
     for f, here in pages():
         text = f.read_text()
         lang = s.lang_of(here)
@@ -91,9 +94,19 @@ def main():
         new = set_hreflang(new, alternates, lang)
         new = set_topbar(new, lang, here, alternates)
         new = set_footer(new, lang, here, alternates)
+        image = s.og_image(here)
+        new = re.sub(r'(<meta property="og:image" content=")[^"]*"', lambda m: f'{m.group(1)}{s.SITE}/{image}"', new)
         new = re.sub(r"\n{3,}", "\n\n", new)
         if new != text:
             f.write_text(new)
+        if f'<meta property="og:image" content="{s.SITE}/{image}">' not in new:
+            problems.append(f"no og:image: {here}")
+        if not (ROOT / image).exists():
+            problems.append(f"missing {image}: run node scripts/make-og.mjs {here}")
+        elif here != s.home_of(lang):
+            same = images.setdefault((ROOT / image).read_bytes(), here)
+            if same != here:
+                problems.append(f"same share image: {here} and {same}")
         title = re.search(r"<title>(.*?)</title>", new, re.S).group(1)
         desc = re.search(r'<meta name="description" content="([^"]*)"', new).group(1)
         import html

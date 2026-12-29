@@ -12,7 +12,7 @@ STORE = "https://apps.apple.com/app/id6818318860"
 LANGS = ["en", "fr", "es"]
 LOCALE = {"en": "en_CA", "fr": "fr_CA", "es": "es_MX"}
 LANG_NAME = {"en": "English", "fr": "Français", "es": "Español"}
-OG_IMAGE = {"en": "og-en.png", "fr": "og-fr.png", "es": "og-en.png"}
+OG_HOME = {"en": "og-en.png", "fr": "og-fr.png", "es": "og-en.png"}
 
 e = html.escape
 
@@ -102,6 +102,12 @@ def lang_of(path):
 def up(path):
     """The relative way back to the root from a page at `path` ("fr/x/" → "../../")."""
     return "../" * path.count("/")
+
+
+def og_image(here):
+    """The share image of a page, from the root: its own (scripts/make-og.mjs), or the app's on a home page."""
+    lang = lang_of(here)
+    return f"assets/{OG_HOME[lang]}" if here == home_of(lang) else f"assets/og/{here.rstrip('/')}.jpg"
 
 
 def app_id(lang):
@@ -306,7 +312,7 @@ def head(lang, here, title, description, alternates, graph):
   <meta property="og:description" content="{e(description)}">
   <meta property="og:url" content="{SITE}/{here}">
   <meta property="og:locale" content="{LOCALE[lang]}">
-{og_alt}  <meta property="og:image" content="{SITE}/assets/{OG_IMAGE[lang]}">
+{og_alt}  <meta property="og:image" content="{SITE}/{og_image(here)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{e(title)}">
