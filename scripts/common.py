@@ -12,7 +12,7 @@ STORE = "https://apps.apple.com/app/id6818318860"
 LANGS = ["en", "fr", "es"]
 LOCALE = {"en": "en_CA", "fr": "fr_CA", "es": "es_MX"}
 LANG_NAME = {"en": "English", "fr": "Français", "es": "Español"}
-OG_HOME = {"en": "og-en.png", "fr": "og-fr.png", "es": "og-en.png"}
+OG_HOME = {"en": "og-en.png", "fr": "og-fr.png", "es": "og-es.png"}
 
 e = html.escape
 
